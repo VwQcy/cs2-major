@@ -1,0 +1,3999 @@
+{
+ "result": {
+  "FlyQuest": "3-0",
+  "NIP": "3-0",
+  "Eternal Fire": "3-1",
+  "Liquid": "3-1",
+  "PARIVISION": "3-1",
+  "100 Thieves": "3-2",
+  "Imperial": "3-2",
+  "Lynn Vision": "3-2",
+  "HEROIC": "2-3",
+  "M80": "2-3",
+  "Wildcard": "2-3",
+  "FaZe": "1-3",
+  "Chinggis Warriors": "1-3",
+  "9z": "1-3",
+  "DENDELE": "0-3",
+  "GOSH": "0-3"
+ },
+ "experts": [
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "DANK1NG",
+   "followers_wan": 298.4,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "NIP",
+     "Liquid"
+    ],
+    "adv": [
+     "GOSH",
+     "FaZe",
+     "PARIVISION",
+     "M80",
+     "Wildcard",
+     "9z"
+    ],
+    "0-3": [
+     "Lynn Vision",
+     "FlyQuest"
+    ]
+   },
+   "hits": [
+    true,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "CS-advent",
+   "followers_wan": 168.2,
+   "last_coin": "silver",
+   "picks": {
+    "3-0": [
+     "100 Thieves",
+     "FaZe"
+    ],
+    "adv": [
+     "Liquid",
+     "PARIVISION",
+     "Eternal Fire",
+     "HEROIC",
+     "FlyQuest",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Wildcard"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "QUQU",
+   "followers_wan": 87.7,
+   "last_coin": "silver",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "Lynn Vision",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "FlyQuest"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "马西西",
+   "followers_wan": 83.1,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "100 Thieves"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "GOSH",
+     "HEROIC",
+     "NIP",
+     "M80"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "DENDELE"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true
+   ],
+   "score": 2
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "莱昂凯shy…",
+   "followers_wan": 43.7,
+   "last_coin": "silver",
+   "picks": {
+    "3-0": [
+     "100 Thieves",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "GOSH",
+     "PARIVISION",
+     "NIP",
+     "Eternal Fire"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Wildcard"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "captainMo",
+   "followers_wan": 24,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "GOSH",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "比利王CS",
+   "followers_wan": 8.93,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "NIP",
+     "100 Thieves"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "GOSH",
+     "HEROIC",
+     "PARIVISION",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Wildcard"
+    ]
+   },
+   "hits": [
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "MoMo侠",
+   "followers_wan": 102.5,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "Liquid"
+    ],
+    "adv": [
+     "GOSH",
+     "FaZe",
+     "100 Thieves",
+     "Eternal Fire",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Wildcard"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "喜欢草莓…",
+   "followers_wan": 47.3,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "Liquid"
+    ],
+    "adv": [
+     "GOSH",
+     "FaZe",
+     "100 Thieves",
+     "FlyQuest",
+     "Lynn Vision",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "斋藤飛鸟子",
+   "followers_wan": 46.8,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "FaZe"
+    ],
+    "adv": [
+     "Liquid",
+     "M80",
+     "100 Thieves",
+     "HEROIC",
+     "FlyQuest",
+     "Lynn Vision"
+    ],
+    "0-3": [
+     "DENDELE",
+     "Wildcard"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    true,
+    false
+   ],
+   "score": 4
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "CS2仙鹤",
+   "followers_wan": 43.7,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "100 Thieves"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "GOSH",
+     "HEROIC",
+     "Lynn Vision",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "DENDELE"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    true
+   ],
+   "score": 3
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "古堡龙姬",
+   "followers_wan": 33.7,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "9z"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "GOSH",
+     "HEROIC",
+     "M80",
+     "Imperial"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "FlyQuest"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "CS老墨",
+   "followers_wan": 30.2,
+   "last_coin": "silver",
+   "picks": {
+    "3-0": [
+     "Eternal Fire",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "PARIVISION",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "FlyQuest"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "小天Free…",
+   "followers_wan": 25.7,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "100 Thieves"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "M80",
+     "HEROIC",
+     "NIP",
+     "Lynn Vision"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "FlyQuest"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "幽灵大官人",
+   "followers_wan": 22.8,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "DENDELE",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "CS-RW",
+   "followers_wan": 20,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "100 Thieves",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "GOSH",
+     "PARIVISION",
+     "NIP",
+     "M80"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Wildcard"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "Tatukunn",
+   "followers_wan": 17.5,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "100 Thieves",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "PARIVISION",
+     "Eternal Fire",
+     "NIP",
+     "M80"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "-玫瑰予乐-",
+   "followers_wan": 15.7,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "Liquid"
+    ],
+    "adv": [
+     "M80",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "DENDELE"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true
+   ],
+   "score": 2
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "-m1chaeL-",
+   "followers_wan": 15.4,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "NIP",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "PARIVISION",
+     "M80",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 4
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "邪恶的阿旺",
+   "followers_wan": 14.8,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "9z"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "NIP",
+     "FlyQuest"
+    ],
+    "0-3": [
+     "DENDELE",
+     "M80"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "NAVI-CS…",
+   "followers_wan": 13.7,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "FaZe",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "GOSH",
+     "100 Thieves",
+     "PARIVISION",
+     "NIP",
+     "Eternal Fire"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "score": 4
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "-加油努力…",
+   "followers_wan": 13.3,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "9z"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "Eternal Fire",
+     "M80"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "解说伟伟",
+   "followers_wan": 12.7,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "NIP"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "GOSH",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "FlyQuest"
+    ]
+   },
+   "hits": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "老蕉Banous",
+   "followers_wan": 12.6,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "GOSH",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Lynn Vision"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "邪少年丶",
+   "followers_wan": 11.4,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "NIP"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "M80",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "FlyQuest"
+    ]
+   },
+   "hits": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "-邪恶之猫-",
+   "followers_wan": 9.05,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "Liquid"
+    ],
+    "adv": [
+     "GOSH",
+     "FaZe",
+     "100 Thieves",
+     "M80",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Lynn Vision"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 1
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "马龙MA1…",
+   "followers_wan": 8.96,
+   "last_coin": "silver",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "Liquid"
+    ],
+    "adv": [
+     "GOSH",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Lynn Vision"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 1
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "MTC君",
+   "followers_wan": 8.61,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "Eternal Fire"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "FlyQuest"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "CSGO雷恩",
+   "followers_wan": 8.58,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "FaZe",
+     "9z"
+    ],
+    "adv": [
+     "PARIVISION",
+     "Eternal Fire",
+     "100 Thieves",
+     "HEROIC",
+     "NIP",
+     "Lynn Vision"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "GOSH"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    true
+   ],
+   "score": 5
+  },
+  {
+   "region": "domestic",
+   "list": "A",
+   "name": "Chamri_C…",
+   "followers_wan": 8.34,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "Liquid",
+     "HEROIC"
+    ],
+    "adv": [
+     "PARIVISION",
+     "FaZe",
+     "100 Thieves",
+     "Eternal Fire",
+     "M80",
+     "9z"
+    ],
+    "0-3": [
+     "DENDELE",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false
+   ],
+   "score": 4
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "千纸鹤cs",
+   "followers_wan": 7.87,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "NIP",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "Eternal Fire",
+     "M80",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "DENDELE"
+    ]
+   },
+   "hits": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true
+   ],
+   "score": 5
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "许多鱼x",
+   "followers_wan": 7.45,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "FlyQuest",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "PARIVISION",
+     "NIP",
+     "DENDELE"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Lynn Vision"
+    ]
+   },
+   "hits": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 4
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "吼姆拉_I",
+   "followers_wan": 7.11,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "NIP",
+     "Liquid"
+    ],
+    "adv": [
+     "PARIVISION",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "Eternal Fire",
+     "M80"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "score": 4
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "椰汁糕_冬…",
+   "followers_wan": 6.15,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "Eternal Fire"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "M80",
+     "Wildcard",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 1
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "椰子c",
+   "followers_wan": 5.92,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "100 Thieves",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "GOSH",
+     "PARIVISION",
+     "NIP",
+     "Eternal Fire"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Wildcard"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "雨野澪",
+   "followers_wan": 5.22,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "NIP",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "PARIVISION",
+     "Eternal Fire",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "FlyQuest"
+    ]
+   },
+   "hits": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "score": 5
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "-小鸢w-",
+   "followers_wan": 4.76,
+   "last_coin": "silver",
+   "picks": {
+    "3-0": [
+     "Liquid",
+     "9z"
+    ],
+    "adv": [
+     "GOSH",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "NIP",
+     "PARIVISION"
+    ],
+    "0-3": [
+     "DENDELE",
+     "M80"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    true,
+    true,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "NinjaJam",
+   "followers_wan": 4.02,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "100 Thieves",
+     "FaZe"
+    ],
+    "adv": [
+     "Liquid",
+     "PARIVISION",
+     "FlyQuest",
+     "HEROIC",
+     "NIP",
+     "Lynn Vision"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "银杏YiNx…",
+   "followers_wan": 3.69,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "FaZe"
+    ],
+    "adv": [
+     "Liquid",
+     "GOSH",
+     "100 Thieves",
+     "HEROIC",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "解说吗喽…",
+   "followers_wan": 3.6,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "9z"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "GOSH",
+     "NIP",
+     "Lynn Vision"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "CS解说老张",
+   "followers_wan": 3.2,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "FaZe"
+    ],
+    "adv": [
+     "Liquid",
+     "GOSH",
+     "100 Thieves",
+     "HEROIC",
+     "NIP",
+     "Eternal Fire"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Lynn Vision"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "Vitality-…",
+   "followers_wan": 3.09,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "FlyQuest",
+     "Wildcard"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "GOSH",
+     "PARIVISION"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "score": 4
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "芬了个黎",
+   "followers_wan": 2.95,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "NIP"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "GOSH",
+     "Lynn Vision"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "score": 4
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "Kustyd",
+   "followers_wan": 2.92,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "GOSH",
+     "Lynn Vision"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "NIP",
+     "PARIVISION"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "小蜗Snail",
+   "followers_wan": 2.86,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "NIP",
+     "100 Thieves"
+    ],
+    "adv": [
+     "Liquid",
+     "PARIVISION",
+     "Eternal Fire",
+     "HEROIC",
+     "M80",
+     "9z"
+    ],
+    "0-3": [
+     "DENDELE",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    false
+   ],
+   "score": 5
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "折骨成诗…",
+   "followers_wan": 2.85,
+   "last_coin": "silver",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "NIP"
+    ],
+    "adv": [
+     "GOSH",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "Eternal Fire",
+     "FlyQuest"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Wildcard"
+    ]
+   },
+   "hits": [
+    false,
+    true,
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "勤奋的yoke",
+   "followers_wan": 2.67,
+   "last_coin": "silver",
+   "picks": {
+    "3-0": [
+     "NIP",
+     "100 Thieves"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "PARIVISION",
+     "HEROIC",
+     "Eternal Fire",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "FlyQuest"
+    ]
+   },
+   "hits": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "score": 4
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "抽象派666K",
+   "followers_wan": 2.59,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "100 Thieves"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "M80",
+     "FlyQuest",
+     "NIP",
+     "Lynn Vision"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "SauceSoy",
+   "followers_wan": 2.22,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "NIP",
+     "100 Thieves"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "PARIVISION",
+     "HEROIC",
+     "Eternal Fire",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "score": 4
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "CS正义老登",
+   "followers_wan": 1.65,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "NIP"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "Eternal Fire",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Lynn Vision"
+    ]
+   },
+   "hits": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "score": 4
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "今竞视界",
+   "followers_wan": 1.56,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "GOSH"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "k4Mi",
+   "followers_wan": 1.32,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "NIP",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "PARIVISION",
+     "M80",
+     "Lynn Vision",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "score": 4
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "隐者咸鱼",
+   "followers_wan": 1.27,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "Liquid",
+     "HEROIC"
+    ],
+    "adv": [
+     "PARIVISION",
+     "FaZe",
+     "100 Thieves",
+     "FlyQuest",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "苏可槑",
+   "followers_wan": 1.19,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "100 Thieves",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "GOSH",
+     "Eternal Fire",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "秋山Mio酱丶",
+   "followers_wan": 1.16,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "9z",
+     "GOSH"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "PARIVISION",
+     "M80",
+     "FlyQuest"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "DENDELE"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true
+   ],
+   "score": 4
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "B5对战平台",
+   "followers_wan": 1.05,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "NIP",
+     "100 Thieves"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "GOSH",
+     "HEROIC",
+     "PARIVISION",
+     "Lynn Vision"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false,
+    false
+   ],
+   "score": 4
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "ElysiaCS2",
+   "followers_wan": 1.04,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "NIP",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "GOSH",
+     "PARIVISION",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "DENDELE"
+    ]
+   },
+   "hits": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true
+   ],
+   "score": 5
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "三米七七",
+   "followers_wan": 0.1789,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "NIP",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "PARIVISION",
+     "Eternal Fire",
+     "M80"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "score": 5
+  },
+  {
+   "region": "domestic",
+   "list": "B",
+   "name": "原劫色",
+   "followers_wan": 0.1442,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "Liquid",
+     "FaZe"
+    ],
+    "adv": [
+     "Eternal Fire",
+     "Wildcard",
+     "100 Thieves",
+     "HEROIC",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Lynn Vision",
+     "FlyQuest"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "foreign",
+   "list": "A",
+   "name": "MrMaxim",
+   "followers_wan": 59.6,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "100 Thieves",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "GOSH",
+     "PARIVISION",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Lynn Vision"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "foreign",
+   "list": "A",
+   "name": "ceh9",
+   "followers_wan": 34.7,
+   "last_coin": "silver",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "FaZe"
+    ],
+    "adv": [
+     "Liquid",
+     "FlyQuest",
+     "100 Thieves",
+     "HEROIC",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Lynn Vision"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "foreign",
+   "list": "A",
+   "name": "dupreeh",
+   "followers_wan": 32.2,
+   "last_coin": "silver",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "Liquid"
+    ],
+    "adv": [
+     "GOSH",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "NIP",
+     "Eternal Fire"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Wildcard"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "foreign",
+   "list": "A",
+   "name": "TrilluXe",
+   "followers_wan": 31.5,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "NIP"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "GOSH",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "foreign",
+   "list": "A",
+   "name": "fl0m",
+   "followers_wan": 28.4,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "NIP"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "GOSH",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Lynn Vision"
+    ]
+   },
+   "hits": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "foreign",
+   "list": "A",
+   "name": "Pimp",
+   "followers_wan": 27.8,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "9z"
+    ],
+    "adv": [
+     "M80",
+     "FlyQuest",
+     "100 Thieves",
+     "DENDELE",
+     "Wildcard",
+     "Imperial"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Lynn Vision"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "foreign",
+   "list": "A",
+   "name": "OverDrive",
+   "followers_wan": 19.7,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "Liquid"
+    ],
+    "adv": [
+     "DENDELE",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 1
+  },
+  {
+   "region": "foreign",
+   "list": "A",
+   "name": "Snax",
+   "followers_wan": 16.8,
+   "last_coin": "silver",
+   "picks": {
+    "3-0": [
+     "NIP",
+     "FaZe"
+    ],
+    "adv": [
+     "Liquid",
+     "GOSH",
+     "PARIVISION",
+     "HEROIC",
+     "Lynn Vision",
+     "Wildcard"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "DENDELE"
+    ]
+   },
+   "hits": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true
+   ],
+   "score": 5
+  },
+  {
+   "region": "foreign",
+   "list": "A",
+   "name": "CS Tactics",
+   "followers_wan": 14.7,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "GOSH",
+     "NIP",
+     "M80"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Lynn Vision"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "foreign",
+   "list": "A",
+   "name": "Banks",
+   "followers_wan": 14.7,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "GOSH",
+     "100 Thieves",
+     "Eternal Fire",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "foreign",
+   "list": "A",
+   "name": "NartOut…",
+   "followers_wan": 14.7,
+   "last_coin": "silver",
+   "picks": {
+    "3-0": [
+     "NIP",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "GOSH",
+     "PARIVISION",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "score": 4
+  },
+  {
+   "region": "foreign",
+   "list": "A",
+   "name": "roottheg…",
+   "followers_wan": 13,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "GOSH",
+     "NIP",
+     "Eternal Fire"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Lynn Vision"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "foreign",
+   "list": "A",
+   "name": "YNk",
+   "followers_wan": 11.8,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "100 Thieves"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "GOSH",
+     "HEROIC",
+     "NIP",
+     "M80"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Lynn Vision"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 1
+  },
+  {
+   "region": "foreign",
+   "list": "A",
+   "name": "chopper",
+   "followers_wan": 11.4,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "NIP"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "GOSH",
+     "M80"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Lynn Vision"
+    ]
+   },
+   "hits": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "foreign",
+   "list": "A",
+   "name": "austincs",
+   "followers_wan": 10.1,
+   "last_coin": "silver",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "NIP"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "GOSH",
+     "Eternal Fire"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Lynn Vision"
+    ]
+   },
+   "hits": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "score": 4
+  },
+  {
+   "region": "foreign",
+   "list": "A",
+   "name": "Officialh…",
+   "followers_wan": 7.45,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "NIP",
+     "100 Thieves"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "GOSH",
+     "HEROIC",
+     "Lynn Vision",
+     "Imperial"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "DENDELE"
+    ]
+   },
+   "hits": [
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "score": 5
+  },
+  {
+   "region": "foreign",
+   "list": "A",
+   "name": "STYKO",
+   "followers_wan": 7.3,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "Liquid"
+    ],
+    "adv": [
+     "M80",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "NIP",
+     "DENDELE"
+    ],
+    "0-3": [
+     "Lynn Vision",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 1
+  },
+  {
+   "region": "foreign",
+   "list": "A",
+   "name": "hades",
+   "followers_wan": 5.9,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "100 Thieves",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "GOSH",
+     "PARIVISION",
+     "M80",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "FlyQuest"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "foreign",
+   "list": "A",
+   "name": "statsmei…",
+   "followers_wan": 5.7,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "NIP"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "Eternal Fire",
+     "9z"
+    ],
+    "0-3": [
+     "Lynn Vision",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "score": 4
+  },
+  {
+   "region": "foreign",
+   "list": "A",
+   "name": "Ozzny",
+   "followers_wan": 5.12,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "GOSH"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Lynn Vision"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "foreign",
+   "list": "A",
+   "name": "Scrawny",
+   "followers_wan": 4.6,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "NIP",
+     "100 Thieves"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "PARIVISION",
+     "HEROIC",
+     "M80",
+     "FlyQuest"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "foreign",
+   "list": "B",
+   "name": "MAJ3R",
+   "followers_wan": 4.52,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "GOSH"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "Eternal Fire",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Wildcard"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "foreign",
+   "list": "B",
+   "name": "voo",
+   "followers_wan": 2.9,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "Eternal Fire",
+     "NIP",
+     "M80"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "foreign",
+   "list": "B",
+   "name": "Mauisnake",
+   "followers_wan": 2.49,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "M80",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "foreign",
+   "list": "B",
+   "name": "Poloolpp",
+   "followers_wan": 2.0,
+   "last_coin": "silver",
+   "picks": {
+    "3-0": [
+     "NIP",
+     "100 Thieves"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "GOSH",
+     "HEROIC",
+     "PARIVISION",
+     "Wildcard"
+    ],
+    "0-3": [
+     "Lynn Vision",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "foreign",
+   "list": "B",
+   "name": "Leniniw",
+   "followers_wan": 1.74,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "FaZe"
+    ],
+    "adv": [
+     "Liquid",
+     "GOSH",
+     "100 Thieves",
+     "HEROIC",
+     "NIP",
+     "Eternal Fire"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Lynn Vision"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "foreign",
+   "list": "B",
+   "name": "B8 Esports",
+   "followers_wan": 1.7,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "NIP",
+     "FaZe"
+    ],
+    "adv": [
+     "Liquid",
+     "PARIVISION",
+     "100 Thieves",
+     "HEROIC",
+     "Eternal Fire",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "DENDELE"
+    ]
+   },
+   "hits": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true
+   ],
+   "score": 6
+  },
+  {
+   "region": "foreign",
+   "list": "B",
+   "name": "C0J0M0",
+   "followers_wan": 1.3,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "NIP"
+    ],
+    "adv": [
+     "Liquid",
+     "Eternal Fire",
+     "100 Thieves",
+     "HEROIC",
+     "M80",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Lynn Vision"
+    ]
+   },
+   "hits": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 4
+  },
+  {
+   "region": "foreign",
+   "list": "B",
+   "name": "FL4MUS",
+   "followers_wan": 1.23,
+   "last_coin": "silver",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "GOSH"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Wildcard"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "foreign",
+   "list": "B",
+   "name": "Hawka",
+   "followers_wan": 0.931,
+   "last_coin": "silver",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "100 Thieves"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "GOSH",
+     "HEROIC",
+     "NIP",
+     "M80"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 1
+  },
+  {
+   "region": "foreign",
+   "list": "B",
+   "name": "Vince",
+   "followers_wan": 0.772,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "9z"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "NIP",
+     "M80"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Wildcard"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "foreign",
+   "list": "B",
+   "name": "clife",
+   "followers_wan": 0.6457,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "NIP"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "GOSH",
+     "M80"
+    ],
+    "0-3": [
+     "DENDELE",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    false
+   ],
+   "score": 4
+  },
+  {
+   "region": "foreign",
+   "list": "B",
+   "name": "dusT",
+   "followers_wan": 0.629,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "GOSH",
+     "NIP",
+     "Eternal Fire"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Lynn Vision"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "foreign",
+   "list": "B",
+   "name": "Elfishguy",
+   "followers_wan": 0.589,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "NIP"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "GOSH",
+     "FlyQuest"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "foreign",
+   "list": "B",
+   "name": "Travis",
+   "followers_wan": 0.579,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "100 Thieves"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "Eternal Fire",
+     "HEROIC",
+     "NIP",
+     "M80"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Wildcard"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "foreign",
+   "list": "B",
+   "name": "liTTle",
+   "followers_wan": 0.5402,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "100 Thieves",
+     "Liquid"
+    ],
+    "adv": [
+     "PARIVISION",
+     "FaZe",
+     "Eternal Fire",
+     "HEROIC",
+     "NIP",
+     "M80"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Lynn Vision"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "foreign",
+   "list": "B",
+   "name": "npl",
+   "followers_wan": 0.4844,
+   "last_coin": "silver",
+   "picks": {
+    "3-0": [
+     "GOSH",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "PARIVISION",
+     "Eternal Fire",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "foreign",
+   "list": "B",
+   "name": "Magnojez",
+   "followers_wan": 0.4253,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "FaZe",
+     "M80"
+    ],
+    "adv": [
+     "Liquid",
+     "PARIVISION",
+     "100 Thieves",
+     "HEROIC",
+     "NIP",
+     "FlyQuest"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 3
+  },
+  {
+   "region": "foreign",
+   "list": "B",
+   "name": "kane",
+   "followers_wan": 0.2579,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "100 Thieves",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "GOSH",
+     "PARIVISION",
+     "NIP",
+     "M80"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "foreign",
+   "list": "B",
+   "name": "tedd",
+   "followers_wan": 0.203,
+   "last_coin": "silver",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "M80"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "GOSH",
+     "HEROIC",
+     "NIP",
+     "Eternal Fire"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Lynn Vision"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  {
+   "region": "foreign",
+   "list": "B",
+   "name": "markeloff",
+   "followers_wan": 0.1585,
+   "last_coin": "gold",
+   "picks": {
+    "3-0": [
+     "9z",
+     "HEROIC"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "PARIVISION",
+     "NIP",
+     "Eternal Fire"
+    ],
+    "0-3": [
+     "M80",
+     "GOSH"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "score": 5
+  },
+  {
+   "region": "foreign",
+   "list": "B",
+   "name": "s1zzi",
+   "followers_wan": 0.1165,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "FaZe"
+    ],
+    "adv": [
+     "Liquid",
+     "DENDELE",
+     "100 Thieves",
+     "HEROIC",
+     "NIP",
+     "9z"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "FlyQuest"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  }
+ ],
+ "consensus": {
+  "domestic": {
+   "region": "domestic",
+   "list": "B",
+   "name": "__CONSENSUS__",
+   "followers_wan": null,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "HEROIC"
+    ],
+    "adv": [
+     "FaZe",
+     "Liquid",
+     "100 Thieves",
+     "9z",
+     "NIP",
+     "HEROIC"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Imperial"
+    ]
+   },
+   "hits": [
+    false,
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 2
+  },
+  "foreign": {
+   "region": "foreign",
+   "list": "B",
+   "name": "__CONSENSUS__",
+   "followers_wan": null,
+   "last_coin": "none",
+   "picks": {
+    "3-0": [
+     "PARIVISION",
+     "NIP"
+    ],
+    "adv": [
+     "Liquid",
+     "FaZe",
+     "100 Thieves",
+     "HEROIC",
+     "NIP",
+     "GOSH"
+    ],
+    "0-3": [
+     "Chinggis Warriors",
+     "Lynn Vision"
+    ]
+   },
+   "hits": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "score": 3
+  }
+ },
+ "ours": {
+  "name": "我们 (Claude)",
+  "picks": {
+   "3-0": [
+    "PARIVISION",
+    "100 Thieves"
+   ],
+   "adv": [
+    "NIP",
+    "FaZe",
+    "HEROIC",
+    "Liquid",
+    "Eternal Fire",
+    "M80"
+   ],
+   "0-3": [
+    "Chinggis Warriors",
+    "Lynn Vision"
+   ]
+  },
+  "hits": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   true,
+   false,
+   false,
+   false
+  ],
+  "score": 2
+ },
+ "seed_chalk": {
+  "picks": [
+   "NIP",
+   "PARIVISION",
+   "HEROIC",
+   "FaZe",
+   "Liquid",
+   "Eternal Fire",
+   "100 Thieves",
+   "9z",
+   "Chinggis Warriors",
+   "Lynn Vision"
+  ],
+  "hits": [
+   true,
+   false,
+   false,
+   false,
+   true,
+   true,
+   true,
+   false,
+   false,
+   false
+  ],
+  "score": 4
+ }
+}
