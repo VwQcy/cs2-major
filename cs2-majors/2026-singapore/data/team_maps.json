@@ -1,0 +1,690 @@
+[
+ {
+  "team": "Astralis",
+  "code": "astr",
+  "stages": {
+   "第二阶段": "2-0"
+  },
+  "maps": {
+   "Ancient": [
+    1,
+    0
+   ],
+   "Inferno": [
+    1,
+    0
+   ]
+  },
+  "all": [
+   2,
+   0
+  ],
+  "round_diff": 6
+ },
+ {
+  "team": "FUT",
+  "code": "fut",
+  "stages": {
+   "第二阶段": "2-0"
+  },
+  "maps": {
+   "Cache": [
+    2,
+    0
+   ]
+  },
+  "all": [
+   2,
+   0
+  ],
+  "round_diff": 8
+ },
+ {
+  "team": "G2",
+  "code": "g2",
+  "stages": {
+   "第二阶段": "2-0"
+  },
+  "maps": {
+   "Ancient": [
+    1,
+    0
+   ],
+   "Mirage": [
+    1,
+    0
+   ]
+  },
+  "all": [
+   2,
+   0
+  ],
+  "round_diff": 8
+ },
+ {
+  "team": "The One",
+  "code": "1win",
+  "stages": {
+   "第二阶段": "2-0"
+  },
+  "maps": {
+   "Cache": [
+    1,
+    0
+   ],
+   "Mirage": [
+    1,
+    0
+   ]
+  },
+  "all": [
+   2,
+   0
+  ],
+  "round_diff": 6
+ },
+ {
+  "team": "FlyQuest",
+  "code": "fly",
+  "stages": {
+   "第一阶段": "3-0",
+   "第二阶段": "1-1"
+  },
+  "maps": {
+   "Cache": [
+    1,
+    1
+   ],
+   "Dust2": [
+    3,
+    0
+   ],
+   "Inferno": [
+    1,
+    0
+   ]
+  },
+  "all": [
+   5,
+   1
+  ],
+  "round_diff": 15
+ },
+ {
+  "team": "NIP",
+  "code": "nip",
+  "stages": {
+   "第一阶段": "3-0",
+   "第二阶段": "1-1"
+  },
+  "maps": {
+   "Ancient": [
+    2,
+    1
+   ],
+   "Inferno": [
+    1,
+    0
+   ],
+   "Mirage": [
+    2,
+    0
+   ]
+  },
+  "all": [
+   5,
+   1
+  ],
+  "round_diff": 24
+ },
+ {
+  "team": "Liquid",
+  "code": "liqu",
+  "stages": {
+   "第一阶段": "3-1",
+   "第二阶段": "1-1"
+  },
+  "maps": {
+   "Ancient": [
+    0,
+    1
+   ],
+   "Anubis": [
+    2,
+    0
+   ],
+   "Cache": [
+    1,
+    0
+   ],
+   "Inferno": [
+    0,
+    1
+   ],
+   "Mirage": [
+    1,
+    1
+   ],
+   "Nuke": [
+    1,
+    0
+   ]
+  },
+  "all": [
+   5,
+   3
+  ],
+  "round_diff": 8
+ },
+ {
+  "team": "PVISION",
+  "code": "pv",
+  "stages": {
+   "第一阶段": "3-1",
+   "第二阶段": "0-2"
+  },
+  "maps": {
+   "Ancient": [
+    2,
+    1
+   ],
+   "Anubis": [
+    1,
+    0
+   ],
+   "Dust2": [
+    1,
+    1
+   ],
+   "Inferno": [
+    0,
+    1
+   ]
+  },
+  "all": [
+   4,
+   3
+  ],
+  "round_diff": 13
+ },
+ {
+  "team": "100 Thieves",
+  "code": "100t",
+  "stages": {
+   "第一阶段": "3-2",
+   "第二阶段": "1-1"
+  },
+  "maps": {
+   "Ancient": [
+    1,
+    0
+   ],
+   "Cache": [
+    1,
+    1
+   ],
+   "Dust2": [
+    3,
+    0
+   ],
+   "Inferno": [
+    0,
+    1
+   ],
+   "Mirage": [
+    1,
+    1
+   ],
+   "Nuke": [
+    0,
+    2
+   ]
+  },
+  "all": [
+   6,
+   5
+  ],
+  "round_diff": 14
+ },
+ {
+  "team": "Eternal Fire",
+  "code": "ef",
+  "stages": {
+   "第一阶段": "3-1",
+   "第二阶段": "0-2"
+  },
+  "maps": {
+   "Anubis": [
+    2,
+    1
+   ],
+   "Cache": [
+    1,
+    1
+   ],
+   "Dust2": [
+    0,
+    2
+   ],
+   "Mirage": [
+    1,
+    0
+   ]
+  },
+  "all": [
+   4,
+   4
+  ],
+  "round_diff": 13
+ },
+ {
+  "team": "MIBR",
+  "code": "mibr",
+  "stages": {
+   "第二阶段": "1-1"
+  },
+  "maps": {
+   "Cache": [
+    0,
+    1
+   ],
+   "Mirage": [
+    1,
+    0
+   ]
+  },
+  "all": [
+   1,
+   1
+  ],
+  "round_diff": 0
+ },
+ {
+  "team": "NAVI",
+  "code": "navi",
+  "stages": {
+   "第二阶段": "1-1"
+  },
+  "maps": {
+   "Ancient": [
+    1,
+    1
+   ]
+  },
+  "all": [
+   1,
+   1
+  ],
+  "round_diff": 1
+ },
+ {
+  "team": "Nemiga",
+  "code": "nemi",
+  "stages": {
+   "第二阶段": "1-1"
+  },
+  "maps": {
+   "Ancient": [
+    1,
+    0
+   ],
+   "Mirage": [
+    0,
+    1
+   ]
+  },
+  "all": [
+   1,
+   1
+  ],
+  "round_diff": 6
+ },
+ {
+  "team": "The MongolZ",
+  "code": "mong",
+  "stages": {
+   "第二阶段": "1-1"
+  },
+  "maps": {
+   "Inferno": [
+    1,
+    0
+   ],
+   "Mirage": [
+    0,
+    1
+   ]
+  },
+  "all": [
+   1,
+   1
+  ],
+  "round_diff": 1
+ },
+ {
+  "team": "Lynn Vision",
+  "code": "lvg",
+  "stages": {
+   "第一阶段": "3-2",
+   "第二阶段": "0-2"
+  },
+  "maps": {
+   "Ancient": [
+    0,
+    3
+   ],
+   "Dust2": [
+    2,
+    1
+   ],
+   "Inferno": [
+    1,
+    1
+   ],
+   "Nuke": [
+    1,
+    0
+   ]
+  },
+  "all": [
+   4,
+   5
+  ],
+  "round_diff": -12
+ },
+ {
+  "team": "M80",
+  "code": "m80",
+  "stages": {
+   "第一阶段": "2-3"
+  },
+  "maps": {
+   "Anubis": [
+    0,
+    1
+   ],
+   "Cache": [
+    0,
+    1
+   ],
+   "Dust2": [
+    1,
+    1
+   ],
+   "Inferno": [
+    2,
+    0
+   ],
+   "Mirage": [
+    1,
+    2
+   ]
+  },
+  "all": [
+   4,
+   5
+  ],
+  "round_diff": -19
+ },
+ {
+  "team": "Wildcard",
+  "code": "wild",
+  "stages": {
+   "第一阶段": "2-3"
+  },
+  "maps": {
+   "Cache": [
+    0,
+    2
+   ],
+   "Dust2": [
+    1,
+    2
+   ],
+   "Mirage": [
+    1,
+    1
+   ],
+   "Nuke": [
+    2,
+    0
+   ]
+  },
+  "all": [
+   4,
+   5
+  ],
+  "round_diff": -4
+ },
+ {
+  "team": "9z",
+  "code": "9z",
+  "stages": {
+   "第一阶段": "1-3"
+  },
+  "maps": {
+   "Ancient": [
+    0,
+    1
+   ],
+   "Cache": [
+    1,
+    0
+   ],
+   "Dust2": [
+    0,
+    1
+   ],
+   "Inferno": [
+    0,
+    1
+   ],
+   "Mirage": [
+    1,
+    1
+   ],
+   "Nuke": [
+    1,
+    0
+   ]
+  },
+  "all": [
+   3,
+   4
+  ],
+  "round_diff": 0
+ },
+ {
+  "team": "Chinggis Warriors",
+  "code": "cw",
+  "stages": {
+   "第一阶段": "1-3"
+  },
+  "maps": {
+   "Ancient": [
+    1,
+    0
+   ],
+   "Cache": [
+    1,
+    0
+   ],
+   "Dust2": [
+    0,
+    3
+   ],
+   "Nuke": [
+    1,
+    2
+   ]
+  },
+  "all": [
+   3,
+   5
+  ],
+  "round_diff": -26
+ },
+ {
+  "team": "HEROIC",
+  "code": "hero",
+  "stages": {
+   "第一阶段": "2-3"
+  },
+  "maps": {
+   "Ancient": [
+    0,
+    1
+   ],
+   "Dust2": [
+    0,
+    1
+   ],
+   "Inferno": [
+    0,
+    1
+   ],
+   "Mirage": [
+    1,
+    1
+   ],
+   "Nuke": [
+    2,
+    1
+   ]
+  },
+  "all": [
+   3,
+   5
+  ],
+  "round_diff": 9
+ },
+ {
+  "team": "Imperial",
+  "code": "impe",
+  "stages": {
+   "第一阶段": "3-2",
+   "第二阶段": "0-2"
+  },
+  "maps": {
+   "Anubis": [
+    0,
+    1
+   ],
+   "Cache": [
+    1,
+    2
+   ],
+   "Dust2": [
+    1,
+    1
+   ],
+   "Inferno": [
+    0,
+    1
+   ],
+   "Mirage": [
+    1,
+    2
+   ],
+   "Nuke": [
+    1,
+    0
+   ]
+  },
+  "all": [
+   4,
+   7
+  ],
+  "round_diff": -7
+ },
+ {
+  "team": "FaZe",
+  "code": "faze",
+  "stages": {
+   "第一阶段": "1-3"
+  },
+  "maps": {
+   "Ancient": [
+    1,
+    0
+   ],
+   "Anubis": [
+    0,
+    1
+   ],
+   "Mirage": [
+    1,
+    1
+   ],
+   "Nuke": [
+    0,
+    2
+   ]
+  },
+  "all": [
+   2,
+   4
+  ],
+  "round_diff": -15
+ },
+ {
+  "team": "GOSH",
+  "code": "bc.g",
+  "stages": {
+   "第一阶段": "0-3"
+  },
+  "maps": {
+   "Ancient": [
+    0,
+    1
+   ],
+   "Dust2": [
+    1,
+    0
+   ],
+   "Mirage": [
+    0,
+    1
+   ],
+   "Nuke": [
+    0,
+    2
+   ]
+  },
+  "all": [
+   1,
+   4
+  ],
+  "round_diff": -20
+ },
+ {
+  "team": "DENDELE",
+  "code": "dend",
+  "stages": {
+   "第一阶段": "0-3"
+  },
+  "maps": {
+   "Ancient": [
+    0,
+    1
+   ],
+   "Anubis": [
+    0,
+    1
+   ],
+   "Cache": [
+    0,
+    1
+   ],
+   "Mirage": [
+    0,
+    1
+   ]
+  },
+  "all": [
+   0,
+   4
+  ],
+  "round_diff": -29
+ }
+]

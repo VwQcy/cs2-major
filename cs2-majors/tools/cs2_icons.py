@@ -1,16 +1,20 @@
-"""Download CS2 team logos (from majors.im) and map thumbnails, saved as small WebP icons.
+"""Download CS2 team logos (as majors.im shows them) and map thumbnails, saved as small WebP icons.
 
 Usage:
-  python3 cs2_icons.py <majors.im event path> <majors.im asset folder> <out-dir> <team-code> [<team-code> ...]
-Example:
-  python3 cs2_icons.py /2026/singapore 2026-singapore ./icons nip pv hero faze
+  NODE_PATH=$(npm root -g) node majors_view.js /2026/singapore --logos logos.json
+  python3 cs2_icons.py logos.json <out-dir>            # e.g. cs2-majors/2026-singapore/icons
 
-Team codes are the ones majors_im.py prints (e.g. "nip", "pv", "bc.g").
-Logos come from https://assets.majors.im/events/cs2/major/<asset folder>/<code>.png.
+logos.json maps each majors.im team code to the logo URL the page actually displays.
+majors.im uses two kinds of logo:
+  assets.majors.im/events/cs2/major/<event>/<code>.png   one image for both themes
+  majors.im/team-logos/<name>-dark.png / -light.png      separate images for the dark and light theme
+Writes team_<code>.webp (96x96, for light backgrounds), plus team_<code>-dark.webp when majors.im
+has a dark-theme version, and map_<name>.webp (256x144). Codes lose their dots (bc.g -> team_bcg).
 Map thumbnails are in-game screenshots from the public repo ghostcap-gaming/cs2-map-images.
-Needs Pillow. Writes team_<code>.webp (96x96) and map_<name>.webp (256x144).
+Needs Pillow.
 """
 import io
+import json
 import os
 import sys
 import time
@@ -33,25 +37,40 @@ def get(url):
     raise RuntimeError('download failed: ' + url)
 
 
+def save_logo(raw, path):
+    im = Image.open(io.BytesIO(raw)).convert('RGBA')
+    im = im.crop(im.getbbox() or (0, 0, im.width, im.height))
+    im.thumbnail((96, 96), Image.LANCZOS)
+    canvas = Image.new('RGBA', (96, 96), (0, 0, 0, 0))
+    canvas.paste(im, ((96 - im.width) // 2, (96 - im.height) // 2), im)
+    canvas.save(path, 'WEBP', quality=90, method=6)
+
+
 def main():
-    _event, folder, out = sys.argv[1:4]
-    codes = sys.argv[4:]
+    logos_file, out = sys.argv[1:3]
     os.makedirs(out, exist_ok=True)
-    for code in codes:
-        im = Image.open(io.BytesIO(get(f'https://assets.majors.im/events/cs2/major/{folder}/{code}.png'))).convert('RGBA')
-        im = im.crop(im.getbbox() or (0, 0, im.width, im.height))
-        im.thumbnail((96, 96), Image.LANCZOS)
-        canvas = Image.new('RGBA', (96, 96), (0, 0, 0, 0))
-        canvas.paste(im, ((96 - im.width) // 2, (96 - im.height) // 2), im)
-        canvas.save(os.path.join(out, 'team_' + code.replace('.', '') + '.webp'), 'WEBP', quality=90, method=6)
-        print('logo', code)
+    with open(logos_file) as f:
+        logos = json.load(f)
+    for code, url in sorted(logos.items()):
+        name = 'team_' + code.replace('.', '')
+        if '/team-logos/' in url and url.endswith('-dark.png'):
+            save_logo(get(url[:-len('-dark.png')] + '-light.png'), os.path.join(out, name + '.webp'))
+            save_logo(get(url), os.path.join(out, name + '-dark.webp'))
+            print('logo', code, '(light + dark)')
+        else:
+            save_logo(get(url), os.path.join(out, name + '.webp'))
+            print('logo', code)
+        time.sleep(0.5)
     for m in MAPS:
+        path = os.path.join(out, 'map_' + m[3:] + '.webp')
+        if os.path.exists(path):
+            continue
         im = Image.open(io.BytesIO(get(f'https://raw.githubusercontent.com/ghostcap-gaming/cs2-map-images/main/cs2/{m}.png'))).convert('RGB')
         w, h = im.size
         tw = int(h * 16 / 9)
         if tw < w:
             im = im.crop(((w - tw) // 2, 0, (w - tw) // 2 + tw, h))
-        im.resize((256, 144), Image.LANCZOS).save(os.path.join(out, 'map_' + m[3:] + '.webp'), 'WEBP', quality=78, method=6)
+        im.resize((256, 144), Image.LANCZOS).save(path, 'WEBP', quality=78, method=6)
         print('map', m)
         time.sleep(1)
 

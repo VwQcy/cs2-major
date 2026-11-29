@@ -1,4 +1,4 @@
-"""Read an event's data from majors.im (seeds, VRS ranks, regions, played scores).
+"""Read an event's data from majors.im (team list, Valve world ranks (VRS), regions, played scores).
 
 majors.im is a single-page app; each event's data ships inside a JavaScript chunk.
 This script finds the chunk for an event path and parses it.
@@ -7,7 +7,8 @@ Usage:  python3 majors_im.py /2026/singapore [out.json]
 
 Output:
   teams:  {"0": [...], "1": [...], ...}   stage index (0 = Stage 1) -> team rows
-          row = code, name, seed, region, and vrs_rank (or "note", e.g. "Stage 1 3-0")
+          row = code, name, seed (majors.im's team order, used for Swiss pairing), region,
+                and vrs_rank (or "note", e.g. "3-0" for a team coming from the previous stage)
   scores: {"0": {"teamA-teamB": [[13, 6], ...]}, ...}   map scores, teamA's rounds first
 """
 import json
@@ -79,7 +80,7 @@ def main():
             with open(sys.argv[2], 'w') as f:
                 f.write(text)
         for stage, rows in teams.items():
-            print(f'stage {int(stage) + 1}: ' + ', '.join(f"#{r['seed']} {r['name']}" for r in rows))
+            print(f'stage {int(stage) + 1}: ' + ', '.join(f"{r['name']} ({r.get('vrs_rank', r.get('note'))})" for r in rows))
         for stage, sc in scores.items():
             print(f'stage {int(stage) + 1}: {len(sc)} results')
         return

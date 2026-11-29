@@ -1,0 +1,984 @@
+[
+ {
+  "stage": "第一阶段",
+  "id": 133423,
+  "start": "2026-11-24T04:00",
+  "bo": 1,
+  "team_a": "9z",
+  "team_b": "Lynn Vision",
+  "winner": "Lynn Vision",
+  "loser": "9z",
+  "series": "11-13",
+  "maps": [
+   {
+    "map": "Inferno",
+    "a": 11,
+    "b": 13
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 133420,
+  "start": "2026-11-24T04:00",
+  "bo": 1,
+  "team_a": "HEROIC",
+  "team_b": "Imperial",
+  "winner": "Imperial",
+  "loser": "HEROIC",
+  "series": "6-13",
+  "maps": [
+   {
+    "map": "Mirage",
+    "a": 6,
+    "b": 13
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 133419,
+  "start": "2026-11-24T05:00",
+  "bo": 1,
+  "team_a": "NIP",
+  "team_b": "M80",
+  "winner": "NIP",
+  "loser": "M80",
+  "series": "13-10",
+  "maps": [
+   {
+    "map": "Mirage",
+    "a": 13,
+    "b": 10
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 133424,
+  "start": "2026-11-24T05:25",
+  "bo": 1,
+  "team_a": "100 Thieves",
+  "team_b": "Chinggis Warriors",
+  "winner": "100 Thieves",
+  "loser": "Chinggis Warriors",
+  "series": "13-6",
+  "maps": [
+   {
+    "map": "Dust2",
+    "a": 13,
+    "b": 6
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 133417,
+  "start": "2026-11-24T06:10",
+  "bo": 1,
+  "team_a": "Liquid",
+  "team_b": "GOSH",
+  "winner": "Liquid",
+  "loser": "GOSH",
+  "series": "13-1",
+  "maps": [
+   {
+    "map": "Nuke",
+    "a": 13,
+    "b": 1
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 133418,
+  "start": "2026-11-24T06:25",
+  "bo": 1,
+  "team_a": "PVISION",
+  "team_b": "DENDELE",
+  "winner": "PVISION",
+  "loser": "DENDELE",
+  "series": "13-3",
+  "maps": [
+   {
+    "map": "Ancient",
+    "a": 13,
+    "b": 3
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 133421,
+  "start": "2026-11-24T07:00",
+  "bo": 1,
+  "team_a": "FaZe",
+  "team_b": "Wildcard",
+  "winner": "Wildcard",
+  "loser": "FaZe",
+  "series": "9-13",
+  "maps": [
+   {
+    "map": "Nuke",
+    "a": 9,
+    "b": 13
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 133422,
+  "start": "2026-11-24T07:15",
+  "bo": 1,
+  "team_a": "Eternal Fire",
+  "team_b": "FlyQuest",
+  "winner": "FlyQuest",
+  "loser": "Eternal Fire",
+  "series": "7-13",
+  "maps": [
+   {
+    "map": "Dust2",
+    "a": 7,
+    "b": 13
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 134374,
+  "start": "2026-11-24T08:45",
+  "bo": 1,
+  "team_a": "HEROIC",
+  "team_b": "Chinggis Warriors",
+  "winner": "HEROIC",
+  "loser": "Chinggis Warriors",
+  "series": "13-3",
+  "maps": [
+   {
+    "map": "Nuke",
+    "a": 13,
+    "b": 3
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 134375,
+  "start": "2026-11-24T08:45",
+  "bo": 1,
+  "team_a": "NIP",
+  "team_b": "Lynn Vision",
+  "winner": "NIP",
+  "loser": "Lynn Vision",
+  "series": "13-10",
+  "maps": [
+   {
+    "map": "Ancient",
+    "a": 13,
+    "b": 10
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 134376,
+  "start": "2026-11-24T09:35",
+  "bo": 1,
+  "team_a": "9z",
+  "team_b": "M80",
+  "winner": "M80",
+  "loser": "9z",
+  "series": "8-13",
+  "maps": [
+   {
+    "map": "Mirage",
+    "a": 8,
+    "b": 13
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 134377,
+  "start": "2026-11-24T10:00",
+  "bo": 1,
+  "team_a": "100 Thieves",
+  "team_b": "Imperial",
+  "winner": "Imperial",
+  "loser": "100 Thieves",
+  "series": "11-13",
+  "maps": [
+   {
+    "map": "Nuke",
+    "a": 11,
+    "b": 13
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 134378,
+  "start": "2026-11-24T10:50",
+  "bo": 1,
+  "team_a": "Eternal Fire",
+  "team_b": "DENDELE",
+  "winner": "Eternal Fire",
+  "loser": "DENDELE",
+  "series": "13-8",
+  "maps": [
+   {
+    "map": "Anubis",
+    "a": 13,
+    "b": 8
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 134379,
+  "start": "2026-11-24T11:00",
+  "bo": 1,
+  "team_a": "PVISION",
+  "team_b": "FlyQuest",
+  "winner": "FlyQuest",
+  "loser": "PVISION",
+  "series": "9-13",
+  "maps": [
+   {
+    "map": "Dust2",
+    "a": 9,
+    "b": 13
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 134381,
+  "start": "2026-11-24T12:00",
+  "bo": 1,
+  "team_a": "Liquid",
+  "team_b": "Wildcard",
+  "winner": "Liquid",
+  "loser": "Wildcard",
+  "series": "13-8",
+  "maps": [
+   {
+    "map": "Mirage",
+    "a": 13,
+    "b": 8
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 134380,
+  "start": "2026-11-24T12:10",
+  "bo": 1,
+  "team_a": "FaZe",
+  "team_b": "GOSH",
+  "winner": "FaZe",
+  "loser": "GOSH",
+  "series": "13-3",
+  "maps": [
+   {
+    "map": "Mirage",
+    "a": 13,
+    "b": 3
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 134383,
+  "start": "2026-11-25T06:00",
+  "bo": 1,
+  "team_a": "Eternal Fire",
+  "team_b": "100 Thieves",
+  "winner": "Eternal Fire",
+  "loser": "100 Thieves",
+  "series": "13-6",
+  "maps": [
+   {
+    "map": "Mirage",
+    "a": 13,
+    "b": 6
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 134382,
+  "start": "2026-11-25T06:00",
+  "bo": 1,
+  "team_a": "HEROIC",
+  "team_b": "M80",
+  "winner": "M80",
+  "loser": "HEROIC",
+  "series": "10-13",
+  "maps": [
+   {
+    "map": "Inferno",
+    "a": 10,
+    "b": 13
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 134385,
+  "start": "2026-11-25T07:00",
+  "bo": 1,
+  "team_a": "Wildcard",
+  "team_b": "Lynn Vision",
+  "winner": "Lynn Vision",
+  "loser": "Wildcard",
+  "series": "8-13",
+  "maps": [
+   {
+    "map": "Dust2",
+    "a": 8,
+    "b": 13
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 134384,
+  "start": "2026-11-25T07:15",
+  "bo": 1,
+  "team_a": "PVISION",
+  "team_b": "FaZe",
+  "winner": "PVISION",
+  "loser": "FaZe",
+  "series": "13-10",
+  "maps": [
+   {
+    "map": "Anubis",
+    "a": 13,
+    "b": 10
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 134386,
+  "start": "2026-11-25T08:10",
+  "bo": 3,
+  "team_a": "9z",
+  "team_b": "DENDELE",
+  "winner": "9z",
+  "loser": "DENDELE",
+  "series": "2-0",
+  "maps": [
+   {
+    "map": "Mirage",
+    "a": 13,
+    "b": 5
+   },
+   {
+    "map": "Cache",
+    "a": 13,
+    "b": 7
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 134387,
+  "start": "2026-11-25T08:30",
+  "bo": 3,
+  "team_a": "Imperial",
+  "team_b": "FlyQuest",
+  "winner": "FlyQuest",
+  "loser": "Imperial",
+  "series": "0-2",
+  "maps": [
+   {
+    "map": "Dust2",
+    "a": 11,
+    "b": 13
+   },
+   {
+    "map": "Cache",
+    "a": 9,
+    "b": 13
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 134389,
+  "start": "2026-11-25T10:10",
+  "bo": 3,
+  "team_a": "GOSH",
+  "team_b": "Chinggis Warriors",
+  "winner": "Chinggis Warriors",
+  "loser": "GOSH",
+  "series": "1-2",
+  "maps": [
+   {
+    "map": "Ancient",
+    "a": 11,
+    "b": 13
+   },
+   {
+    "map": "Dust2",
+    "a": 13,
+    "b": 6
+   },
+   {
+    "map": "Nuke",
+    "a": 10,
+    "b": 13
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 134388,
+  "start": "2026-11-25T11:00",
+  "bo": 3,
+  "team_a": "NIP",
+  "team_b": "Liquid",
+  "winner": "NIP",
+  "loser": "Liquid",
+  "series": "2-0",
+  "maps": [
+   {
+    "map": "Inferno",
+    "a": 13,
+    "b": 3
+   },
+   {
+    "map": "Ancient",
+    "a": 13,
+    "b": 8
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 134391,
+  "start": "2026-11-26T06:00",
+  "bo": 3,
+  "team_a": "HEROIC",
+  "team_b": "FaZe",
+  "winner": "HEROIC",
+  "loser": "FaZe",
+  "series": "2-1",
+  "maps": [
+   {
+    "map": "Mirage",
+    "a": 13,
+    "b": 3
+   },
+   {
+    "map": "Ancient",
+    "a": 11,
+    "b": 13
+   },
+   {
+    "map": "Nuke",
+    "a": 13,
+    "b": 3
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 134390,
+  "start": "2026-11-26T06:00",
+  "bo": 3,
+  "team_a": "M80",
+  "team_b": "Eternal Fire",
+  "winner": "Eternal Fire",
+  "loser": "M80",
+  "series": "1-2",
+  "maps": [
+   {
+    "map": "Dust2",
+    "a": 13,
+    "b": 6
+   },
+   {
+    "map": "Anubis",
+    "a": 3,
+    "b": 13
+   },
+   {
+    "map": "Cache",
+    "a": 4,
+    "b": 13
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 134393,
+  "start": "2026-11-26T09:00",
+  "bo": 3,
+  "team_a": "Lynn Vision",
+  "team_b": "PVISION",
+  "winner": "PVISION",
+  "loser": "Lynn Vision",
+  "series": "0-2",
+  "maps": [
+   {
+    "map": "Ancient",
+    "a": 7,
+    "b": 13
+   },
+   {
+    "map": "Dust2",
+    "a": 10,
+    "b": 13
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 134392,
+  "start": "2026-11-26T09:10",
+  "bo": 3,
+  "team_a": "100 Thieves",
+  "team_b": "9z",
+  "winner": "100 Thieves",
+  "loser": "9z",
+  "series": "2-1",
+  "maps": [
+   {
+    "map": "Nuke",
+    "a": 5,
+    "b": 13
+   },
+   {
+    "map": "Dust2",
+    "a": 13,
+    "b": 6
+   },
+   {
+    "map": "Ancient",
+    "a": 13,
+    "b": 5
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 134395,
+  "start": "2026-11-26T11:20",
+  "bo": 3,
+  "team_a": "Imperial",
+  "team_b": "Liquid",
+  "winner": "Liquid",
+  "loser": "Imperial",
+  "series": "0-2",
+  "maps": [
+   {
+    "map": "Anubis",
+    "a": 7,
+    "b": 13
+   },
+   {
+    "map": "Cache",
+    "a": 13,
+    "b": 16
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 134394,
+  "start": "2026-11-26T12:10",
+  "bo": 3,
+  "team_a": "Wildcard",
+  "team_b": "Chinggis Warriors",
+  "winner": "Wildcard",
+  "loser": "Chinggis Warriors",
+  "series": "2-1",
+  "maps": [
+   {
+    "map": "Dust2",
+    "a": 13,
+    "b": 7
+   },
+   {
+    "map": "Cache",
+    "a": 11,
+    "b": 13
+   },
+   {
+    "map": "Nuke",
+    "a": 19,
+    "b": 16
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 134396,
+  "start": "2026-11-27T06:00",
+  "bo": 3,
+  "team_a": "Lynn Vision",
+  "team_b": "HEROIC",
+  "winner": "Lynn Vision",
+  "loser": "HEROIC",
+  "series": "2-0",
+  "maps": [
+   {
+    "map": "Nuke",
+    "a": 13,
+    "b": 11
+   },
+   {
+    "map": "Dust2",
+    "a": 13,
+    "b": 6
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 134397,
+  "start": "2026-11-27T08:30",
+  "bo": 3,
+  "team_a": "Imperial",
+  "team_b": "Wildcard",
+  "winner": "Imperial",
+  "loser": "Wildcard",
+  "series": "2-1",
+  "maps": [
+   {
+    "map": "Dust2",
+    "a": 13,
+    "b": 11
+   },
+   {
+    "map": "Mirage",
+    "a": 11,
+    "b": 13
+   },
+   {
+    "map": "Cache",
+    "a": 13,
+    "b": 8
+   }
+  ]
+ },
+ {
+  "stage": "第一阶段",
+  "id": 134398,
+  "start": "2026-11-27T12:10",
+  "bo": 3,
+  "team_a": "M80",
+  "team_b": "100 Thieves",
+  "winner": "100 Thieves",
+  "loser": "M80",
+  "series": "1-2",
+  "maps": [
+   {
+    "map": "Dust2",
+    "a": 6,
+    "b": 13
+   },
+   {
+    "map": "Inferno",
+    "a": 13,
+    "b": 10
+   },
+   {
+    "map": "Mirage",
+    "a": 5,
+    "b": 13
+   }
+  ]
+ },
+ {
+  "stage": "第二阶段",
+  "id": 134405,
+  "start": "2026-11-28T04:00",
+  "bo": 1,
+  "team_a": "The MongolZ",
+  "team_b": "Lynn Vision",
+  "winner": "The MongolZ",
+  "loser": "Lynn Vision",
+  "series": "13-9",
+  "maps": [
+   {
+    "map": "Inferno",
+    "a": 13,
+    "b": 9
+   }
+  ]
+ },
+ {
+  "stage": "第二阶段",
+  "id": 134399,
+  "start": "2026-11-28T04:00",
+  "bo": 1,
+  "team_a": "FUT",
+  "team_b": "FlyQuest",
+  "winner": "FUT",
+  "loser": "FlyQuest",
+  "series": "13-10",
+  "maps": [
+   {
+    "map": "Cache",
+    "a": 13,
+    "b": 10
+   }
+  ]
+ },
+ {
+  "stage": "第二阶段",
+  "id": 134400,
+  "start": "2026-11-28T05:10",
+  "bo": 1,
+  "team_a": "Nemiga",
+  "team_b": "NIP",
+  "winner": "NIP",
+  "loser": "Nemiga",
+  "series": "7-13",
+  "maps": [
+   {
+    "map": "Mirage",
+    "a": 7,
+    "b": 13
+   }
+  ]
+ },
+ {
+  "stage": "第二阶段",
+  "id": 134403,
+  "start": "2026-11-28T05:10",
+  "bo": 1,
+  "team_a": "Astralis",
+  "team_b": "Imperial",
+  "winner": "Astralis",
+  "loser": "Imperial",
+  "series": "13-9",
+  "maps": [
+   {
+    "map": "Inferno",
+    "a": 13,
+    "b": 9
+   }
+  ]
+ },
+ {
+  "stage": "第二阶段",
+  "id": 134401,
+  "start": "2026-11-28T06:15",
+  "bo": 1,
+  "team_a": "G2",
+  "team_b": "Liquid",
+  "winner": "G2",
+  "loser": "Liquid",
+  "series": "13-8",
+  "maps": [
+   {
+    "map": "Mirage",
+    "a": 13,
+    "b": 8
+   }
+  ]
+ },
+ {
+  "stage": "第二阶段",
+  "id": 134402,
+  "start": "2026-11-28T06:15",
+  "bo": 1,
+  "team_a": "The One",
+  "team_b": "Eternal Fire",
+  "winner": "The One",
+  "loser": "Eternal Fire",
+  "series": "13-10",
+  "maps": [
+   {
+    "map": "Cache",
+    "a": 13,
+    "b": 10
+   }
+  ]
+ },
+ {
+  "stage": "第二阶段",
+  "id": 134404,
+  "start": "2026-11-28T07:15",
+  "bo": 1,
+  "team_a": "NAVI",
+  "team_b": "PVISION",
+  "winner": "NAVI",
+  "loser": "PVISION",
+  "series": "13-10",
+  "maps": [
+   {
+    "map": "Ancient",
+    "a": 13,
+    "b": 10
+   }
+  ]
+ },
+ {
+  "stage": "第二阶段",
+  "id": 134406,
+  "start": "2026-11-28T07:25",
+  "bo": 1,
+  "team_a": "MIBR",
+  "team_b": "100 Thieves",
+  "winner": "100 Thieves",
+  "loser": "MIBR",
+  "series": "11-13",
+  "maps": [
+   {
+    "map": "Cache",
+    "a": 11,
+    "b": 13
+   }
+  ]
+ },
+ {
+  "stage": "第二阶段",
+  "id": 134408,
+  "start": "2026-11-28T09:20",
+  "bo": 1,
+  "team_a": "G2",
+  "team_b": "NIP",
+  "winner": "G2",
+  "loser": "NIP",
+  "series": "13-10",
+  "maps": [
+   {
+    "map": "Ancient",
+    "a": 13,
+    "b": 10
+   }
+  ]
+ },
+ {
+  "stage": "第二阶段",
+  "id": 134407,
+  "start": "2026-11-28T09:20",
+  "bo": 1,
+  "team_a": "Nemiga",
+  "team_b": "Lynn Vision",
+  "winner": "Nemiga",
+  "loser": "Lynn Vision",
+  "series": "13-1",
+  "maps": [
+   {
+    "map": "Ancient",
+    "a": 13,
+    "b": 1
+   }
+  ]
+ },
+ {
+  "stage": "第二阶段",
+  "id": 134409,
+  "start": "2026-11-28T10:10",
+  "bo": 1,
+  "team_a": "Liquid",
+  "team_b": "Eternal Fire",
+  "winner": "Liquid",
+  "loser": "Eternal Fire",
+  "series": "19-17",
+  "maps": [
+   {
+    "map": "Anubis",
+    "a": 19,
+    "b": 17
+   }
+  ]
+ },
+ {
+  "stage": "第二阶段",
+  "id": 134410,
+  "start": "2026-11-28T10:30",
+  "bo": 1,
+  "team_a": "The One",
+  "team_b": "The MongolZ",
+  "winner": "The One",
+  "loser": "The MongolZ",
+  "series": "13-10",
+  "maps": [
+   {
+    "map": "Mirage",
+    "a": 13,
+    "b": 10
+   }
+  ]
+ },
+ {
+  "stage": "第二阶段",
+  "id": 134412,
+  "start": "2026-11-28T11:40",
+  "bo": 1,
+  "team_a": "FUT",
+  "team_b": "100 Thieves",
+  "winner": "FUT",
+  "loser": "100 Thieves",
+  "series": "13-8",
+  "maps": [
+   {
+    "map": "Cache",
+    "a": 13,
+    "b": 8
+   }
+  ]
+ },
+ {
+  "stage": "第二阶段",
+  "id": 134411,
+  "start": "2026-11-28T12:00",
+  "bo": 1,
+  "team_a": "MIBR",
+  "team_b": "Imperial",
+  "winner": "MIBR",
+  "loser": "Imperial",
+  "series": "16-14",
+  "maps": [
+   {
+    "map": "Mirage",
+    "a": 16,
+    "b": 14
+   }
+  ]
+ },
+ {
+  "stage": "第二阶段",
+  "id": 134414,
+  "start": "2026-11-28T12:45",
+  "bo": 1,
+  "team_a": "NAVI",
+  "team_b": "Astralis",
+  "winner": "Astralis",
+  "loser": "NAVI",
+  "series": "11-13",
+  "maps": [
+   {
+    "map": "Ancient",
+    "a": 11,
+    "b": 13
+   }
+  ]
+ },
+ {
+  "stage": "第二阶段",
+  "id": 134413,
+  "start": "2026-11-28T13:30",
+  "bo": 1,
+  "team_a": "FlyQuest",
+  "team_b": "PVISION",
+  "winner": "FlyQuest",
+  "loser": "PVISION",
+  "series": "16-14",
+  "maps": [
+   {
+    "map": "Inferno",
+    "a": 16,
+    "b": 14
+   }
+  ]
+ }
+]

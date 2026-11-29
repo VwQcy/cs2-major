@@ -1,0 +1,673 @@
+{
+ "event": "/2026/singapore",
+ "teams": {
+  "0": [
+   {
+    "code": "nip",
+    "name": "Ninjas in Pyjamas",
+    "seed": 1,
+    "region": "EU",
+    "vrs_rank": 15
+   },
+   {
+    "code": "pv",
+    "name": "PVISION",
+    "seed": 2,
+    "region": "EU",
+    "vrs_rank": 16
+   },
+   {
+    "code": "hero",
+    "name": "HEROIC",
+    "seed": 3,
+    "region": "EU",
+    "vrs_rank": 18
+   },
+   {
+    "code": "faze",
+    "name": "FaZe Clan",
+    "seed": 4,
+    "region": "EU",
+    "vrs_rank": 20
+   },
+   {
+    "code": "liqu",
+    "name": "Team Liquid",
+    "seed": 5,
+    "region": "AM",
+    "vrs_rank": 21
+   },
+   {
+    "code": "ef",
+    "name": "Eternal Fire",
+    "seed": 6,
+    "region": "EU",
+    "vrs_rank": 22
+   },
+   {
+    "code": "100t",
+    "name": "100 Thieves",
+    "seed": 7,
+    "region": "EU",
+    "vrs_rank": 23
+   },
+   {
+    "code": "9z",
+    "name": "9z Team",
+    "seed": 8,
+    "region": "AM",
+    "vrs_rank": 24
+   },
+   {
+    "code": "m80",
+    "name": "M80",
+    "seed": 9,
+    "region": "AM",
+    "vrs_rank": 25
+   },
+   {
+    "code": "dend",
+    "name": "DENDELE",
+    "seed": 10,
+    "region": "AM",
+    "vrs_rank": 29
+   },
+   {
+    "code": "impe",
+    "name": "Imperial Esports",
+    "seed": 11,
+    "region": "AM",
+    "vrs_rank": 35
+   },
+   {
+    "code": "wild",
+    "name": "Wildcard",
+    "seed": 12,
+    "region": "AM",
+    "vrs_rank": 38
+   },
+   {
+    "code": "bc.g",
+    "name": "GOSH",
+    "seed": 13,
+    "region": "AP",
+    "vrs_rank": 45
+   },
+   {
+    "code": "fly",
+    "name": "FlyQuest",
+    "seed": 14,
+    "region": "AP",
+    "vrs_rank": 48
+   },
+   {
+    "code": "cw",
+    "name": "Chinggis Warriors",
+    "seed": 15,
+    "region": "AP",
+    "vrs_rank": 55
+   },
+   {
+    "code": "lvg",
+    "name": "Lynn Vision Gaming",
+    "seed": 16,
+    "region": "AP",
+    "vrs_rank": 56
+   }
+  ],
+  "1": [
+   {
+    "code": "fut",
+    "name": "FUT Esports",
+    "seed": 1,
+    "region": "EU",
+    "vrs_rank": 8
+   },
+   {
+    "code": "nemi",
+    "name": "Nemiga Gaming",
+    "seed": 2,
+    "region": "EU",
+    "vrs_rank": 10
+   },
+   {
+    "code": "g2",
+    "name": "G2 Esports",
+    "seed": 3,
+    "region": "EU",
+    "vrs_rank": 11
+   },
+   {
+    "code": "1win",
+    "name": "The One",
+    "seed": 4,
+    "region": "EU",
+    "vrs_rank": 12
+   },
+   {
+    "code": "navi",
+    "name": "Natus Vincere",
+    "seed": 5,
+    "region": "EU",
+    "vrs_rank": 13
+   },
+   {
+    "code": "astr",
+    "name": "Astralis",
+    "seed": 6,
+    "region": "EU",
+    "vrs_rank": 14
+   },
+   {
+    "code": "mong",
+    "name": "The MongolZ",
+    "seed": 7,
+    "region": "AP",
+    "vrs_rank": 17
+   },
+   {
+    "code": "mibr",
+    "name": "MIBR",
+    "seed": 8,
+    "region": "AM",
+    "vrs_rank": 19
+   },
+   {
+    "code": "fly",
+    "name": "FlyQuest",
+    "seed": 9,
+    "region": "AP",
+    "note": "3-0"
+   },
+   {
+    "code": "nip",
+    "name": "Ninjas in Pyjamas",
+    "seed": 10,
+    "region": "EU",
+    "note": "3-0"
+   },
+   {
+    "code": "liqu",
+    "name": "Team Liquid",
+    "seed": 11,
+    "region": "AM",
+    "note": "3-1"
+   },
+   {
+    "code": "ef",
+    "name": "Eternal Fire",
+    "seed": 12,
+    "region": "EU",
+    "note": "3-1"
+   },
+   {
+    "code": "pv",
+    "name": "PVISION",
+    "seed": 13,
+    "region": "EU",
+    "note": "3-1"
+   },
+   {
+    "code": "impe",
+    "name": "Imperial Esports",
+    "seed": 14,
+    "region": "AM",
+    "note": "3-2"
+   },
+   {
+    "code": "lvg",
+    "name": "Lynn Vision Gaming",
+    "seed": 15,
+    "region": "AP",
+    "note": "3-2"
+   },
+   {
+    "code": "100t",
+    "name": "100 Thieves",
+    "seed": 16,
+    "region": "EU",
+    "note": "3-2"
+   }
+  ],
+  "2": [
+   {
+    "code": "mouz",
+    "name": "MOUZ",
+    "seed": 1,
+    "region": "EU",
+    "vrs_rank": 1
+   },
+   {
+    "code": "vita",
+    "name": "Team Vitality",
+    "seed": 2,
+    "region": "EU",
+    "vrs_rank": 2
+   },
+   {
+    "code": "furi",
+    "name": "FURIA",
+    "seed": 3,
+    "region": "AM",
+    "vrs_rank": 3
+   },
+   {
+    "code": "auro",
+    "name": "Aurora Gaming",
+    "seed": 4,
+    "region": "EU",
+    "vrs_rank": 4
+   },
+   {
+    "code": "spir",
+    "name": "Team Spirit",
+    "seed": 5,
+    "region": "EU",
+    "vrs_rank": 5
+   },
+   {
+    "code": "betb",
+    "name": "BB Team",
+    "seed": 6,
+    "region": "EU",
+    "vrs_rank": 6
+   },
+   {
+    "code": "falc",
+    "name": "Team Falcons",
+    "seed": 7,
+    "region": "EU",
+    "vrs_rank": 7
+   },
+   {
+    "code": "lega",
+    "name": "Legacy",
+    "seed": 8,
+    "region": "AM",
+    "vrs_rank": 9
+   }
+  ]
+ },
+ "scores": {
+  "0": {
+   "100t-9z": [
+    [
+     5,
+     13
+    ],
+    [
+     13,
+     6
+    ],
+    [
+     13,
+     5
+    ]
+   ],
+   "100t-cw": [
+    [
+     13,
+     6
+    ]
+   ],
+   "100t-impe": [
+    [
+     11,
+     13
+    ]
+   ],
+   "9z-dend": [
+    [
+     13,
+     5
+    ],
+    [
+     13,
+     7
+    ]
+   ],
+   "9z-lvg": [
+    [
+     11,
+     13
+    ]
+   ],
+   "9z-m80": [
+    [
+     8,
+     13
+    ]
+   ],
+   "bc.g-cw": [
+    [
+     11,
+     13
+    ],
+    [
+     13,
+     6
+    ],
+    [
+     10,
+     13
+    ]
+   ],
+   "ef-100t": [
+    [
+     13,
+     6
+    ]
+   ],
+   "ef-dend": [
+    [
+     13,
+     8
+    ]
+   ],
+   "ef-fly": [
+    [
+     7,
+     13
+    ]
+   ],
+   "faze-bc.g": [
+    [
+     13,
+     3
+    ]
+   ],
+   "faze-wild": [
+    [
+     9,
+     13
+    ]
+   ],
+   "hero-cw": [
+    [
+     13,
+     3
+    ]
+   ],
+   "hero-faze": [
+    [
+     13,
+     3
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     13,
+     3
+    ]
+   ],
+   "hero-impe": [
+    [
+     6,
+     13
+    ]
+   ],
+   "hero-m80": [
+    [
+     10,
+     13
+    ]
+   ],
+   "impe-fly": [
+    [
+     11,
+     13
+    ],
+    [
+     9,
+     13
+    ]
+   ],
+   "impe-liqu": [
+    [
+     7,
+     13
+    ],
+    [
+     13,
+     16
+    ]
+   ],
+   "impe-wild": [
+    [
+     13,
+     11
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     13,
+     8
+    ]
+   ],
+   "liqu-bc.g": [
+    [
+     13,
+     1
+    ]
+   ],
+   "liqu-wild": [
+    [
+     13,
+     8
+    ]
+   ],
+   "lvg-hero": [
+    [
+     13,
+     11
+    ],
+    [
+     13,
+     6
+    ]
+   ],
+   "lvg-pv": [
+    [
+     7,
+     13
+    ],
+    [
+     10,
+     13
+    ]
+   ],
+   "m80-100t": [
+    [
+     6,
+     13
+    ],
+    [
+     13,
+     10
+    ],
+    [
+     5,
+     13
+    ]
+   ],
+   "m80-ef": [
+    [
+     13,
+     6
+    ],
+    [
+     3,
+     13
+    ],
+    [
+     4,
+     13
+    ]
+   ],
+   "nip-liqu": [
+    [
+     13,
+     3
+    ],
+    [
+     13,
+     8
+    ]
+   ],
+   "nip-lvg": [
+    [
+     13,
+     10
+    ]
+   ],
+   "nip-m80": [
+    [
+     13,
+     10
+    ]
+   ],
+   "pv-dend": [
+    [
+     13,
+     3
+    ]
+   ],
+   "pv-faze": [
+    [
+     13,
+     10
+    ]
+   ],
+   "pv-fly": [
+    [
+     9,
+     13
+    ]
+   ],
+   "wild-cw": [
+    [
+     13,
+     7
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     19,
+     16
+    ]
+   ],
+   "wild-lvg": [
+    [
+     8,
+     13
+    ]
+   ]
+  },
+  "1": {
+   "1win-ef": [
+    [
+     13,
+     10
+    ]
+   ],
+   "1win-mong": [
+    [
+     13,
+     10
+    ]
+   ],
+   "astr-impe": [
+    [
+     13,
+     9
+    ]
+   ],
+   "fly-pv": [
+    [
+     16,
+     14
+    ]
+   ],
+   "fut-100t": [
+    [
+     13,
+     8
+    ]
+   ],
+   "fut-fly": [
+    [
+     13,
+     10
+    ]
+   ],
+   "g2-liqu": [
+    [
+     13,
+     8
+    ]
+   ],
+   "g2-nip": [
+    [
+     13,
+     10
+    ]
+   ],
+   "liqu-ef": [
+    [
+     19,
+     17
+    ]
+   ],
+   "mibr-100t": [
+    [
+     11,
+     13
+    ]
+   ],
+   "mibr-impe": [
+    [
+     16,
+     14
+    ]
+   ],
+   "mong-lvg": [
+    [
+     13,
+     9
+    ]
+   ],
+   "navi-astr": [
+    [
+     11,
+     13
+    ]
+   ],
+   "navi-pv": [
+    [
+     13,
+     10
+    ]
+   ],
+   "nemi-lvg": [
+    [
+     13,
+     1
+    ]
+   ],
+   "nemi-nip": [
+    [
+     7,
+     13
+    ]
+   ]
+  },
+  "2": {},
+  "3": {}
+ }
+}
