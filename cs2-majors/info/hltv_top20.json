@@ -1,0 +1,164 @@
+{
+ "list": "HLTV Top 20 players of 2025",
+ "published": "2025-12 ~ 2026-01",
+ "note": "Order from HLTV \"Top 20 players of 2025: Final list\" and the HLTV top 20 overview page, read through web search; #21-30 are HLTV honorable mentions as reported by dust2.in. The 2026 list comes out at the end of 2026: replace this file then.",
+ "sources": [
+  "https://www.hltv.org/news/43492/top-20-players-of-2025-final-list",
+  "https://www.hltv.org/players/top20/2025",
+  "https://www.dust2.in/news/69500/hltv-top-20-players-of-2025-21-to-30-revealed"
+ ],
+ "players": [
+  {
+   "rank": 1,
+   "player": "ZywOo",
+   "bo3_slug": "zywoo"
+  },
+  {
+   "rank": 2,
+   "player": "donk",
+   "bo3_slug": "donk"
+  },
+  {
+   "rank": 3,
+   "player": "ropz",
+   "bo3_slug": "ropz"
+  },
+  {
+   "rank": 4,
+   "player": "m0NESY",
+   "bo3_slug": "m0nesy"
+  },
+  {
+   "rank": 5,
+   "player": "sh1ro",
+   "bo3_slug": "sh1ro"
+  },
+  {
+   "rank": 6,
+   "player": "molodoy",
+   "bo3_slug": "molodoy"
+  },
+  {
+   "rank": 7,
+   "player": "flameZ",
+   "bo3_slug": "flamez"
+  },
+  {
+   "rank": 8,
+   "player": "frozen",
+   "bo3_slug": "frozen-david-cernansky"
+  },
+  {
+   "rank": 9,
+   "player": "KSCERATO",
+   "bo3_slug": "kscerato"
+  },
+  {
+   "rank": 10,
+   "player": "Spinx",
+   "bo3_slug": "spinx"
+  },
+  {
+   "rank": 11,
+   "player": "Twistzz",
+   "bo3_slug": "twistzz"
+  },
+  {
+   "rank": 12,
+   "player": "mezii",
+   "bo3_slug": "mezil"
+  },
+  {
+   "rank": 13,
+   "player": "Senzu",
+   "bo3_slug": "senzu"
+  },
+  {
+   "rank": 14,
+   "player": "XANTARES",
+   "bo3_slug": "xantares"
+  },
+  {
+   "rank": 15,
+   "player": "YEKINDAR",
+   "bo3_slug": "yekindar"
+  },
+  {
+   "rank": 16,
+   "player": "xertioN",
+   "bo3_slug": "xertionic"
+  },
+  {
+   "rank": 17,
+   "player": "torzsi",
+   "bo3_slug": "torzsi"
+  },
+  {
+   "rank": 18,
+   "player": "NiKo",
+   "bo3_slug": "niko"
+  },
+  {
+   "rank": 19,
+   "player": "iM",
+   "bo3_slug": "im"
+  },
+  {
+   "rank": 20,
+   "player": "b1t",
+   "bo3_slug": "b1t"
+  }
+ ],
+ "honorable": [
+  {
+   "rank": 21,
+   "player": "HeavyGod",
+   "bo3_slug": "heavygod"
+  },
+  {
+   "rank": 22,
+   "player": "kyousuke",
+   "bo3_slug": "kyousuke"
+  },
+  {
+   "rank": 23,
+   "player": "w0nderful",
+   "bo3_slug": "w0nderful"
+  },
+  {
+   "rank": 24,
+   "player": "Wicadia",
+   "bo3_slug": "wicadia"
+  },
+  {
+   "rank": 25,
+   "player": "yuurih",
+   "bo3_slug": "yuurih"
+  },
+  {
+   "rank": 26,
+   "player": "Makazze",
+   "bo3_slug": "makazze"
+  },
+  {
+   "rank": 27,
+   "player": "910",
+   "bo3_slug": "player-910"
+  },
+  {
+   "rank": 28,
+   "player": "MATYS",
+   "bo3_slug": "matys"
+  },
+  {
+   "rank": 29,
+   "player": "tN1R",
+   "bo3_slug": "tn1r"
+  },
+  {
+   "rank": 30,
+   "player": "LATTO",
+   "bo3_slug": "latto"
+  }
+ ]
+}

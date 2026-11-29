@@ -7,13 +7,17 @@ Needs, in <major-dir>/data/:
   majors_im.json     python3 majors_im.py /2026/singapore <major-dir>/data/majors_im.json
   matches.json, players.json    python3 major_data.py <major-dir>
   stageN_notes.json  optional, {team: one-line review}, written by the analyst
+  hltv_ranks.json    optional, {"date", "ranks": {team: HLTV world rank}} from the ranking before the Major
+  team_form.json     optional, bo3_form.py output (map records in the three months before the Major)
 Writes <major-dir>/data/stageN_data.json:
   teams    team, alias, Valve world rank (VRS, from majors.im), region, record, advanced, maps and rounds won/lost,
            maps played with W-L, best player of the stage (Rating), roster, note
   matches  round, pool (both teams' record before the match), start, BO, teams and their world ranks,
            winner, series score, maps with round scores, upset
   maps     every map: round, BO, map number, teams, winner, round score, overtime, upset
-An upset is a win by the team ranked lower in the Valve world ranking. Only this stage's matches are used.
+An upset is a win by the team ranked lower in the HLTV world ranking (the Valve ranking when hltv_ranks.json is
+missing). With team_form.json, teams get their pre-Major map record and best/worst map, and every map gets both
+teams' pre-Major record on it and "form_fav", the team with the better record there.
 """
 import json
 import os
@@ -33,6 +37,9 @@ def main():
     event = load('majors_im.json')
     notes_path = os.path.join(data_dir, f'stage{n}_notes.json')
     notes = json.load(open(notes_path)) if os.path.exists(notes_path) else {}
+    opt = lambda name: json.load(open(os.path.join(data_dir, name))) if os.path.exists(os.path.join(data_dir, name)) else None
+    hltv = opt('hltv_ranks.json')
+    form = opt('team_form.json')
 
     # world rank and region for every team code, from any stage list that carries the VRS rank
     rank, region = {}, {}
@@ -43,6 +50,9 @@ def main():
             if 'vrs_rank' in r:
                 rank[name] = r['vrs_rank']
     stage_teams = [major['teams'][r['code']]['name'] for r in event['teams'][str(n - 1)]]
+    order_rank = hltv['ranks'] if hltv else rank  # upsets and ordering follow HLTV when available
+    pre = (lambda t: form['teams'].get(t, {}).get('pre', {'maps': {}, 'all': [0, 0]})) if form else None
+    smooth = lambda wl: (wl[0] + 1) / (wl[0] + wl[1] + 2)
     alias = {t['name']: t.get('alias') for t in major['teams'].values()}
 
     ms = sorted((m for m in load('matches.json') if m['stage'] == stage), key=lambda m: (m['start'], m['id']))
@@ -54,16 +64,22 @@ def main():
         if ra != rb:
             print('warning: teams with different records met', a, ra, b, rb)
         rnd = ra[0] + ra[1] + 1
-        upset = int(rank[m['winner']] > rank[m['loser']])
+        upset = int(order_rank[m['winner']] > order_rank[m['loser']])
         matches.append({'id': m['id'], 'round': rnd, 'pool': f'{ra[0]}-{ra[1]}', 'start': m['start'], 'date': m['start'][:10],
-                        'format': f"BO{m['bo']}", 'team_a': a, 'rank_a': rank[a], 'team_b': b, 'rank_b': rank[b],
+                        'format': f"BO{m['bo']}", 'team_a': a, 'rank_a': order_rank[a], 'vrs_a': rank[a],
+                        'team_b': b, 'rank_b': order_rank[b], 'vrs_b': rank[b],
                         'winner': m['winner'], 'loser': m['loser'], 'series': m['series'],
                         'maps': ' · '.join(f"{x['map']} {x['a']}-{x['b']}" for x in m['maps']), 'upset': upset})
         for i, x in enumerate(m['maps']):
             w, l = (a, b) if x['a'] > x['b'] else (b, a)
-            maps.append({'match_id': m['id'], 'round': rnd, 'bo': m['bo'], 'map_no': i + 1, 'map': x['map'], 'team_a': a, 'team_b': b,
-                         'map_winner': w, 'map_loser': l, 'w_rounds': max(x['a'], x['b']), 'l_rounds': min(x['a'], x['b']),
-                         'ot': int(max(x['a'], x['b']) > 13), 'upset': int(rank[w] > rank[l])})
+            row = {'match_id': m['id'], 'round': rnd, 'bo': m['bo'], 'map_no': i + 1, 'map': x['map'], 'team_a': a, 'team_b': b,
+                   'map_winner': w, 'map_loser': l, 'w_rounds': max(x['a'], x['b']), 'l_rounds': min(x['a'], x['b']),
+                   'ot': int(max(x['a'], x['b']) > 13), 'upset': int(order_rank[w] > order_rank[l])}
+            if pre:
+                pa, pb = pre(a)['maps'].get(x['map'], [0, 0]), pre(b)['maps'].get(x['map'], [0, 0])
+                row.update({'pre_a': f'{pa[0]}-{pa[1]}', 'pre_b': f'{pb[0]}-{pb[1]}',
+                            'form_fav': a if smooth(pa) > smooth(pb) else b if smooth(pb) > smooth(pa) else None})
+            maps.append(row)
         rec[m['winner']][0] += 1
         rec[m['loser']][1] += 1
 
@@ -81,16 +97,29 @@ def main():
         roster.sort(key=lambda p: -p['by_stage'][stage]['maps'])
         star = max(roster, key=lambda p: p['by_stage'][stage]['rating']) if roster else None
         record = f'{w}-{l}'
-        teams.append({'team': t, 'alias': alias.get(t), 'vrs_rank': rank[t], 'region': region[t], 'record': record, 'wins': w, 'losses': l,
+        extra = {}
+        if hltv:
+            extra['hltv_rank'] = hltv['ranks'].get(t)
+        if pre:
+            p = pre(t)
+            elig = {k: v for k, v in p['maps'].items() if sum(v) >= 4} or p['maps']
+            best = max(elig.items(), key=lambda kv: (smooth(kv[1]), sum(kv[1]))) if elig else None
+            worst = min(elig.items(), key=lambda kv: (smooth(kv[1]), -sum(kv[1]))) if elig else None
+            pw, pl = p['all']
+            extra.update({'pre_w': pw, 'pre_l': pl, 'pre_pct': round(100 * pw / max(1, pw + pl)),
+                          'best_map': f'{best[0]} {best[1][0]}-{best[1][1]}' if best else None,
+                          'worst_map': f'{worst[0]} {worst[1][0]}-{worst[1][1]}' if worst else None})
+        teams.append({'team': t, 'alias': alias.get(t), **extra, 'vrs_rank': rank[t], 'region': region[t], 'record': record, 'wins': w, 'losses': l,
                       'advanced': int(w == 3), 'order': ORDER.get(record, 9), 'maps_won': sum(won.values()), 'maps_lost': sum(lost.values()),
                       'round_diff': rw - rl, 'map_list': ' · '.join(f'{k} {won[k]}-{lost[k]}' for k in played),
                       'star': star['player'] if star else None, 'star_rating': star['by_stage'][stage]['rating'] if star else None,
                       'roster': ', '.join(p['player'] for p in roster), 'note': notes.get(t, '')})
-    teams.sort(key=lambda r: (r['order'], r['vrs_rank']))
+    teams.sort(key=lambda r: (r['order'], order_rank[r['team']]))
     out = {'teams': teams, 'matches': matches, 'maps': maps,
            'meta': {'major': major['name'], 'stage': stage, 'dates': major['stages'][n - 1].get('dates'),
-                    'sources': {'world_rank_and_logos': 'majors.im' + major['majors_im'], 'maps_and_players': 'bo3.gg'},
-                    'upset': '世界排名（Valve VRS）靠后的战队获胜'}}
+                    'sources': {'valve_rank_and_logos': 'majors.im' + major['majors_im'], 'maps_and_players': 'bo3.gg',
+                                'hltv_rank': (hltv or {}).get('date'), 'pre_major_form': (form or {}).get('pre')},
+                    'upset': 'HLTV 世界排名靠后的战队获胜' if hltv else '世界排名（Valve VRS）靠后的战队获胜'}}
     path = os.path.join(data_dir, f'stage{n}_data.json')
     with open(path, 'w') as f:
         json.dump(out, f, ensure_ascii=False, indent=1)

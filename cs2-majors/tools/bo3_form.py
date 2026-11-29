@@ -1,16 +1,15 @@
-"""Recent form before a stage starts: each team's map wins and losses in its matches before that date.
+"""Each team's map record over the last three months: before the Major started, and up to today.
 
-Usage:   python3 bo3_form.py <bo3.gg tournament slug> <out-dir> [--days 90]
-Example: python3 bo3_form.py pgl-major-singapore-2026-stage-2 /tmp/form-s2
+Usage:   python3 bo3_form.py <major-dir> [--days 90] [--cache DIR]
+Example: python3 bo3_form.py cs2-majors/2026-singapore
 
-This is a prediction input only. It reads matches from other events, so its output stays in a
-scratch folder: never copy it into a Major's data folder or quote it in a stage summary, which use
-that Major's own matches only (major_data.py).
-
-Teams are the ones listed in the tournament's matches on bo3.gg (finished or upcoming).
-Writes into out-dir (cached files are reused; delete them to refresh):
-  history/<team slug>.json   each team's latest finished matches with maps (bo3.gg raw)
-  form.json                  {team: {"maps": {map: [won, lost]}, "all": [won, lost], "matches": n}}
+For every team in <major-dir>/major.json it reads the team's finished matches on bo3.gg (all events, this Major
+included) and writes <major-dir>/data/team_form.json:
+  "pre"  window: the <days> days before the Major's first stage starts (what was known before the event)
+  "cur"  window: the <days> days up to today (current form, this Major's maps included)
+  teams: {Major team name: {"pre": {"maps": {map: [won, lost]}, "all": [won, lost], "matches": n}, "cur": {...}}}
+Map pool win rates in summaries use these windows; player stats stay this-Major-only (major_data.py).
+Team histories are cached under --cache (default ~/.cache/cs2-majors/<folder>/history); delete them to refresh.
 """
 import json
 import os
@@ -39,57 +38,67 @@ def get(path, params=None):
     raise err
 
 
-def main():
-    slug, out = sys.argv[1], sys.argv[2]
-    days = int(sys.argv[sys.argv.index('--days') + 1]) if '--days' in sys.argv else 90
-    os.makedirs(os.path.join(out, 'history'), exist_ok=True)
-    tour = get('/tournaments', {'filter[tournaments.slug][eq]': slug})['results'][0]
-    start = tour['start_date'][:10]
-    since = (date.fromisoformat(start) - timedelta(days=days)).isoformat()
-    matches = get('/matches', {'page[offset]': 0, 'page[limit]': 100, 'sort': 'start_date',
-                               'filter[matches.tournament_id][eq]': tour['id'], 'with': 'teams'})['results']
-    teams = {}
-    for m in matches:
-        for side in ('team1', 'team2'):
-            if m.get(side):
-                teams[m[side]['id']] = m[side]
-    print(f"{tour['name']}: {len(teams)} teams, form window {since} .. {start} (before the stage starts)")
+def record(rows, tid, since, until):
+    rec, seen = defaultdict(lambda: [0, 0]), set()
+    for x in rows:
+        day = x['start_date'][:10]
+        if x['id'] in seen or not (since <= day < until):
+            continue
+        seen.add(x['id'])
+        for g in x.get('games') or []:
+            if g.get('status') != 'finished' or not g.get('map_name'):
+                continue
+            won = (g.get('winner_team_clan') or {}).get('team_id') == tid
+            lost = (g.get('loser_team_clan') or {}).get('team_id') == tid
+            if won or lost:
+                rec[g['map_name'].replace('de_', '').capitalize()][0 if won else 1] += 1
+    return {'maps': dict(sorted(rec.items())), 'all': [sum(v[0] for v in rec.values()), sum(v[1] for v in rec.values())],
+            'matches': len(seen)}
 
-    form = {}
-    for tid, t in teams.items():
-        path = os.path.join(out, 'history', f"{t['slug']}.json")
+
+def main():
+    major_dir = sys.argv[1].rstrip('/')
+    major = json.load(open(os.path.join(major_dir, 'major.json')))
+    days = int(sys.argv[sys.argv.index('--days') + 1]) if '--days' in sys.argv else 90
+    cache = sys.argv[sys.argv.index('--cache') + 1] if '--cache' in sys.argv else \
+        os.path.join(os.path.expanduser('~'), '.cache', 'cs2-majors', major['folder'])
+    hist_dir = os.path.join(cache, 'history')
+    os.makedirs(hist_dir, exist_ok=True)
+    start = major['stages'][0]['dates'][:10]
+    today = date.today()
+    windows = {'pre': ((date.fromisoformat(start) - timedelta(days=days)).isoformat(), start),
+               'cur': ((today - timedelta(days=days)).isoformat(), (today + timedelta(days=1)).isoformat())}
+
+    teams = {}
+    for code, t in major['teams'].items():
+        tid = None
+        for name in t['bo3'] + [t['name']]:
+            res = get('/teams', {'filter[teams.name][eq]': name}).get('results') or []
+            time.sleep(0.3)
+            if res:
+                tid = res[0]['id']
+                break
+        if not tid:
+            print('not found on bo3.gg:', t['name'])
+            continue
+        path = os.path.join(hist_dir, f'{tid}.json')
         if os.path.exists(path):
-            with open(path) as f:
-                rows = json.load(f)
+            rows = json.load(open(path))
         else:
             rows = []
             for key in ('team1_id', 'team2_id'):
                 rows += get('/matches', {'page[offset]': 0, 'page[limit]': 100, 'sort': '-start_date',
                                          'filter[matches.status][eq]': 'finished', f'filter[matches.{key}][eq]': tid,
-                                         'with': 'teams,games,tournament'}).get('results', [])
-                time.sleep(0.7)
-            with open(path, 'w') as f:
-                json.dump(rows, f)
-        rec, seen = defaultdict(lambda: [0, 0]), set()
-        for x in rows:
-            day = x['start_date'][:10]
-            if x['id'] in seen or not (since <= day < start):
-                continue
-            seen.add(x['id'])
-            for g in x.get('games') or []:
-                if g.get('status') != 'finished' or not g.get('map_name'):
-                    continue
-                won = (g.get('winner_team_clan') or {}).get('team_id') == tid
-                lost = (g.get('loser_team_clan') or {}).get('team_id') == tid
-                if won or lost:
-                    rec[g['map_name'].replace('de_', '').capitalize()][0 if won else 1] += 1
-        w, l = sum(v[0] for v in rec.values()), sum(v[1] for v in rec.values())
-        form[t['name']] = {'maps': dict(sorted(rec.items())), 'all': [w, l], 'matches': len(seen)}
-    with open(os.path.join(out, 'form.json'), 'w') as f:
-        json.dump(form, f, ensure_ascii=False, indent=1)
-    for name, r in sorted(form.items(), key=lambda kv: -kv[1]['all'][0] / max(1, sum(kv[1]['all']))):
-        w, l = r['all']
-        print(f"{name:22s} {w}-{l} ({100 * w / max(1, w + l):.0f}%)  " + '  '.join(f'{k} {a}-{b}' for k, (a, b) in r['maps'].items()))
+                                         'with': 'teams,games'}).get('results', [])
+                time.sleep(0.6)
+            json.dump(rows, open(path, 'w'))
+        teams[t['name']] = {w: record(rows, tid, a, b) for w, (a, b) in windows.items()}
+        cur = teams[t['name']]['cur']['all']
+        print(f"{t['name']:<18} cur {cur[0]}-{cur[1]}  pre {teams[t['name']]['pre']['all'][0]}-{teams[t['name']]['pre']['all'][1]}")
+    out = {'pre': {'since': windows['pre'][0], 'until': windows['pre'][1], 'note': 'until = first day of the Major, not included'},
+           'cur': {'since': windows['cur'][0], 'until': today.isoformat()}, 'source': 'bo3.gg', 'teams': teams}
+    json.dump(out, open(os.path.join(major_dir, 'data', 'team_form.json'), 'w'), ensure_ascii=False, indent=1)
+    print(len(teams), 'teams ->', os.path.join(major_dir, 'data', 'team_form.json'))
 
 
 if __name__ == '__main__':

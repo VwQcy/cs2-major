@@ -1,0 +1,2254 @@
+{
+ "pre": {
+  "since": "2026-08-26",
+  "until": "2026-11-24",
+  "note": "until = first day of the Major, not included"
+ },
+ "cur": {
+  "since": "2026-08-31",
+  "until": "2026-11-29"
+ },
+ "source": "bo3.gg",
+ "teams": {
+  "NIP": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      9,
+      5
+     ],
+     "Cache": [
+      9,
+      9
+     ],
+     "Dust2": [
+      4,
+      6
+     ],
+     "Inferno": [
+      5,
+      4
+     ],
+     "Mirage": [
+      9,
+      6
+     ],
+     "Nuke": [
+      9,
+      2
+     ]
+    },
+    "all": [
+     45,
+     32
+    ],
+    "matches": 36
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      11,
+      6
+     ],
+     "Cache": [
+      9,
+      9
+     ],
+     "Dust2": [
+      4,
+      6
+     ],
+     "Inferno": [
+      6,
+      4
+     ],
+     "Mirage": [
+      11,
+      6
+     ],
+     "Nuke": [
+      9,
+      2
+     ]
+    },
+    "all": [
+     50,
+     33
+    ],
+    "matches": 41
+   }
+  },
+  "PVISION": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      10,
+      7
+     ],
+     "Anubis": [
+      2,
+      3
+     ],
+     "Cache": [
+      2,
+      3
+     ],
+     "Dust2": [
+      2,
+      7
+     ],
+     "Inferno": [
+      6,
+      6
+     ],
+     "Mirage": [
+      3,
+      5
+     ]
+    },
+    "all": [
+     25,
+     31
+    ],
+    "matches": 22
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      12,
+      8
+     ],
+     "Anubis": [
+      3,
+      3
+     ],
+     "Cache": [
+      2,
+      3
+     ],
+     "Dust2": [
+      3,
+      8
+     ],
+     "Inferno": [
+      6,
+      7
+     ],
+     "Mirage": [
+      3,
+      5
+     ]
+    },
+    "all": [
+     29,
+     34
+    ],
+    "matches": 28
+   }
+  },
+  "HEROIC": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      12,
+      4
+     ],
+     "Cache": [
+      10,
+      4
+     ],
+     "Dust2": [
+      10,
+      9
+     ],
+     "Inferno": [
+      10,
+      4
+     ],
+     "Mirage": [
+      5,
+      6
+     ],
+     "Nuke": [
+      7,
+      2
+     ]
+    },
+    "all": [
+     54,
+     29
+    ],
+    "matches": 34
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      12,
+      5
+     ],
+     "Cache": [
+      10,
+      4
+     ],
+     "Dust2": [
+      10,
+      10
+     ],
+     "Inferno": [
+      10,
+      5
+     ],
+     "Mirage": [
+      6,
+      7
+     ],
+     "Nuke": [
+      9,
+      3
+     ]
+    },
+    "all": [
+     57,
+     34
+    ],
+    "matches": 39
+   }
+  },
+  "FaZe": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      4,
+      9
+     ],
+     "Anubis": [
+      3,
+      3
+     ],
+     "Cache": [
+      2,
+      3
+     ],
+     "Dust2": [
+      4,
+      6
+     ],
+     "Mirage": [
+      7,
+      3
+     ],
+     "Nuke": [
+      7,
+      3
+     ]
+    },
+    "all": [
+     27,
+     27
+    ],
+    "matches": 21
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      5,
+      9
+     ],
+     "Anubis": [
+      3,
+      4
+     ],
+     "Cache": [
+      2,
+      3
+     ],
+     "Dust2": [
+      4,
+      6
+     ],
+     "Mirage": [
+      8,
+      4
+     ],
+     "Nuke": [
+      7,
+      5
+     ]
+    },
+    "all": [
+     29,
+     31
+    ],
+    "matches": 25
+   }
+  },
+  "Liquid": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      1,
+      3
+     ],
+     "Anubis": [
+      5,
+      4
+     ],
+     "Cache": [
+      5,
+      5
+     ],
+     "Dust2": [
+      1,
+      5
+     ],
+     "Inferno": [
+      9,
+      3
+     ],
+     "Mirage": [
+      9,
+      3
+     ],
+     "Nuke": [
+      5,
+      6
+     ]
+    },
+    "all": [
+     35,
+     29
+    ],
+    "matches": 29
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      1,
+      4
+     ],
+     "Anubis": [
+      7,
+      4
+     ],
+     "Cache": [
+      6,
+      5
+     ],
+     "Dust2": [
+      1,
+      5
+     ],
+     "Inferno": [
+      9,
+      4
+     ],
+     "Mirage": [
+      10,
+      4
+     ],
+     "Nuke": [
+      6,
+      6
+     ]
+    },
+    "all": [
+     40,
+     32
+    ],
+    "matches": 35
+   }
+  },
+  "Eternal Fire": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      18,
+      7
+     ],
+     "Anubis": [
+      8,
+      7
+     ],
+     "Cache": [
+      15,
+      8
+     ],
+     "Dust2": [
+      11,
+      6
+     ],
+     "Inferno": [
+      9,
+      5
+     ],
+     "Mirage": [
+      7,
+      10
+     ]
+    },
+    "all": [
+     68,
+     43
+    ],
+    "matches": 47
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      17,
+      7
+     ],
+     "Anubis": [
+      9,
+      8
+     ],
+     "Cache": [
+      16,
+      8
+     ],
+     "Dust2": [
+      11,
+      8
+     ],
+     "Inferno": [
+      7,
+      5
+     ],
+     "Mirage": [
+      8,
+      9
+     ]
+    },
+    "all": [
+     68,
+     45
+    ],
+    "matches": 50
+   }
+  },
+  "100 Thieves": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      6,
+      5
+     ],
+     "Anubis": [
+      2,
+      2
+     ],
+     "Cache": [
+      4,
+      2
+     ],
+     "Dust2": [
+      17,
+      0
+     ],
+     "Inferno": [
+      6,
+      4
+     ],
+     "Mirage": [
+      6,
+      3
+     ],
+     "Nuke": [
+      3,
+      3
+     ]
+    },
+    "all": [
+     44,
+     19
+    ],
+    "matches": 29
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      7,
+      5
+     ],
+     "Anubis": [
+      2,
+      2
+     ],
+     "Cache": [
+      5,
+      3
+     ],
+     "Dust2": [
+      20,
+      0
+     ],
+     "Inferno": [
+      6,
+      5
+     ],
+     "Mirage": [
+      7,
+      4
+     ],
+     "Nuke": [
+      3,
+      5
+     ]
+    },
+    "all": [
+     50,
+     24
+    ],
+    "matches": 36
+   }
+  },
+  "9z": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      0,
+      2
+     ],
+     "Cache": [
+      1,
+      5
+     ],
+     "Dust2": [
+      3,
+      4
+     ],
+     "Inferno": [
+      2,
+      4
+     ],
+     "Mirage": [
+      3,
+      5
+     ],
+     "Nuke": [
+      3,
+      8
+     ]
+    },
+    "all": [
+     12,
+     28
+    ],
+    "matches": 18
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      0,
+      3
+     ],
+     "Cache": [
+      2,
+      4
+     ],
+     "Dust2": [
+      3,
+      4
+     ],
+     "Inferno": [
+      2,
+      5
+     ],
+     "Mirage": [
+      4,
+      6
+     ],
+     "Nuke": [
+      4,
+      6
+     ]
+    },
+    "all": [
+     15,
+     28
+    ],
+    "matches": 20
+   }
+  },
+  "M80": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      3,
+      3
+     ],
+     "Anubis": [
+      3,
+      3
+     ],
+     "Cache": [
+      8,
+      5
+     ],
+     "Dust2": [
+      4,
+      4
+     ],
+     "Inferno": [
+      3,
+      4
+     ],
+     "Mirage": [
+      4,
+      6
+     ]
+    },
+    "all": [
+     25,
+     25
+    ],
+    "matches": 24
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      3,
+      3
+     ],
+     "Anubis": [
+      3,
+      3
+     ],
+     "Cache": [
+      8,
+      5
+     ],
+     "Dust2": [
+      5,
+      3
+     ],
+     "Inferno": [
+      4,
+      3
+     ],
+     "Mirage": [
+      4,
+      8
+     ]
+    },
+    "all": [
+     27,
+     25
+    ],
+    "matches": 26
+   }
+  },
+  "DENDELE": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      5,
+      6
+     ],
+     "Anubis": [
+      1,
+      3
+     ],
+     "Cache": [
+      8,
+      5
+     ],
+     "Inferno": [
+      8,
+      2
+     ],
+     "Mirage": [
+      7,
+      6
+     ],
+     "Nuke": [
+      4,
+      4
+     ]
+    },
+    "all": [
+     33,
+     26
+    ],
+    "matches": 26
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      5,
+      6
+     ],
+     "Anubis": [
+      1,
+      4
+     ],
+     "Cache": [
+      8,
+      4
+     ],
+     "Inferno": [
+      8,
+      2
+     ],
+     "Mirage": [
+      7,
+      6
+     ],
+     "Nuke": [
+      4,
+      4
+     ]
+    },
+    "all": [
+     33,
+     26
+    ],
+    "matches": 27
+   }
+  },
+  "Imperial": {
+   "pre": {
+    "maps": {
+     "Anubis": [
+      6,
+      4
+     ],
+     "Cache": [
+      10,
+      4
+     ],
+     "Dust2": [
+      8,
+      4
+     ],
+     "Inferno": [
+      10,
+      7
+     ],
+     "Mirage": [
+      10,
+      5
+     ],
+     "Nuke": [
+      10,
+      2
+     ]
+    },
+    "all": [
+     54,
+     26
+    ],
+    "matches": 39
+   },
+   "cur": {
+    "maps": {
+     "Anubis": [
+      6,
+      4
+     ],
+     "Cache": [
+      9,
+      6
+     ],
+     "Dust2": [
+      8,
+      5
+     ],
+     "Inferno": [
+      9,
+      7
+     ],
+     "Mirage": [
+      11,
+      6
+     ],
+     "Nuke": [
+      11,
+      2
+     ]
+    },
+    "all": [
+     54,
+     30
+    ],
+    "matches": 43
+   }
+  },
+  "Wildcard": {
+   "pre": {
+    "maps": {
+     "Anubis": [
+      1,
+      1
+     ],
+     "Cache": [
+      4,
+      3
+     ],
+     "Dust2": [
+      2,
+      3
+     ],
+     "Inferno": [
+      7,
+      6
+     ],
+     "Mirage": [
+      5,
+      7
+     ],
+     "Nuke": [
+      9,
+      2
+     ]
+    },
+    "all": [
+     28,
+     22
+    ],
+    "matches": 25
+   },
+   "cur": {
+    "maps": {
+     "Anubis": [
+      1,
+      1
+     ],
+     "Cache": [
+      4,
+      5
+     ],
+     "Dust2": [
+      3,
+      5
+     ],
+     "Inferno": [
+      7,
+      6
+     ],
+     "Mirage": [
+      6,
+      8
+     ],
+     "Nuke": [
+      11,
+      2
+     ]
+    },
+    "all": [
+     32,
+     27
+    ],
+    "matches": 30
+   }
+  },
+  "GOSH": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      2,
+      5
+     ],
+     "Cache": [
+      5,
+      4
+     ],
+     "Dust2": [
+      6,
+      1
+     ],
+     "Inferno": [
+      0,
+      3
+     ],
+     "Mirage": [
+      3,
+      3
+     ],
+     "Nuke": [
+      5,
+      3
+     ]
+    },
+    "all": [
+     21,
+     19
+    ],
+    "matches": 21
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      2,
+      6
+     ],
+     "Cache": [
+      5,
+      4
+     ],
+     "Dust2": [
+      7,
+      1
+     ],
+     "Inferno": [
+      0,
+      3
+     ],
+     "Mirage": [
+      3,
+      4
+     ],
+     "Nuke": [
+      5,
+      5
+     ]
+    },
+    "all": [
+     22,
+     23
+    ],
+    "matches": 24
+   }
+  },
+  "FlyQuest": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      5,
+      3
+     ],
+     "Anubis": [
+      9,
+      2
+     ],
+     "Cache": [
+      5,
+      0
+     ],
+     "Dust2": [
+      12,
+      1
+     ],
+     "Inferno": [
+      15,
+      3
+     ],
+     "Nuke": [
+      3,
+      0
+     ]
+    },
+    "all": [
+     49,
+     9
+    ],
+    "matches": 27
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      5,
+      3
+     ],
+     "Anubis": [
+      9,
+      2
+     ],
+     "Cache": [
+      6,
+      1
+     ],
+     "Dust2": [
+      15,
+      1
+     ],
+     "Inferno": [
+      16,
+      3
+     ],
+     "Nuke": [
+      3,
+      0
+     ]
+    },
+    "all": [
+     54,
+     10
+    ],
+    "matches": 32
+   }
+  },
+  "Chinggis Warriors": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      9,
+      4
+     ],
+     "Anubis": [
+      0,
+      3
+     ],
+     "Cache": [
+      1,
+      2
+     ],
+     "Dust2": [
+      7,
+      6
+     ],
+     "Inferno": [
+      6,
+      5
+     ],
+     "Mirage": [
+      4,
+      1
+     ],
+     "Nuke": [
+      10,
+      7
+     ]
+    },
+    "all": [
+     37,
+     28
+    ],
+    "matches": 25
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      10,
+      2
+     ],
+     "Anubis": [
+      0,
+      2
+     ],
+     "Cache": [
+      2,
+      2
+     ],
+     "Dust2": [
+      6,
+      9
+     ],
+     "Inferno": [
+      6,
+      5
+     ],
+     "Mirage": [
+      3,
+      1
+     ],
+     "Nuke": [
+      9,
+      8
+     ]
+    },
+    "all": [
+     36,
+     29
+    ],
+    "matches": 26
+   }
+  },
+  "Lynn Vision": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      6,
+      2
+     ],
+     "Anubis": [
+      0,
+      2
+     ],
+     "Cache": [
+      3,
+      2
+     ],
+     "Dust2": [
+      10,
+      3
+     ],
+     "Inferno": [
+      5,
+      2
+     ],
+     "Nuke": [
+      3,
+      3
+     ]
+    },
+    "all": [
+     27,
+     14
+    ],
+    "matches": 16
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      5,
+      4
+     ],
+     "Anubis": [
+      0,
+      1
+     ],
+     "Cache": [
+      3,
+      2
+     ],
+     "Dust2": [
+      11,
+      3
+     ],
+     "Inferno": [
+      6,
+      2
+     ],
+     "Nuke": [
+      4,
+      3
+     ]
+    },
+    "all": [
+     29,
+     15
+    ],
+    "matches": 21
+   }
+  },
+  "FUT": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      2,
+      2
+     ],
+     "Anubis": [
+      2,
+      1
+     ],
+     "Cache": [
+      2,
+      1
+     ],
+     "Dust2": [
+      2,
+      4
+     ],
+     "Mirage": [
+      1,
+      2
+     ],
+     "Nuke": [
+      3,
+      2
+     ]
+    },
+    "all": [
+     12,
+     12
+    ],
+    "matches": 10
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      1,
+      1
+     ],
+     "Anubis": [
+      1,
+      1
+     ],
+     "Cache": [
+      4,
+      1
+     ],
+     "Dust2": [
+      2,
+      2
+     ],
+     "Mirage": [
+      0,
+      2
+     ],
+     "Nuke": [
+      2,
+      2
+     ]
+    },
+    "all": [
+     10,
+     9
+    ],
+    "matches": 9
+   }
+  },
+  "Nemiga": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      16,
+      4
+     ],
+     "Anubis": [
+      8,
+      3
+     ],
+     "Cache": [
+      12,
+      5
+     ],
+     "Dust2": [
+      12,
+      5
+     ],
+     "Inferno": [
+      1,
+      0
+     ],
+     "Mirage": [
+      12,
+      6
+     ],
+     "Nuke": [
+      8,
+      4
+     ]
+    },
+    "all": [
+     69,
+     27
+    ],
+    "matches": 41
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      17,
+      3
+     ],
+     "Anubis": [
+      7,
+      3
+     ],
+     "Cache": [
+      11,
+      5
+     ],
+     "Dust2": [
+      11,
+      4
+     ],
+     "Inferno": [
+      1,
+      0
+     ],
+     "Mirage": [
+      12,
+      7
+     ],
+     "Nuke": [
+      8,
+      4
+     ]
+    },
+    "all": [
+     67,
+     26
+    ],
+    "matches": 41
+   }
+  },
+  "G2": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      10,
+      5
+     ],
+     "Anubis": [
+      3,
+      3
+     ],
+     "Cache": [
+      0,
+      4
+     ],
+     "Dust2": [
+      4,
+      7
+     ],
+     "Inferno": [
+      7,
+      6
+     ],
+     "Mirage": [
+      4,
+      4
+     ],
+     "Nuke": [
+      0,
+      5
+     ]
+    },
+    "all": [
+     28,
+     34
+    ],
+    "matches": 24
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      10,
+      5
+     ],
+     "Anubis": [
+      2,
+      3
+     ],
+     "Cache": [
+      0,
+      3
+     ],
+     "Dust2": [
+      4,
+      6
+     ],
+     "Inferno": [
+      5,
+      6
+     ],
+     "Mirage": [
+      5,
+      4
+     ],
+     "Nuke": [
+      0,
+      5
+     ]
+    },
+    "all": [
+     26,
+     32
+    ],
+    "matches": 23
+   }
+  },
+  "The One": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      3,
+      4
+     ],
+     "Anubis": [
+      2,
+      4
+     ],
+     "Cache": [
+      2,
+      3
+     ],
+     "Dust2": [
+      9,
+      7
+     ],
+     "Inferno": [
+      2,
+      0
+     ],
+     "Mirage": [
+      3,
+      3
+     ]
+    },
+    "all": [
+     21,
+     21
+    ],
+    "matches": 20
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      3,
+      4
+     ],
+     "Anubis": [
+      2,
+      4
+     ],
+     "Cache": [
+      3,
+      3
+     ],
+     "Dust2": [
+      9,
+      7
+     ],
+     "Inferno": [
+      2,
+      0
+     ],
+     "Mirage": [
+      4,
+      3
+     ]
+    },
+    "all": [
+     23,
+     21
+    ],
+    "matches": 22
+   }
+  },
+  "NAVI": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      7,
+      2
+     ],
+     "Anubis": [
+      3,
+      1
+     ],
+     "Cache": [
+      5,
+      3
+     ],
+     "Dust2": [
+      3,
+      4
+     ],
+     "Inferno": [
+      4,
+      6
+     ],
+     "Mirage": [
+      4,
+      8
+     ],
+     "Nuke": [
+      5,
+      3
+     ]
+    },
+    "all": [
+     31,
+     27
+    ],
+    "matches": 24
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      8,
+      2
+     ],
+     "Anubis": [
+      2,
+      1
+     ],
+     "Cache": [
+      5,
+      3
+     ],
+     "Dust2": [
+      3,
+      4
+     ],
+     "Inferno": [
+      4,
+      4
+     ],
+     "Mirage": [
+      3,
+      7
+     ],
+     "Nuke": [
+      4,
+      3
+     ]
+    },
+    "all": [
+     29,
+     24
+    ],
+    "matches": 23
+   }
+  },
+  "Astralis": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      10,
+      5
+     ],
+     "Anubis": [
+      0,
+      2
+     ],
+     "Cache": [
+      9,
+      5
+     ],
+     "Dust2": [
+      4,
+      1
+     ],
+     "Inferno": [
+      2,
+      4
+     ],
+     "Mirage": [
+      3,
+      3
+     ],
+     "Nuke": [
+      4,
+      4
+     ]
+    },
+    "all": [
+     32,
+     24
+    ],
+    "matches": 20
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      11,
+      5
+     ],
+     "Anubis": [
+      0,
+      2
+     ],
+     "Cache": [
+      9,
+      5
+     ],
+     "Dust2": [
+      4,
+      1
+     ],
+     "Inferno": [
+      3,
+      4
+     ],
+     "Mirage": [
+      3,
+      3
+     ],
+     "Nuke": [
+      4,
+      4
+     ]
+    },
+    "all": [
+     34,
+     24
+    ],
+    "matches": 22
+   }
+  },
+  "The MongolZ": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      5,
+      0
+     ],
+     "Cache": [
+      2,
+      4
+     ],
+     "Dust2": [
+      5,
+      2
+     ],
+     "Inferno": [
+      6,
+      6
+     ],
+     "Mirage": [
+      4,
+      5
+     ],
+     "Nuke": [
+      2,
+      2
+     ]
+    },
+    "all": [
+     24,
+     19
+    ],
+    "matches": 18
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      5,
+      0
+     ],
+     "Cache": [
+      2,
+      4
+     ],
+     "Dust2": [
+      5,
+      2
+     ],
+     "Inferno": [
+      7,
+      6
+     ],
+     "Mirage": [
+      4,
+      6
+     ],
+     "Nuke": [
+      2,
+      2
+     ]
+    },
+    "all": [
+     25,
+     20
+    ],
+    "matches": 20
+   }
+  },
+  "MIBR": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      6,
+      7
+     ],
+     "Anubis": [
+      2,
+      1
+     ],
+     "Cache": [
+      5,
+      3
+     ],
+     "Inferno": [
+      8,
+      3
+     ],
+     "Mirage": [
+      6,
+      6
+     ],
+     "Nuke": [
+      4,
+      5
+     ]
+    },
+    "all": [
+     31,
+     25
+    ],
+    "matches": 23
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      6,
+      7
+     ],
+     "Anubis": [
+      2,
+      1
+     ],
+     "Cache": [
+      5,
+      4
+     ],
+     "Inferno": [
+      8,
+      3
+     ],
+     "Mirage": [
+      7,
+      6
+     ],
+     "Nuke": [
+      4,
+      5
+     ]
+    },
+    "all": [
+     32,
+     26
+    ],
+    "matches": 25
+   }
+  },
+  "MOUZ": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      6,
+      3
+     ],
+     "Cache": [
+      5,
+      6
+     ],
+     "Dust2": [
+      6,
+      4
+     ],
+     "Inferno": [
+      7,
+      3
+     ],
+     "Mirage": [
+      18,
+      3
+     ],
+     "Nuke": [
+      9,
+      4
+     ]
+    },
+    "all": [
+     51,
+     23
+    ],
+    "matches": 30
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      5,
+      3
+     ],
+     "Cache": [
+      4,
+      6
+     ],
+     "Dust2": [
+      6,
+      4
+     ],
+     "Inferno": [
+      7,
+      3
+     ],
+     "Mirage": [
+      17,
+      3
+     ],
+     "Nuke": [
+      8,
+      4
+     ]
+    },
+    "all": [
+     47,
+     23
+    ],
+    "matches": 28
+   }
+  },
+  "Vitality": {
+   "pre": {
+    "maps": {
+     "Anubis": [
+      5,
+      5
+     ],
+     "Cache": [
+      8,
+      4
+     ],
+     "Dust2": [
+      13,
+      4
+     ],
+     "Inferno": [
+      6,
+      2
+     ],
+     "Mirage": [
+      9,
+      4
+     ],
+     "Nuke": [
+      2,
+      4
+     ]
+    },
+    "all": [
+     43,
+     23
+    ],
+    "matches": 27
+   },
+   "cur": {
+    "maps": {
+     "Anubis": [
+      5,
+      4
+     ],
+     "Cache": [
+      8,
+      3
+     ],
+     "Dust2": [
+      11,
+      4
+     ],
+     "Inferno": [
+      6,
+      2
+     ],
+     "Mirage": [
+      9,
+      3
+     ],
+     "Nuke": [
+      0,
+      4
+     ]
+    },
+    "all": [
+     39,
+     20
+    ],
+    "matches": 24
+   }
+  },
+  "FURIA": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      6,
+      10
+     ],
+     "Anubis": [
+      0,
+      1
+     ],
+     "Cache": [
+      11,
+      7
+     ],
+     "Dust2": [
+      13,
+      5
+     ],
+     "Inferno": [
+      10,
+      3
+     ],
+     "Mirage": [
+      12,
+      8
+     ],
+     "Nuke": [
+      8,
+      5
+     ]
+    },
+    "all": [
+     60,
+     39
+    ],
+    "matches": 39
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      6,
+      10
+     ],
+     "Anubis": [
+      0,
+      1
+     ],
+     "Cache": [
+      9,
+      7
+     ],
+     "Dust2": [
+      12,
+      5
+     ],
+     "Inferno": [
+      10,
+      3
+     ],
+     "Mirage": [
+      11,
+      8
+     ],
+     "Nuke": [
+      8,
+      5
+     ]
+    },
+    "all": [
+     56,
+     39
+    ],
+    "matches": 37
+   }
+  },
+  "Aurora": {
+   "pre": {
+    "maps": {
+     "Anubis": [
+      8,
+      4
+     ],
+     "Cache": [
+      6,
+      4
+     ],
+     "Dust2": [
+      6,
+      4
+     ],
+     "Inferno": [
+      5,
+      8
+     ],
+     "Mirage": [
+      8,
+      6
+     ],
+     "Nuke": [
+      5,
+      3
+     ]
+    },
+    "all": [
+     38,
+     29
+    ],
+    "matches": 28
+   },
+   "cur": {
+    "maps": {
+     "Anubis": [
+      8,
+      3
+     ],
+     "Cache": [
+      5,
+      4
+     ],
+     "Dust2": [
+      5,
+      4
+     ],
+     "Inferno": [
+      4,
+      7
+     ],
+     "Mirage": [
+      7,
+      6
+     ],
+     "Nuke": [
+      5,
+      3
+     ]
+    },
+    "all": [
+     34,
+     27
+    ],
+    "matches": 25
+   }
+  },
+  "Spirit": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      7,
+      4
+     ],
+     "Anubis": [
+      4,
+      3
+     ],
+     "Cache": [
+      5,
+      2
+     ],
+     "Dust2": [
+      5,
+      5
+     ],
+     "Mirage": [
+      6,
+      7
+     ],
+     "Nuke": [
+      6,
+      2
+     ]
+    },
+    "all": [
+     33,
+     23
+    ],
+    "matches": 22
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      6,
+      4
+     ],
+     "Anubis": [
+      4,
+      3
+     ],
+     "Cache": [
+      3,
+      2
+     ],
+     "Dust2": [
+      4,
+      5
+     ],
+     "Mirage": [
+      6,
+      7
+     ],
+     "Nuke": [
+      6,
+      2
+     ]
+    },
+    "all": [
+     29,
+     23
+    ],
+    "matches": 20
+   }
+  },
+  "BB Team": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      5,
+      6
+     ],
+     "Anubis": [
+      6,
+      4
+     ],
+     "Cache": [
+      3,
+      3
+     ],
+     "Dust2": [
+      2,
+      6
+     ],
+     "Mirage": [
+      10,
+      8
+     ],
+     "Nuke": [
+      6,
+      1
+     ]
+    },
+    "all": [
+     32,
+     28
+    ],
+    "matches": 24
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      5,
+      6
+     ],
+     "Anubis": [
+      6,
+      4
+     ],
+     "Cache": [
+      3,
+      3
+     ],
+     "Dust2": [
+      2,
+      6
+     ],
+     "Mirage": [
+      10,
+      8
+     ],
+     "Nuke": [
+      6,
+      1
+     ]
+    },
+    "all": [
+     32,
+     28
+    ],
+    "matches": 24
+   }
+  },
+  "Falcons": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      4,
+      6
+     ],
+     "Anubis": [
+      5,
+      4
+     ],
+     "Dust2": [
+      8,
+      6
+     ],
+     "Inferno": [
+      3,
+      2
+     ],
+     "Mirage": [
+      7,
+      6
+     ],
+     "Nuke": [
+      2,
+      2
+     ]
+    },
+    "all": [
+     29,
+     26
+    ],
+    "matches": 22
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      4,
+      4
+     ],
+     "Anubis": [
+      5,
+      4
+     ],
+     "Dust2": [
+      6,
+      6
+     ],
+     "Inferno": [
+      2,
+      2
+     ],
+     "Mirage": [
+      6,
+      6
+     ],
+     "Nuke": [
+      2,
+      2
+     ]
+    },
+    "all": [
+     25,
+     24
+    ],
+    "matches": 20
+   }
+  },
+  "Legacy": {
+   "pre": {
+    "maps": {
+     "Ancient": [
+      5,
+      6
+     ],
+     "Cache": [
+      3,
+      1
+     ],
+     "Dust2": [
+      6,
+      9
+     ],
+     "Inferno": [
+      2,
+      5
+     ],
+     "Mirage": [
+      9,
+      7
+     ],
+     "Nuke": [
+      2,
+      2
+     ]
+    },
+    "all": [
+     27,
+     30
+    ],
+    "matches": 23
+   },
+   "cur": {
+    "maps": {
+     "Ancient": [
+      3,
+      6
+     ],
+     "Cache": [
+      3,
+      1
+     ],
+     "Dust2": [
+      5,
+      7
+     ],
+     "Inferno": [
+      2,
+      5
+     ],
+     "Mirage": [
+      8,
+      6
+     ],
+     "Nuke": [
+      2,
+      1
+     ]
+    },
+    "all": [
+     23,
+     26
+    ],
+    "matches": 20
+   }
+  }
+ }
+}

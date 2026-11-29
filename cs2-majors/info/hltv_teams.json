@@ -1,0 +1,211 @@
+{
+ "ranking": "HLTV world ranking",
+ "date": "2026-11-23",
+ "note": "hltv.org refuses this environment (Cloudflare 403). Read through web search from HLTV ranking pages (world, Europe, United States, China, Brazil views for 2026-11-23) and the egamersworld.com mirror of the HLTV ranking; positions 1-34 plus every team at the current Major. #15 Legacy is placed by points (148, between #14 at 150 and #16 at 122). FlyQuest points not shown by the sources (#61).",
+ "sources": [
+  "https://www.hltv.org/ranking/teams/2026/november/23",
+  "https://egamersworld.com/counterstrike/teams/ranking/hltv"
+ ],
+ "teams": [
+  {
+   "rank": 1,
+   "team": "FURIA",
+   "points": 985
+  },
+  {
+   "rank": 2,
+   "team": "MOUZ",
+   "points": 845
+  },
+  {
+   "rank": 3,
+   "team": "Spirit",
+   "points": 720
+  },
+  {
+   "rank": 4,
+   "team": "Vitality",
+   "points": 671
+  },
+  {
+   "rank": 5,
+   "team": "Falcons",
+   "points": 457
+  },
+  {
+   "rank": 6,
+   "team": "Aurora",
+   "points": 437
+  },
+  {
+   "rank": 7,
+   "team": "BetBoom",
+   "points": 381
+  },
+  {
+   "rank": 8,
+   "team": "Natus Vincere",
+   "points": 342
+  },
+  {
+   "rank": 9,
+   "team": "Nemiga",
+   "points": 284
+  },
+  {
+   "rank": 10,
+   "team": "The MongolZ",
+   "points": 277
+  },
+  {
+   "rank": 11,
+   "team": "FUT",
+   "points": 224
+  },
+  {
+   "rank": 12,
+   "team": "G2",
+   "points": 218
+  },
+  {
+   "rank": 13,
+   "team": "PARIVISION",
+   "points": 192
+  },
+  {
+   "rank": 14,
+   "team": "1win",
+   "points": 150
+  },
+  {
+   "rank": 15,
+   "team": "Legacy",
+   "points": 148
+  },
+  {
+   "rank": 16,
+   "team": "MIBR",
+   "points": 122
+  },
+  {
+   "rank": 17,
+   "team": "Liquid",
+   "points": 115
+  },
+  {
+   "rank": 18,
+   "team": "9z",
+   "points": 89
+  },
+  {
+   "rank": 19,
+   "team": "Astralis",
+   "points": 86
+  },
+  {
+   "rank": 20,
+   "team": "FaZe",
+   "points": 81
+  },
+  {
+   "rank": 21,
+   "team": "Eternal Fire",
+   "points": 77
+  },
+  {
+   "rank": 22,
+   "team": "Ninjas in Pyjamas",
+   "points": 77
+  },
+  {
+   "rank": 23,
+   "team": "fnatic",
+   "points": 73
+  },
+  {
+   "rank": 24,
+   "team": "M80",
+   "points": 72
+  },
+  {
+   "rank": 25,
+   "team": "HEROIC",
+   "points": 66
+  },
+  {
+   "rank": 26,
+   "team": "B8",
+   "points": 61
+  },
+  {
+   "rank": 27,
+   "team": "Luminosity",
+   "points": 58
+  },
+  {
+   "rank": 28,
+   "team": "GamerLegion",
+   "points": 57
+  },
+  {
+   "rank": 29,
+   "team": "BIG",
+   "points": 56
+  },
+  {
+   "rank": 30,
+   "team": "TYLOO",
+   "points": 55
+  },
+  {
+   "rank": 31,
+   "team": "HOTU",
+   "points": 54
+  },
+  {
+   "rank": 32,
+   "team": "magic",
+   "points": 51
+  },
+  {
+   "rank": 33,
+   "team": "100 Thieves",
+   "points": 49
+  },
+  {
+   "rank": 34,
+   "team": "DENDELE",
+   "points": 48
+  },
+  {
+   "rank": 42,
+   "team": "BC.Game",
+   "points": 29
+  },
+  {
+   "rank": 46,
+   "team": "Wildcard",
+   "points": 26
+  },
+  {
+   "rank": 47,
+   "team": "Lynn Vision",
+   "points": 26
+  },
+  {
+   "rank": 51,
+   "team": "Imperial",
+   "points": 21
+  },
+  {
+   "rank": 58,
+   "team": "Chinggis Warriors",
+   "points": 15
+  },
+  {
+   "rank": 61,
+   "team": "FlyQuest",
+   "points": null
+  }
+ ]
+}

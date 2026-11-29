@@ -1,0 +1,674 @@
+{
+ "hltv_teams": [
+  {
+   "rank": 1,
+   "team": "FURIA",
+   "points": 985,
+   "major_code": "furi",
+   "major_name": "FURIA",
+   "logo": null
+  },
+  {
+   "rank": 2,
+   "team": "MOUZ",
+   "points": 845,
+   "major_code": "mouz",
+   "major_name": "MOUZ",
+   "logo": null
+  },
+  {
+   "rank": 3,
+   "team": "Spirit",
+   "points": 720,
+   "major_code": "spir",
+   "major_name": "Spirit",
+   "logo": null
+  },
+  {
+   "rank": 4,
+   "team": "Vitality",
+   "points": 671,
+   "major_code": "vita",
+   "major_name": "Vitality",
+   "logo": null
+  },
+  {
+   "rank": 5,
+   "team": "Falcons",
+   "points": 457,
+   "major_code": "falc",
+   "major_name": "Falcons",
+   "logo": null
+  },
+  {
+   "rank": 6,
+   "team": "Aurora",
+   "points": 437,
+   "major_code": "auro",
+   "major_name": "Aurora",
+   "logo": null
+  },
+  {
+   "rank": 7,
+   "team": "BetBoom",
+   "points": 381,
+   "major_code": "betb",
+   "major_name": "BB Team",
+   "logo": null
+  },
+  {
+   "rank": 8,
+   "team": "Natus Vincere",
+   "points": 342,
+   "major_code": "navi",
+   "major_name": "NAVI",
+   "logo": null
+  },
+  {
+   "rank": 9,
+   "team": "Nemiga",
+   "points": 284,
+   "major_code": "nemi",
+   "major_name": "Nemiga",
+   "logo": null
+  },
+  {
+   "rank": 10,
+   "team": "The MongolZ",
+   "points": 277,
+   "major_code": "mong",
+   "major_name": "The MongolZ",
+   "logo": null
+  },
+  {
+   "rank": 11,
+   "team": "FUT",
+   "points": 224,
+   "major_code": "fut",
+   "major_name": "FUT",
+   "logo": null
+  },
+  {
+   "rank": 12,
+   "team": "G2",
+   "points": 218,
+   "major_code": "g2",
+   "major_name": "G2",
+   "logo": null
+  },
+  {
+   "rank": 13,
+   "team": "PARIVISION",
+   "points": 192,
+   "major_code": "pv",
+   "major_name": "PVISION",
+   "logo": null
+  },
+  {
+   "rank": 14,
+   "team": "1win",
+   "points": 150,
+   "major_code": "1win",
+   "major_name": "The One",
+   "logo": null
+  },
+  {
+   "rank": 15,
+   "team": "Legacy",
+   "points": 148,
+   "major_code": "lega",
+   "major_name": "Legacy",
+   "logo": null
+  },
+  {
+   "rank": 16,
+   "team": "MIBR",
+   "points": 122,
+   "major_code": "mibr",
+   "major_name": "MIBR",
+   "logo": null
+  },
+  {
+   "rank": 17,
+   "team": "Liquid",
+   "points": 115,
+   "major_code": "liqu",
+   "major_name": "Liquid",
+   "logo": null
+  },
+  {
+   "rank": 18,
+   "team": "9z",
+   "points": 89,
+   "major_code": "9z",
+   "major_name": "9z",
+   "logo": null
+  },
+  {
+   "rank": 19,
+   "team": "Astralis",
+   "points": 86,
+   "major_code": "astr",
+   "major_name": "Astralis",
+   "logo": null
+  },
+  {
+   "rank": 20,
+   "team": "FaZe",
+   "points": 81,
+   "major_code": "faze",
+   "major_name": "FaZe",
+   "logo": null
+  },
+  {
+   "rank": 21,
+   "team": "Eternal Fire",
+   "points": 77,
+   "major_code": "ef",
+   "major_name": "Eternal Fire",
+   "logo": null
+  },
+  {
+   "rank": 22,
+   "team": "Ninjas in Pyjamas",
+   "points": 77,
+   "major_code": "nip",
+   "major_name": "NIP",
+   "logo": null
+  },
+  {
+   "rank": 23,
+   "team": "fnatic",
+   "points": 73,
+   "major_code": null,
+   "major_name": null,
+   "logo": "team_fnatic.webp"
+  },
+  {
+   "rank": 24,
+   "team": "M80",
+   "points": 72,
+   "major_code": "m80",
+   "major_name": "M80",
+   "logo": null
+  },
+  {
+   "rank": 25,
+   "team": "HEROIC",
+   "points": 66,
+   "major_code": "hero",
+   "major_name": "HEROIC",
+   "logo": null
+  },
+  {
+   "rank": 26,
+   "team": "B8",
+   "points": 61,
+   "major_code": null,
+   "major_name": null,
+   "logo": "team_b8.webp"
+  },
+  {
+   "rank": 27,
+   "team": "Luminosity",
+   "points": 58,
+   "major_code": null,
+   "major_name": null,
+   "logo": "team_luminosity-cs-go.webp"
+  },
+  {
+   "rank": 28,
+   "team": "GamerLegion",
+   "points": 57,
+   "major_code": null,
+   "major_name": null,
+   "logo": "team_gamerlegion.webp"
+  },
+  {
+   "rank": 29,
+   "team": "BIG",
+   "points": 56,
+   "major_code": null,
+   "major_name": null,
+   "logo": "team_big.webp"
+  },
+  {
+   "rank": 30,
+   "team": "TYLOO",
+   "points": 55,
+   "major_code": null,
+   "major_name": null,
+   "logo": "team_tyloo-cs-go.webp"
+  },
+  {
+   "rank": 31,
+   "team": "HOTU",
+   "points": 54,
+   "major_code": null,
+   "major_name": null,
+   "logo": "team_hotu.webp"
+  },
+  {
+   "rank": 32,
+   "team": "magic",
+   "points": 51,
+   "major_code": null,
+   "major_name": null,
+   "logo": "team_magic-ru.webp"
+  },
+  {
+   "rank": 33,
+   "team": "100 Thieves",
+   "points": 49,
+   "major_code": "100t",
+   "major_name": "100 Thieves",
+   "logo": null
+  },
+  {
+   "rank": 34,
+   "team": "DENDELE",
+   "points": 48,
+   "major_code": "dend",
+   "major_name": "DENDELE",
+   "logo": null
+  },
+  {
+   "rank": 42,
+   "team": "BC.Game",
+   "points": 29,
+   "major_code": "bc.g",
+   "major_name": "GOSH",
+   "logo": null
+  },
+  {
+   "rank": 46,
+   "team": "Wildcard",
+   "points": 26,
+   "major_code": "wild",
+   "major_name": "Wildcard",
+   "logo": null
+  },
+  {
+   "rank": 47,
+   "team": "Lynn Vision",
+   "points": 26,
+   "major_code": "lvg",
+   "major_name": "Lynn Vision",
+   "logo": null
+  },
+  {
+   "rank": 51,
+   "team": "Imperial",
+   "points": 21,
+   "major_code": "impe",
+   "major_name": "Imperial",
+   "logo": null
+  },
+  {
+   "rank": 58,
+   "team": "Chinggis Warriors",
+   "points": 15,
+   "major_code": "cw",
+   "major_name": "Chinggis Warriors",
+   "logo": null
+  },
+  {
+   "rank": 61,
+   "team": "FlyQuest",
+   "points": null,
+   "major_code": "fly",
+   "major_name": "FlyQuest",
+   "logo": null
+  }
+ ],
+ "top_players": [
+  {
+   "rank": 1,
+   "player": "ZywOo",
+   "real_name": "Mathieu Herbaut",
+   "country": "FR",
+   "team": "Vitality",
+   "major_code": "vita",
+   "major_team": "Vitality",
+   "face": 0,
+   "honorable": false
+  },
+  {
+   "rank": 2,
+   "player": "donk",
+   "real_name": "Danil Kryshkovets",
+   "country": "RU",
+   "team": "Spirit",
+   "major_code": "spir",
+   "major_team": "Spirit",
+   "face": 1,
+   "honorable": false
+  },
+  {
+   "rank": 3,
+   "player": "ropz",
+   "real_name": "Robin Kool",
+   "country": "EE",
+   "team": "Vitality",
+   "major_code": "vita",
+   "major_team": "Vitality",
+   "face": 2,
+   "honorable": false
+  },
+  {
+   "rank": 4,
+   "player": "m0NESY",
+   "real_name": "Ilya Osipov",
+   "country": "RU",
+   "team": "Falcons",
+   "major_code": "falc",
+   "major_team": "Falcons",
+   "face": 3,
+   "honorable": false
+  },
+  {
+   "rank": 5,
+   "player": "sh1ro",
+   "real_name": "Dmitriy Sokolov",
+   "country": "RU",
+   "team": "Spirit",
+   "major_code": "spir",
+   "major_team": "Spirit",
+   "face": 4,
+   "honorable": false
+  },
+  {
+   "rank": 6,
+   "player": "molodoy",
+   "real_name": "Danil Golubenko",
+   "country": "KZ",
+   "team": "FURIA",
+   "major_code": "furi",
+   "major_team": "FURIA",
+   "face": 5,
+   "honorable": false
+  },
+  {
+   "rank": 7,
+   "player": "flameZ",
+   "real_name": "Shahar Shushan",
+   "country": "IL",
+   "team": "Vitality",
+   "major_code": "vita",
+   "major_team": "Vitality",
+   "face": 6,
+   "honorable": false
+  },
+  {
+   "rank": 8,
+   "player": "frozen",
+   "real_name": "David Čerňanský",
+   "country": "SK",
+   "team": "FaZe",
+   "major_code": "faze",
+   "major_team": "FaZe",
+   "face": 7,
+   "honorable": false
+  },
+  {
+   "rank": 9,
+   "player": "KSCERATO",
+   "real_name": "Kaike Cerato",
+   "country": "BR",
+   "team": "FURIA",
+   "major_code": "furi",
+   "major_team": "FURIA",
+   "face": 8,
+   "honorable": false
+  },
+  {
+   "rank": 10,
+   "player": "Spinx",
+   "real_name": "Lotan Giladi",
+   "country": "IL",
+   "team": "MOUZ",
+   "major_code": "mouz",
+   "major_team": "MOUZ",
+   "face": 9,
+   "honorable": false
+  },
+  {
+   "rank": 11,
+   "player": "Twistzz",
+   "real_name": "Russel Van Dulken",
+   "country": "CA",
+   "team": "FaZe",
+   "major_code": "faze",
+   "major_team": "FaZe",
+   "face": 10,
+   "honorable": false
+  },
+  {
+   "rank": 12,
+   "player": "mezii",
+   "real_name": "William Merriman",
+   "country": "GB",
+   "team": "Vitality",
+   "major_code": "vita",
+   "major_team": "Vitality",
+   "face": 11,
+   "honorable": false
+  },
+  {
+   "rank": 13,
+   "player": "Senzu",
+   "real_name": "Azbayar Munkhbold",
+   "country": "MN",
+   "team": "BC.Game",
+   "major_code": "bc.g",
+   "major_team": "GOSH",
+   "face": 12,
+   "honorable": false
+  },
+  {
+   "rank": 14,
+   "player": "XANTARES",
+   "real_name": "Ismailcan Dörtkardeş",
+   "country": "TR",
+   "team": "Aurora",
+   "major_code": "auro",
+   "major_team": "Aurora",
+   "face": 13,
+   "honorable": false
+  },
+  {
+   "rank": 15,
+   "player": "YEKINDAR",
+   "real_name": "Mareks Gaļinskis",
+   "country": "LV",
+   "team": "FURIA",
+   "major_code": "furi",
+   "major_team": "FURIA",
+   "face": 14,
+   "honorable": false
+  },
+  {
+   "rank": 16,
+   "player": "xertioN",
+   "real_name": "Dorian Berman",
+   "country": "IL",
+   "team": "MOUZ",
+   "major_code": "mouz",
+   "major_team": "MOUZ",
+   "face": 15,
+   "honorable": false
+  },
+  {
+   "rank": 17,
+   "player": "torzsi",
+   "real_name": "Ádám Torzsás",
+   "country": "HU",
+   "team": "MOUZ",
+   "major_code": "mouz",
+   "major_team": "MOUZ",
+   "face": 16,
+   "honorable": false
+  },
+  {
+   "rank": 18,
+   "player": "NiKo",
+   "real_name": "Nikola Kovač",
+   "country": "BA",
+   "team": "Falcons",
+   "major_code": "falc",
+   "major_team": "Falcons",
+   "face": 17,
+   "honorable": false
+  },
+  {
+   "rank": 19,
+   "player": "iM",
+   "real_name": "Ivan Mihai",
+   "country": "RO",
+   "team": "Natus Vincere",
+   "major_code": "navi",
+   "major_team": "NAVI",
+   "face": 18,
+   "honorable": false
+  },
+  {
+   "rank": 20,
+   "player": "b1t",
+   "real_name": "Valeriy Vakhovskiy",
+   "country": "UA",
+   "team": "Natus Vincere",
+   "major_code": "navi",
+   "major_team": "NAVI",
+   "face": 19,
+   "honorable": false
+  },
+  {
+   "rank": 21,
+   "player": "HeavyGod",
+   "real_name": "Nikita Martynenko",
+   "country": "IL",
+   "team": "G2",
+   "major_code": "g2",
+   "major_team": "G2",
+   "face": 20,
+   "honorable": true
+  },
+  {
+   "rank": 22,
+   "player": "kyousuke",
+   "real_name": "Maxim Lukin",
+   "country": "RU",
+   "team": "Falcons",
+   "major_code": "falc",
+   "major_team": "Falcons",
+   "face": 21,
+   "honorable": true
+  },
+  {
+   "rank": 23,
+   "player": "w0nderful",
+   "real_name": "Ihor Zhdanov",
+   "country": "UA",
+   "team": "Natus Vincere",
+   "major_code": "navi",
+   "major_team": "NAVI",
+   "face": 22,
+   "honorable": true
+  },
+  {
+   "rank": 24,
+   "player": "Wicadia",
+   "real_name": "Ali Haydar Yalçın",
+   "country": "TR",
+   "team": "Aurora",
+   "major_code": "auro",
+   "major_team": "Aurora",
+   "face": 23,
+   "honorable": true
+  },
+  {
+   "rank": 25,
+   "player": "yuurih",
+   "real_name": "Yuri Boian",
+   "country": "BR",
+   "team": "FURIA",
+   "major_code": "furi",
+   "major_team": "FURIA",
+   "face": 24,
+   "honorable": true
+  },
+  {
+   "rank": 26,
+   "player": "makazze",
+   "real_name": "Drin Shaqiri",
+   "country": "XK",
+   "team": "Natus Vincere",
+   "major_code": "navi",
+   "major_team": "NAVI",
+   "face": 25,
+   "honorable": true
+  },
+  {
+   "rank": 27,
+   "player": "910",
+   "real_name": "Usukhbayar Banzragch",
+   "country": "MN",
+   "team": "The MongolZ",
+   "major_code": "mong",
+   "major_team": "The MongolZ",
+   "face": 26,
+   "honorable": true
+  },
+  {
+   "rank": 28,
+   "player": "MATYS",
+   "real_name": "Matúš Šimko",
+   "country": "SK",
+   "team": "G2",
+   "major_code": "g2",
+   "major_team": "G2",
+   "face": 27,
+   "honorable": true
+  },
+  {
+   "rank": 29,
+   "player": "tN1R",
+   "real_name": "Andrey Tatarinovich",
+   "country": "BY",
+   "team": "Spirit",
+   "major_code": "spir",
+   "major_team": "Spirit",
+   "face": 28,
+   "honorable": true
+  },
+  {
+   "rank": 30,
+   "player": "latto",
+   "real_name": "Bruno Rebelatto",
+   "country": "BR",
+   "team": "Legacy",
+   "major_code": "lega",
+   "major_team": "Legacy",
+   "face": 29,
+   "honorable": true
+  }
+ ],
+ "meta": {
+  "hltv_ranking_date": "2026-11-23",
+  "top_list": "HLTV Top 20 players of 2025",
+  "major": "PGL Major Singapore 2026",
+  "sources": [
+   "https://www.hltv.org/ranking/teams/2026/november/23",
+   "https://egamersworld.com/counterstrike/teams/ranking/hltv",
+   "https://www.hltv.org/news/43492/top-20-players-of-2025-final-list",
+   "https://www.hltv.org/players/top20/2025",
+   "https://www.dust2.in/news/69500/hltv-top-20-players-of-2025-21-to-30-revealed"
+  ],
+  "sprite": {
+   "cols": 12,
+   "tw": 64,
+   "th": 80,
+   "rows": 3
+  }
+ }
+}
