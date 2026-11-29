@@ -7,6 +7,7 @@
 
 1. **必须用 majors.im 一轮一轮查看各种可能性**：majors.im 是瑞士轮模拟器。每次预测都按轮推演：
    把这一轮每场的胜负组合都设一遍，看下一轮会出现哪些对阵、每支战队的晋级/淘汰路径、可能被逼去打哪张图。
+   `cs2-majors/tools/majors_view.js` 用无头浏览器打开 majors.im 并截图（在未开打的对阵上点选胜者，后面几轮会自动重算）；
    `cs2-majors/tools/majors_im.py` 只负责读出赛事数据（种子顺位、Valve 排名、已出比分）作为推演起点。
    答复里写明推演了哪几轮、哪些关键分支。
 2. **用 bo3.gg 补数据**：`cs2-majors/tools/bo3_stage.py` 拉比赛、逐图比分、选手数据和各队近三个月的地图战绩。
@@ -34,6 +35,8 @@
 
 - 云环境允许列表需要：majors.im、assets.majors.im、bo3.gg、api.bo3.gg（已在 Default 环境里加好）；raw.githubusercontent.com 默认可访问。
 - majors.im 的赛事数据打包在网页脚本里（种子、VRS 排名、比分、HLTV 比赛编号），`majors_im.py` 负责解析。
+- 队标：多数在 assets.majors.im/events/cs2/major/<赛事>/<代码>.png，少数在 majors.im/team-logos/<代码>-light.png
+  （如 gosh2026、nip、liqu）。以 majors.im 页面实际显示的为准，用 `majors_view.js` 打开核对。
 - bo3.gg 的公开接口：`/api/v1/tournaments?filter[tournaments.slug][eq]=…`、
   `/api/v1/matches?filter[matches.tournament_id][eq]=…&with=teams,games`、`/api/v1/games/{id}/players_stats`。
 - Liquipedia 会封锁这个出口 IP（429），HLTV 有反爬保护（403）：不要绕过，用 majors.im + bo3.gg。
@@ -43,4 +46,4 @@
 
 - `cs2-majors/lessons.md`：总结出来的判断思路（每阶段更新）
 - `cs2-majors/singapore-2026/`：新加坡 Major 的数据（`data/stage1_data.json`）与 Stage1 总结（`stage1-summary.md`）
-- `cs2-majors/tools/`：majors.im 赛事数据、bo3.gg 数据、CS2 图标三个脚本
+- `cs2-majors/tools/`：majors.im 推演页面、majors.im 赛事数据、bo3.gg 数据、CS2 图标四个脚本
