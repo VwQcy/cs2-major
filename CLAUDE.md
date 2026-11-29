@@ -1,32 +1,38 @@
 # CS2 Major 竞猜（Pick'Em）预测项目
 
-用户的目标：每届 CS2 Major 都拿到竞猜钻石币（需要完成全部 11 项挑战，每个瑞士轮阶段 10 个竞猜至少对 5 个）。
-这个仓库保存预测规则、专家名单、每阶段数据和复盘。
+用户的目标：每届 CS2 Major 拿到竞猜钻石币（全部 11 项挑战；每个瑞士轮阶段 10 个竞猜至少对 5 个）。
+我是分析师本人：预测和总结都用自己的数据和判断，不引用、不汇总任何主播或专家的作业。
 
-## 每次做预测都必须遵守
+## 每次做预测
 
-1. **必须使用 majors.im**：先在 majors.im 对应赛事页（例：https://majors.im/2026/singapore）按已出赛果逐轮模拟，
-   记录每队 3-0 / 3-1·3-2 / 0-3 的可能性和前两轮最可能的对手，并在答复里写明用了哪些模拟结果。
-   如果当前环境访问不了 majors.im，要明确告诉用户，并说明需要在云环境的 Allowed domains 里放行哪些域名（见下）。
-2. **必须参考 `cs2-majors/experts.md` 里的全部专家**（国内 59 人 + 国外 42 人）。用户发来新一期作业图时，
-   用 `cs2-majors/tools/read_pickem_grid.py` 识别后逐行人工核对，统计每队在三个槽位的得票，再和模拟结果对照。
-3. 按 `cs2-majors/method.md` 的 6 步方法出预测，输出完整 10 个选择（2 个 3-0、6 个 3-1/3-2、2 个 0-3），
-   每个选择附一句理由和风险，并给出“至少对 5 个”的整体把握。
-4. 每个阶段结束后做复盘：结果、逐轮热门胜率、专家对比、我们失分原因，更新 `cs2-majors/<赛事>/` 下的数据和复盘文档。
+1. **必须用 majors.im**：先用 `cs2-majors/tools/majors_im.py` 读出赛事的种子、VRS 排名和已出比分，
+   推演前两轮最可能的对手（瑞士轮第二轮按种子配对，高种子碰低种子），在答复里写明用了哪些模拟结果。
+2. **用 bo3.gg 补数据**：`cs2-majors/tools/bo3_stage.py` 拉比赛、逐图比分、选手数据和各队近三个月的地图战绩。
+3. 按 `cs2-majors/lessons.md` 的思路判断：近况比排名重要、Bo1 看地图、Bo3 看整体、3-0 看路径、
+   名气和新阵容打折、亚洲 Major 的亚洲队、0-3 找“战绩有水分”的队。
+4. 输出完整 10 个选择（2 个 3-0、6 个 3-1/3-2、2 个 0-3），每个附一句理由和风险，并说明整体把握。
+
+## 每个阶段结束后
+
+做“StageN 总结”：结果、各队地图胜率、选手数据、每队一句话速评、总结经验。
+要简单易懂、图表少；总结写的是下次怎么想（思路），不是死板复述。数据放 `cs2-majors/<赛事>/data/`。
 
 ## 计分规则（容易出错）
 
 - 3-0 槽位：队伍必须 3-0；晋级槽位：必须 3-1 或 3-2（3-0 不算）；0-3 槽位：必须 0-3。
-- 硬币：银币 4 项、金币 8 项、钻石币 11 项挑战（全部）。任何一个阶段“5 次正确”失败，本届就拿不到钻石币。
+- 硬币：银币 4 项、金币 8 项、钻石币 11 项挑战（全部）。
 
-## 需要的网络访问
+## 数据来源与网络
 
-做预测和复盘需要直接读取：majors.im、liquipedia.net、www.hltv.org、bo3.gg。
-默认云环境没放行时只能靠网页搜索拼数据，HLTV 的完整阶段统计会缺失。
+- 云环境允许列表需要：majors.im、bo3.gg、api.bo3.gg（已在 Default 环境里加好）。
+- majors.im 的赛事数据打包在网页脚本里（种子、VRS 排名、比分、HLTV 比赛编号），`majors_im.py` 负责解析。
+- bo3.gg 的公开接口：`/api/v1/tournaments?filter[tournaments.slug][eq]=…`、
+  `/api/v1/matches?filter[matches.tournament_id][eq]=…&with=teams,games`、`/api/v1/games/{id}/players_stats`。
+- Liquipedia 会封锁这个出口 IP（429），HLTV 有反爬保护（403）：不要绕过，用 majors.im + bo3.gg。
+- 选手 Rating 用 HLTV 经典 Rating 1.0 公式按 bo3.gg 逐图数据计算，说明里要写清楚不是官方 Rating 3.0。
 
 ## 目录
 
-- `cs2-majors/method.md`：预测方法 2.0 与新加坡第一阶段的教训
-- `cs2-majors/experts.md`：专家参考名单与上一阶段成绩
-- `cs2-majors/singapore-2026/`：新加坡 Major 的数据（`data/*.json`）与复盘（`stage1-review.md`）
-- `cs2-majors/tools/read_pickem_grid.py`：读取“作业一览图”里每格队标的脚本
+- `cs2-majors/lessons.md`：总结出来的判断思路（每阶段更新）
+- `cs2-majors/singapore-2026/`：新加坡 Major 的数据（`data/stage1_data.json`）与 Stage1 总结（`stage1-summary.md`）
+- `cs2-majors/tools/`：majors.im 与 bo3.gg 取数脚本
