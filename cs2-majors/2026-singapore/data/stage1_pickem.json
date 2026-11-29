@@ -1,0 +1,16 @@
+{
+ "stage": "第一阶段",
+ "note": "用户在 CS2 客户端里提交的第一阶段竞猜（截图），对照最终战绩",
+ "picks": [
+  {"slot": "3-0", "team": "PVISION", "why": "第二轮落到赛前 2-7 的 Dust2，9-13 输给 FlyQuest，3-0 落空"},
+  {"slot": "3-0", "team": "100 Thieves", "why": "两场 BO1 输在 Nuke 和 Mirage，靠两个 BO3 才 3-2 晋级"},
+  {"slot": "晋级", "team": "NIP", "why": "路径最顺，打成 3-0；3-0 的战队不算晋级槽位"},
+  {"slot": "晋级", "team": "FaZe", "why": "新阵容，赛前地图 50%，第一轮就在 Nuke 输给 Wildcard"},
+  {"slot": "晋级", "team": "HEROIC", "why": "第一轮在赛前 5-6 的 Mirage 输给 Imperial，最后 0-2 Lynn Vision"},
+  {"slot": "晋级", "team": "Liquid", "why": "3-1 晋级"},
+  {"slot": "晋级", "team": "Eternal Fire", "why": "3-1 晋级"},
+  {"slot": "晋级", "team": "M80", "why": "赛前地图 50%，两个 BO3 的决胜图 4-13、5-13 被打穿"},
+  {"slot": "0-3", "team": "Chinggis Warriors", "why": "0-2 组碰上同样很弱的 GOSH，2-1 拿到一场胜利"},
+  {"slot": "0-3", "team": "Lynn Vision", "why": "HLTV 排名低，但赛前地图 66%，Dust2 赛前 10-3，3-2 晋级"}
+ ]
+}
