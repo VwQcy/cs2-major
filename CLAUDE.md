@@ -17,14 +17,15 @@
 ## 总结页面 = 赛事库
 
 一个自制网站：仓库根目录的 `site/`（“CS2 Major 赛事库”），不依赖 Claude，任何浏览器都能打开。
-线上地址 https://vwqcy.github.io/cs2-major/ （`.github/workflows/pages.yml` 在合并到 main 后自动发布；
-需要先在仓库 Settings → Pages 把 Source 设为 GitHub Actions）。本地直接双击 `site/index.html` 也能看。
+仓库是公开的 `VwQcy/cs2-major`，只放 CS2，其他私人项目不要放进来。
+线上地址 https://vwqcy.github.io/cs2-major/ （`.github/workflows/pages.yml` 在推到 main 后自动发布）。本地直接双击 `site/index.html` 也能看。
 原来的 Claude 网页（artifact）已经不用了，不要再往那里写。
 - 文件：`site/index.html`（页面和绘制脚本）、`site/js/dash.js`（小型运行时：`dash.loader/calc/data/draw`）、
   `site/js/site.js`（主题切换、数据集清单）、`site/css/site.css`、`site/data/`（`sources.json` 列出每个数据集
   对应哪个数据文件；数据文件本身是 JSON）、`site/img/`（从 `cs2-majors/*/icons/` 复制，不要手改）。
 - 改完数据或图标后运行 `python3 cs2-majors/tools/build_site.py`：复制图标、生成 `site/data/data.js`、检查路径。
   然后用无头浏览器打开 `site/index.html` 截图检查（电脑宽度、手机宽度、浅色和深色），控制台不能有报错。
+- 仓库公开：不要提交密码、令牌、个人邮箱或其他私人信息。
 - 发布：用户允许直接推到 main（2026-11-30）。检查通过后在工作分支提交，再快进合并推到 `main`，
   Pages 工作流会自动发布；不用开 PR。
 - 左侧“赛事库”：第一项是“赛事信息”（排第一，但不做置顶样式），下面每届 Major 一项，展开是各阶段总结。

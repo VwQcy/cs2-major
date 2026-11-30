@@ -1,7 +1,7 @@
 # CS2 Major 总表
 
 总结页面是一个自制网站“赛事库”：仓库根目录的 [`site/`](../site/)，线上地址 https://vwqcy.github.io/cs2-major/
-（GitHub Pages 开通后自动发布；本地双击 `site/index.html` 也能打开）。改完数据运行 `python3 tools/build_site.py`。
+（推到 main 后自动发布；本地双击 `site/index.html` 也能打开）。改完数据运行 `python3 tools/build_site.py`。
 左侧最上面置顶“赛事信息”（HLTV 世界排名、HLTV 年度 Top 20、当前 Major 的赛程赛制和全部战队），下面每届 Major 一项。
 每届 Major 的数据单独存放（文件夹、数据文件、数据集都分开），规则见仓库根目录的 `CLAUDE.md`。
 

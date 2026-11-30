@@ -1,6 +1,5 @@
 # 把 site/（CS2 Major 赛事库）发布到 GitHub Pages。
 # 第一次用之前：仓库 Settings → Pages → Build and deployment → Source 选 “GitHub Actions”。
-# （私有仓库需要 GitHub Pro/Team 才能用 Pages；也可以把仓库改成公开。）
 name: 发布赛事库网站
 
 on:
