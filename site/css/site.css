@@ -1,0 +1,29 @@
+/* 整页的底色、字体和加载占位：在 Claude 网页里这些由宿主提供，独立网站自己写。
+   页面本身的样式（CS2 风格）在 index.html 的 <style> 里。 */
+:root{
+  --font-anthropic-sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Source Han Sans SC",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  color-scheme:light dark;
+}
+:root[data-theme="light"]{color-scheme:light}
+:root[data-theme="dark"]{color-scheme:dark}
+html,body{margin:0;padding:0}
+body{background:#e4e9ee;color:#111820;min-height:100vh;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) body{background:#0b1016;color:#e6ecf2}}
+:root[data-theme="dark"] body{background:#0b1016;color:#e6ecf2}
+
+/* full page instead of a card inside Claude */
+#dash-root .sg{border-radius:0;min-height:100vh}
+
+/* loading placeholder (data normally arrives at once from data/data.js) */
+.dash-skeleton{opacity:.5}
+@media (prefers-reduced-motion:no-preference){
+  .dash-skeleton{animation:site-pulse 1.2s ease-in-out infinite alternate}
+  @keyframes site-pulse{from{opacity:.35}to{opacity:.7}}
+}
+
+/* dataset list inside 数据来源 */
+.site-dsh{margin:10px 0 4px}
+.site-ds{margin:0;padding-left:18px}
+.site-ds li{margin:4px 0}
+.site-ds li span{display:block;font-size:12px;opacity:.75}
+.site-ds a{color:inherit;text-decoration:underline;text-underline-offset:2px}

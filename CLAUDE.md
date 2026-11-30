@@ -16,7 +16,15 @@
 
 ## 总结页面 = 赛事库
 
-一个页面：https://vwqcy.github.io/cs2-major/ （“CS2 Major 赛事库”）。
+一个自制网站：仓库根目录的 `site/`（“CS2 Major 赛事库”），不依赖 Claude，任何浏览器都能打开。
+线上地址 https://vwqcy.github.io/cs2-major/ （`.github/workflows/pages.yml` 在合并到 main 后自动发布；
+需要先在仓库 Settings → Pages 把 Source 设为 GitHub Actions）。本地直接双击 `site/index.html` 也能看。
+原来的 Claude 网页（artifact）已经不用了，不要再往那里写。
+- 文件：`site/index.html`（页面和绘制脚本）、`site/js/dash.js`（小型运行时：`dash.loader/calc/data/draw`）、
+  `site/js/site.js`（主题切换、数据集清单）、`site/css/site.css`、`site/data/`（`sources.json` 列出每个数据集
+  对应哪个数据文件；数据文件本身是 JSON）、`site/img/`（从 `cs2-majors/*/icons/` 复制，不要手改）。
+- 改完数据或图标后运行 `python3 cs2-majors/tools/build_site.py`：复制图标、生成 `site/data/data.js`、检查路径。
+  然后用无头浏览器打开 `site/index.html` 截图检查（电脑宽度、手机宽度、浅色和深色），控制台不能有报错。
 - 左侧“赛事库”：第一项是“赛事信息”（排第一，但不做置顶样式），下面每届 Major 一项，展开是各阶段总结。
   下一届 Major 开赛后在这里新增一项。任何屏幕宽度下赛事库都在屏幕左侧：电脑上是完整侧栏（« 可收成窄栏），
   平板上窄一点，手机上是一条窄栏（图标加短名字，底部“展开”从左侧拉出完整列表），不要改成顶部横条。
@@ -24,8 +32,8 @@
 - “赛事信息”放：赛事概况（赛程、赛制、地图池、竞猜规则）、参赛战队、HLTV 世界排名、HLTV 年度 Top 20、
   近三个月地图胜率（不区分是不是 Major 的比赛，可按地图排序）、本届 Major 全部选手数据。
 - 每个阶段的总结里，地图胜率只算这一阶段的比赛；选手数据不放在阶段总结里，统一在“赛事信息”。
-- 每届 Major 用自己的数据文件和带前缀的数据集（新加坡：`singapore_2026.json` → `sg_*`；赛事信息：`info.json` → `info_*`），
-  不同 Major 的数据不放进同一个数据集。
+- 每届 Major 用自己的数据文件和带前缀的数据集（新加坡：`site/data/singapore_2026.json` → `sg_*`；
+  赛事信息：`site/data/info.json` → `info_*`），不同 Major 的数据不放进同一个数据集。
 - 界面是 CS2 风格（深色 HUD 栏、CS2 橙色、#排名徽章、地图缩略图），浅色和深色主题都要能看。
 - 逐轮形势照 majors.im 的样子做：每列一轮、按战绩分组、每张小卡一场比赛，本轮晋级/淘汰的战队单独框出来。
 
@@ -56,11 +64,12 @@
    `python3 cs2-majors/tools/bo3_form.py cs2-majors/<Major>` 更新近三个月地图战绩。
 2. 更新 HLTV 排名（见下），写 `data/hltv_ranks.json`；写 `data/stageN_notes.json`（每队一句话速评），再运行
    `python3 cs2-majors/tools/stage_data.py cs2-majors/<Major> N` 生成 `data/stageN_data.json`。
-3. 做“StageN 总结”，放进这届 Major 在赛事库里的那一项：结果、我的竞猜 vs 最终结果、逐轮形势、每场比分和地图、
+3. 做“StageN 总结”，放进这届 Major 在赛事库（`site/`）里的那一项：结果、我的竞猜 vs 最终结果、逐轮形势、每场比分和地图、
    这一阶段的地图胜负、每队一句话速评、总结经验。全部出场选手数据（Rating 从高到低，KDA、ADR 等，不列 K、D、A 三项）
    和近三个月地图胜率更新到“赛事信息”。
    战队、地图、选手都配图标（`majors_view.js --logos` + `cs2_icons.py`；`player_photos.py`）。总结写思路，不死板复述。
-4. 更新 `lessons.md`、`cs2-majors/README.md`，每周一 HLTV 排名更新后刷新赛事信息（`info_data.py`）。
+4. 运行 `build_site.py`，截图检查网站。更新 `lessons.md`、`cs2-majors/README.md`，
+   每周一 HLTV 排名更新后刷新赛事信息（`info_data.py`，再更新 `site/data/info.json`）。
 
 ## 计分规则（容易出错）
 
@@ -86,9 +95,10 @@
 
 ## 目录
 
+- `site/`：赛事库网站（见“总结页面 = 赛事库”）
 - `cs2-majors/README.md`：各届 Major 总表和文件说明
 - `cs2-majors/lessons.md`：判断思路（每阶段更新，例子注明来自哪届 Major）
 - `cs2-majors/info/`：HLTV 世界排名、HLTV 年度 Top 20、`data.json` 和图标（赛事信息页用）
 - `cs2-majors/2026-singapore/`：新加坡 Major（`major.json`、`data/`、`icons/`、`stage1-summary.md`）
 - `cs2-majors/tools/`：`majors_view.js`、`majors_im.py`、`major_data.py`、`bo3_form.py`、`stage_data.py`、
-  `player_photos.py`、`cs2_icons.py`、`info_data.py`
+  `player_photos.py`、`cs2_icons.py`、`info_data.py`、`build_site.py`（生成网站数据和图标）

@@ -1,6 +1,7 @@
 # CS2 Major 总表
 
-总结页面是一个“赛事库”：https://vwqcy.github.io/cs2-major/
+总结页面是一个自制网站“赛事库”：仓库根目录的 [`site/`](../site/)，线上地址 https://vwqcy.github.io/cs2-major/
+（GitHub Pages 开通后自动发布；本地双击 `site/index.html` 也能打开）。改完数据运行 `python3 tools/build_site.py`。
 左侧最上面置顶“赛事信息”（HLTV 世界排名、HLTV 年度 Top 20、当前 Major 的赛程赛制和全部战队），下面每届 Major 一项。
 每届 Major 的数据单独存放（文件夹、数据文件、数据集都分开），规则见仓库根目录的 `CLAUDE.md`。
 
@@ -36,4 +37,5 @@
    再 `python3 tools/cs2_icons.py <文件夹>/data/logos.json <文件夹>/icons`
 4. `python3 tools/bo3_form.py <文件夹>`；比赛开打后 `python3 tools/major_data.py <文件夹>`、`python3 tools/player_photos.py <文件夹>`
 5. 更新 `info/hltv_teams.json`，运行 `python3 tools/info_data.py info <文件夹>`
-6. 在赛事库页面新增这一届（自己的数据文件和带前缀的数据集），在上面的总表里加一行。
+6. 在赛事库网站新增这一届：`site/data/` 里放这届自己的数据文件，在 `site/data/sources.json` 登记带前缀的数据集，
+   在 `site/index.html` 的侧栏和正文加这一届；运行 `python3 tools/build_site.py`，在上面的总表里加一行。

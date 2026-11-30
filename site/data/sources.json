@@ -1,0 +1,62 @@
+{
+  "info_hltv": {
+    "title": "赛事信息 · HLTV 世界排名",
+    "description": "HLTV 世界排名 2026 年 11 月 23 日版本：前 34 名和排名 30 以外的本届 Major 战队，含积分；标出哪些战队在当前 Major。",
+    "file": "info.json",
+    "updated": "2026-11-29T05:14:36Z"
+  },
+  "info_teams": {
+    "title": "赛事信息 · 当前 Major 的 32 支战队",
+    "description": "新加坡 Major 32 支战队的出场阶段、HLTV 排名和积分、Valve 排名、地区和目前战绩。",
+    "file": "info.json",
+    "updated": "2026-11-29T05:14:36Z"
+  },
+  "info_top": {
+    "title": "赛事信息 · HLTV 年度 Top 20 选手",
+    "description": "HLTV 2025 年度 Top 20 选手和第 21 到 30 名荣誉提名，附国籍、现在所在战队（bo3.gg）和是否在当前 Major。",
+    "file": "info.json",
+    "updated": "2026-11-29T05:14:36Z"
+  },
+  "sg_maps": {
+    "title": "新加坡 Major · 第一阶段逐图结果",
+    "description": "第一阶段 53 张图的胜负和回合比分，双方赛前三个月在这张图上的战绩，以及战绩更好的一方。",
+    "file": "singapore_2026.json",
+    "updated": "2026-11-29T23:21:25Z"
+  },
+  "sg_matches": {
+    "title": "新加坡 Major · 第一阶段比赛",
+    "description": "第一阶段 33 场比赛的轮次、战绩分组、赛制、比分和地图，双方 HLTV 排名，以及是否爆冷（HLTV 排名靠后的战队获胜）。",
+    "file": "singapore_2026.json",
+    "updated": "2026-11-29T23:21:25Z"
+  },
+  "sg_pickem": {
+    "title": "新加坡 Major · 第一阶段我的竞猜",
+    "description": "第一阶段开赛前在游戏里提交的 10 个竞猜（2 个 3-0、6 个晋级、2 个 0-3），对照最终战绩标出对错，每个附一句原因。",
+    "file": "singapore_2026.json",
+    "updated": "2026-11-29T23:21:25Z"
+  },
+  "sg_players": {
+    "title": "赛事信息 · 本届 Major 全部选手",
+    "description": "新加坡 Major 120 名出场选手（截至第二阶段第 2 轮）的地图数、Rating、KDA、K/D、ADR、KAST、爆头率和首杀差，只用这届 Major 的比赛；Rating 按 HLTV 经典 1.0 公式用 bo3.gg 逐图数据算出。",
+    "file": "singapore_2026.json",
+    "updated": "2026-11-29T23:21:25Z"
+  },
+  "sg_s1maps": {
+    "title": "新加坡 Major · 第一阶段地图胜负",
+    "description": "第一阶段 16 支战队在 53 张图中每张图上的胜-负（只算第一阶段），附 Stage1 战绩、回合差和 HLTV 排名。",
+    "file": "singapore_2026.json",
+    "updated": "2026-11-29T23:21:25Z"
+  },
+  "sg_team_maps": {
+    "title": "赛事信息 · 近三个月地图胜率",
+    "description": "本届 Major 32 支战队 8 月 31 日到 11 月 29 日全部正式比赛在 7 张图上的胜负，不区分是不是 Major 的比赛，来自 bo3.gg，附 HLTV 排名和场次。",
+    "file": "singapore_2026.json",
+    "updated": "2026-11-29T23:21:25Z"
+  },
+  "sg_teams": {
+    "title": "新加坡 Major · 第一阶段战队",
+    "description": "第一阶段 16 支战队：HLTV 世界排名（11 月 23 日）、Valve 排名、Stage1 战绩、赛前三个月地图战绩与最强/最弱图、这届打过的地图、本阶段最佳选手、第二阶段目前战绩和一句话速评。",
+    "file": "singapore_2026.json",
+    "updated": "2026-11-29T23:21:25Z"
+  }
+}

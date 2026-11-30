@@ -1,6 +1,6 @@
 # PGL Major Singapore 2026 · Stage1 总结
 
-总结页面（赛事库 → 新加坡 Major → Stage1 总结）：https://vwqcy.github.io/cs2-major/
+总结页面（赛事库 → 新加坡 Major → Stage1 总结）：https://vwqcy.github.io/cs2-major/#sg-overview（仓库里是 `site/index.html`）
 数据在 `data/`（说明见 `../README.md`）。HLTV 世界排名是 11 月 23 日版本；选手数据只用这届 Major 的比赛；
 地图战绩用近三个月的全部正式比赛（bo3.gg）。
 

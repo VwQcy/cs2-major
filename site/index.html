@@ -1,0 +1,1497 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>CS2 Major 赛事库</title>
+<meta name="description" content="CS2 Major 竞猜（Pick'Em）赛事库：每届 Major 各阶段总结、HLTV 世界排名、近三个月地图胜率和本届选手数据。">
+<link rel="icon" href="img/2026-singapore/event_singapore2026.webp" type="image/webp">
+<script>try{var t=localStorage.getItem('cs2-major-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="stylesheet" href="css/site.css">
+<style>
+/* CS2 look: dark HUD sidebar and section bars, CS2 orange accent, sharp corners with corner brackets,
+   condensed numerals, win green / loss red. Light and dark themes share the HUD pieces. */
+.sgw{container-type:inline-size}
+.sg{--bg:#e4e9ee;--grid:rgb(18 30 44 / .045);--panel:#ffffff;--panel2:#f2f5f8;--line:#d3dbe3;--line2:#e4e9ee;--fg:#111820;--mut:#56636f;
+--acc:#b96c06;--accb:#f0a43a;--ct:#2f6fb8;--win:#15824a;--loss:#c53a3a;--hud:#121922;--hud2:#1b2531;--hudl:#2a3644;--hudfg:#eef2f6;--hudmut:#9aa9b8;
+--num:"DIN Alternate","DIN Condensed",Bahnschrift,"Roboto Condensed","Arial Narrow",var(--font-anthropic-sans),system-ui,sans-serif;
+--shadow:0 1px 0 rgb(0 0 0 / .03),0 12px 26px -20px rgb(10 20 30 / .5);
+display:grid;grid-template-columns:218px minmax(0,1fr);gap:16px;align-items:start;padding:16px;border-radius:12px;
+background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:28px 28px;
+font-family:var(--font-anthropic-sans);color:var(--fg);font-size:14px;line-height:1.6}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .sg{--bg:#0b1016;--grid:rgb(140 170 200 / .045);--panel:#141b24;--panel2:#19222d;--line:#263241;--line2:#1d2733;--fg:#e6ecf2;--mut:#93a1af;--acc:#f0a43a;--ct:#6aa6e8;--win:#46c486;--loss:#ef6262;--hud:#0a0e13;--hud2:#151d27;--hudl:#253141;--shadow:none}}
+:root[data-theme="dark"] .sg{--bg:#0b1016;--grid:rgb(140 170 200 / .045);--panel:#141b24;--panel2:#19222d;--line:#263241;--line2:#1d2733;--fg:#e6ecf2;--mut:#93a1af;--acc:#f0a43a;--ct:#6aa6e8;--win:#46c486;--loss:#ef6262;--hud:#0a0e13;--hud2:#151d27;--hudl:#253141;--shadow:none}
+.sg *{box-sizing:border-box}
+.sg button{font:inherit}
+.sg .num,.sg-num{font-family:var(--num);font-variant-numeric:tabular-nums}
+
+/* sidebar = event library */
+.sg-side{position:sticky;top:12px;display:flex;flex-direction:column;gap:2px;background:var(--hud);color:var(--hudfg);border:1px solid var(--hudl);border-radius:8px;padding:14px 10px;min-width:0;box-shadow:var(--shadow)}
+.sg-brand{display:flex;gap:10px;align-items:center;padding:2px 6px 12px;border-bottom:1px solid var(--hudl);margin-bottom:8px}
+.sg-brand svg{width:30px;height:30px;color:var(--accb);flex:none}
+.sg-brand b{display:block;font-size:14px;letter-spacing:.02em;line-height:1.2}
+.sg-brand small{display:block;color:var(--hudmut);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase}
+.sg-libh{display:flex;align-items:center;gap:8px;padding:6px 8px 4px;font-weight:650;font-size:13px}
+.sg-libh svg{width:15px;height:15px;color:var(--hudmut)}
+.sg-libh small{margin-left:auto;color:var(--hudmut);font-size:9.5px;letter-spacing:.16em;font-weight:500}
+.sg-li{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:9px;width:100%;padding:8px 10px;border-radius:5px;cursor:pointer;color:var(--hudfg);font-size:13.5px;border-left:3px solid transparent}
+.sg-li:hover{background:var(--hud2)}
+.sg-li svg{width:15px;height:15px;flex:none;color:var(--hudmut)}
+.sg-li small{display:block;font-size:11px;color:var(--hudmut);line-height:1.3}
+.sg-li span{min-width:0}
+.sg-li.is-on{background:var(--hud2);border-left-color:var(--accb)}
+.sg-li.is-on>svg,.sg-li.is-on>img{filter:none}
+.sg-year{padding:10px 10px 2px;font:600 11px var(--num);letter-spacing:.2em;color:var(--hudmut)}
+.sg-li.ev img{width:28px;height:28px;border-radius:5px;flex:none}
+.sg-li.ev b{display:block;font-size:13px;line-height:1.25}
+.sg-li .live{color:var(--accb)}
+.sg-li .chev{margin-left:auto;width:14px;height:14px;opacity:.75;transition:transform .2s}
+.sg-grp.is-open>.sg-li .chev{transform:rotate(90deg)}
+.sg-grp{display:flex;flex-direction:column;gap:1px}
+.sg-subs{display:none;flex-direction:column;gap:1px;margin:2px 0 4px 18px;padding-left:8px;border-left:1px dashed var(--hudl)}
+.sg-grp.is-open>.sg-subs{display:flex}
+.sg-stl{display:flex;align-items:center;gap:8px;padding:5px 8px;font-size:12.5px;font-weight:650;color:var(--hudfg)}
+.sg-stl svg{width:14px;height:14px;color:var(--accb);flex:none}
+.sg-mini{all:unset;box-sizing:border-box;margin-left:auto;width:26px;height:26px;display:grid;place-items:center;border-radius:4px;color:var(--hudmut);cursor:pointer;flex:none}
+.sg-mini svg{width:16px;height:16px;color:inherit}
+.sg-mini:hover{background:var(--hud2);color:var(--hudfg)}
+.sg-acts{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
+.sg-acts button{all:unset;box-sizing:border-box;display:inline-flex;align-items:center;gap:4px;cursor:pointer;font-size:11.5px;color:var(--hudmut);padding:4px 8px;border:1px solid var(--hudl);border-radius:4px}
+.sg-acts button svg{width:12px;height:12px}
+.sg-acts button:hover{color:var(--hudfg);background:var(--hud2)}
+.sg-mini:focus-visible,.sg-acts button:focus-visible,.sg-fold:focus-visible{outline:2px solid var(--accb);outline-offset:2px}
+.sg-li.st{padding:6px 8px;font-size:13px}
+.sg-li.st.off{cursor:default;color:var(--hudmut)}
+.sg-li.st.off:hover{background:none}
+.sg-nav{display:flex;align-items:center;gap:8px;padding:5px 8px 5px 18px;border-radius:5px;color:var(--hudmut);text-decoration:none;font-size:12.5px;white-space:nowrap;cursor:pointer}
+.sg-nav svg{width:13px;height:13px;flex:none}
+.sg-nav:hover{color:var(--hudfg);background:var(--hud2)}
+.sg-nav.is-on{color:var(--accb);font-weight:600}
+.sg-next{margin-top:8px;padding:8px 10px;border:1px dashed var(--hudl);border-radius:5px;font-size:11.5px;color:var(--hudmut);line-height:1.45}
+.sg-li:focus-visible,.sg-nav:focus-visible,.sg-fbtn:focus-visible,.sg-sortb:focus-visible,.sg-sel:focus-visible,.sg-tab:focus-visible{outline:2px solid var(--accb);outline-offset:2px}
+
+/* main + views */
+.sg-main{display:grid;gap:16px;min-width:0}
+.sg-view{display:grid;gap:16px;min-width:0}
+.sg-view.is-off{display:none}
+.sg-sec{display:grid;gap:12px;min-width:0;scroll-margin-top:14px}
+.sg-card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px;min-width:0;box-shadow:var(--shadow)}
+.sg-card::before{content:"";position:absolute;left:-1px;top:-1px;width:14px;height:14px;border-left:2px solid var(--accb);border-top:2px solid var(--accb);border-top-left-radius:6px;pointer-events:none}
+.sg-hh{display:flex;align-items:center;gap:6px 14px;flex-wrap:wrap;background:var(--hud);color:var(--hudfg);border-left:4px solid var(--accb);border-radius:4px;padding:10px 14px}
+.sg-hh .k{font:600 10.5px var(--num);letter-spacing:.22em;color:var(--accb);text-transform:uppercase}
+.sg-hh h2{margin:0;font-size:19px;font-weight:650;letter-spacing:.01em}
+.sg-hh p{margin:0;flex:1 1 280px;color:var(--hudmut);font-size:12.5px;line-height:1.55}
+.sg-sub{margin:0 0 10px;color:var(--mut);font-size:12.5px;max-width:80ch}
+.sg-sub b,.sg-lede b,.sg-lesson b,.sg-kpi b,.sg-hh b{font-family:var(--num);font-variant-numeric:tabular-nums;white-space:nowrap}
+.sg-lede b{color:var(--accb)}
+.sg-err{color:var(--mut);font-size:13px;padding:18px 0;margin:0}
+
+/* collapsible sections */
+.sg-hh{position:relative;padding-right:46px;cursor:pointer}
+.sg-fold{all:unset;box-sizing:border-box;width:28px;height:28px;display:grid;place-items:center;border-radius:4px;color:var(--hudmut);cursor:pointer}
+.sg-fold svg{width:18px;height:18px;transition:transform .2s}
+.sg-fold:hover{color:var(--hudfg);background:rgb(255 255 255 / .06)}
+.sg-hh .sg-fold{position:absolute;right:9px;top:50%;margin-top:-14px}
+.sg-hero .sg-fold{position:absolute;right:10px;top:10px;z-index:2;background:rgb(255 255 255 / .06)}
+.sg-sec.is-collapsed .sg-fold svg{transform:rotate(-90deg)}
+.sg-sec.is-collapsed>:not(.sg-hh):not(.sg-hero){display:none}
+.sg-sec.is-collapsed>.sg-hero .sg-lede,.sg-sec.is-collapsed>.sg-hero .sg-tags{display:none}
+.sg-sec.is-collapsed>.sg-hh p{display:none}
+.sg-hh p a.sg-jump{color:var(--accb);text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+
+/* hero (dark in both themes, like a CS2 loading screen) */
+.sg-hero{position:relative;overflow:hidden;border-radius:8px;border:1px solid var(--hudl);background:var(--hud);color:var(--hudfg);padding:22px 22px 20px}
+.sg-hero .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.32;filter:saturate(.8)}
+.sg-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgb(10 14 19 / .96) 30%,rgb(10 14 19 / .7) 65%,rgb(10 14 19 / .45));pointer-events:none}
+.sg-hero>*:not(.bgimg){position:relative;z-index:1}
+.sg-hero>button.sg-fold{position:absolute;right:10px;top:10px;z-index:2}
+.sg-hero-row{display:flex;gap:16px;align-items:center}
+.sg-hero-row img{width:62px;height:62px;flex:none;border-radius:10px}
+.sg-hero-row .ico{width:52px;height:52px;flex:none;color:var(--accb)}
+.sg-eyebrow{margin:0;color:var(--accb);font:600 11px var(--num);letter-spacing:.2em;text-transform:uppercase}
+.sg-hero h1{margin:2px 0 0;font-size:clamp(24px,3.4vw,34px);font-weight:700;letter-spacing:.01em;line-height:1.2;text-wrap:balance}
+.sg-lede{margin:14px 0 0;font-size:15px;line-height:1.75;max-width:70ch;color:#d6dee6}
+.sg-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.sg-tag{font:600 11px var(--num);letter-spacing:.12em;text-transform:uppercase;padding:3px 8px;border:1px solid var(--hudl);border-radius:3px;color:var(--hudmut);background:rgb(255 255 255 / .03)}
+.sg-tag.a{color:var(--accb);border-color:rgb(240 164 58 / .5)}
+
+/* KPI */
+.sg-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:12px}
+.sg-kpi{display:grid;gap:4px;align-content:start}
+.sg-kpi-l{color:var(--mut);font-size:12.5px;padding-right:30px}
+.sg-kpi-v{font:700 36px/1.1 var(--num);font-variant-numeric:tabular-nums;letter-spacing:.01em;color:var(--fg)}
+.sg-kpi-v small{font-size:15px;color:var(--mut);font-weight:500;margin-left:3px;font-family:var(--font-anthropic-sans)}
+.sg-kpi-s{font-size:12.5px;color:var(--mut)}
+.sg-kpi .ic{position:absolute;right:14px;top:14px;width:22px;height:22px;color:var(--accb);opacity:.85}
+
+/* pills, rank badges, logos */
+.sg-pill{display:inline-flex;align-items:center;gap:4px;padding:1px 8px;border-radius:3px;font:600 12px var(--num);letter-spacing:.04em;white-space:nowrap}
+.sg-pill.ok{background:color-mix(in srgb,var(--win) 18%,transparent);color:var(--win)}
+.sg-pill.bad{background:color-mix(in srgb,var(--loss) 16%,transparent);color:var(--loss)}
+.rk{display:inline-block;min-width:30px;text-align:center;font:600 11px/1.6 var(--num);font-variant-numeric:tabular-nums;color:var(--accb);background:var(--hud);border-radius:3px;padding:0 4px;flex:none}
+.rk.none{color:var(--hudmut)}
+.sg-lg{display:inline-flex;flex:none;align-items:center;line-height:0}
+.sg-lg .dk{display:none}
+.sg-lg.dkbg{background:#1b2531;border-radius:3px;padding:1px}
+.sg-ico{display:inline-block;flex:none;object-fit:contain;width:18px;height:18px}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .sg .sg-lg.has-dk .lt{display:none}:root:where(:not([data-theme="light"])) .sg .sg-lg.has-dk .dk{display:inline-block}:root:where(:not([data-theme="light"])) .sg .sg-lg:not(.has-dk) .lt{filter:drop-shadow(0 0 1px rgb(255 255 255 / .55))}}
+:root[data-theme="dark"] .sg .sg-lg.has-dk .lt{display:none}
+:root[data-theme="dark"] .sg .sg-lg.has-dk .dk{display:inline-block}
+:root[data-theme="dark"] .sg .sg-lg:not(.has-dk) .lt{filter:drop-shadow(0 0 1px rgb(255 255 255 / .55))}
+.sg-hud .sg-lg:not(.has-dk) .lt{filter:drop-shadow(0 0 1px rgb(255 255 255 / .55))}
+.sg-hud .sg-lg.has-dk .lt{display:none}
+.sg-hud .sg-lg.has-dk .dk{display:inline-block}
+.sg-mapimg{display:inline-block;flex:none;object-fit:cover;border-radius:3px;vertical-align:middle}
+.sg-mapchip{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.sg-mapchip .sg-mapimg{width:24px;height:14px}
+.sg-mapchips{display:flex;flex-wrap:wrap;gap:3px 8px}
+.sg-alias{font-size:11px;color:var(--mut);font-weight:500}
+
+/* standings */
+.sg-stand{display:grid;gap:8px}
+.sg-srow{display:grid;grid-template-columns:78px minmax(0,1fr);gap:12px;align-items:center}
+.sg-slab{font:700 18px/1.1 var(--num);display:flex;flex-direction:column}
+.sg-slab small{font:500 11px var(--font-anthropic-sans);color:var(--mut);margin-top:2px}
+.sg-srow.up .sg-slab{color:var(--win)}
+.sg-srow.down .sg-slab{color:var(--loss)}
+.sg-chips{display:flex;gap:6px;flex-wrap:wrap}
+.sg-tchip{display:inline-flex;align-items:center;gap:7px;padding:5px 10px 5px 6px;border-radius:4px;border:1px solid var(--line);background:var(--panel2);font-size:13.5px;white-space:nowrap}
+.sg-tchip b{font-weight:600}
+.sg-srow.up .sg-tchip{border-left:3px solid var(--win)}
+.sg-srow.down .sg-tchip{border-left:3px solid var(--loss)}
+.sg-divider{height:1px;background:var(--line);margin:2px 0}
+
+/* Swiss rounds, laid out like majors.im: one column per round, decided teams after the round that decided them */
+.sw{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;align-items:start}
+.sw-col{display:grid;gap:7px;align-content:start;position:relative;min-width:0}
+.sw-col:not(:last-child)::after{content:"›";position:absolute;right:-14px;top:50%;color:var(--mut);font-size:18px;line-height:1}
+.sw-h{display:flex;align-items:baseline;justify-content:space-between;gap:6px;font:700 12px var(--num);letter-spacing:.16em;text-transform:uppercase;color:var(--fg);padding-bottom:4px;border-bottom:2px solid var(--line)}
+.sw-h small{font:500 10.5px var(--font-anthropic-sans);letter-spacing:0;color:var(--mut);text-transform:none}
+.sw-h.fin{color:var(--acc);border-bottom-color:var(--accb)}
+.sw-list{display:grid;gap:7px}
+.sw-pool{font-size:10.5px;color:var(--mut);margin-top:3px;letter-spacing:.02em}
+.sw-pool b{font:700 11px var(--num);color:var(--fg)}
+.sw-m{border:1px solid var(--line);border-radius:4px;background:var(--panel2);overflow:hidden}
+.sw-m.up{border-color:color-mix(in srgb,var(--accb) 70%,var(--line))}
+.sw-t{display:grid;grid-template-columns:32px 16px minmax(0,1fr) auto;gap:5px;align-items:center;padding:4px 7px 4px 5px;font-size:12px;border-left:3px solid transparent}
+.sw-t+.sw-t{border-top:1px solid var(--line2)}
+.sw-t .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sw-t .sc{font:700 13px var(--num);font-variant-numeric:tabular-nums}
+.sw-t.w{border-left-color:var(--win)}
+.sw-t.w .nm{font-weight:650}
+.sw-t.w .sc{color:var(--win)}
+.sw-t.l{color:var(--mut)}
+.sw-t.l .sg-lg{opacity:.7}
+.sw-up{display:block;font-size:9.5px;font-weight:600;letter-spacing:.08em;color:var(--hud);background:var(--accb);padding:0 6px;text-align:right}
+.sw-box{border-radius:4px;border:1px solid var(--line);overflow:hidden;background:var(--panel)}
+.sw-box{margin-top:4px}
+.sw-box .bh{display:flex;justify-content:space-between;align-items:baseline;padding:4px 8px;font:700 11px var(--num);letter-spacing:.18em;text-transform:uppercase;color:#fff}
+.sw-box .bh b{font-size:15px;letter-spacing:.04em}
+.sw-box.adv{border-color:color-mix(in srgb,var(--win) 55%,var(--line))}
+.sw-box.adv .bh{background:var(--win)}
+.sw-box.out{border-color:color-mix(in srgb,var(--loss) 55%,var(--line))}
+.sw-box.out .bh{background:var(--loss)}
+.sw-box .bt{display:grid;gap:3px;padding:6px 7px}
+.sw-box .bt span{display:grid;grid-template-columns:34px 16px minmax(0,1fr);gap:5px;align-items:center;font-size:12px;white-space:nowrap}
+.sw-box .bt span i{font-style:normal;overflow:hidden;text-overflow:ellipsis}
+.sw-legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:12px;color:var(--mut);align-items:center}
+.sw-legend span{display:inline-flex;align-items:center;gap:6px}
+.sw-legend i{display:inline-block;width:12px;height:12px;border-radius:2px}
+
+/* per-match cards */
+.sg-scroll{overflow-x:auto;padding-bottom:6px}
+.sg-bracket{display:grid;grid-template-columns:repeat(5,minmax(186px,1fr));gap:12px;min-width:980px}
+.sg-col h4{margin:0 0 8px;font:700 11.5px var(--num);letter-spacing:.14em;color:var(--mut);text-transform:uppercase}
+.sg-pool{display:grid;gap:6px;margin-bottom:12px}
+.sg-pool-l{font-size:11px;color:var(--mut)}
+.sg-pool-l b{font:700 11.5px var(--num);color:var(--fg)}
+.sg-stake{font-size:10.5px;color:var(--mut);margin-left:4px}
+.sg-m{border:1px solid var(--line);border-radius:4px;padding:5px 7px;display:grid;gap:2px;background:var(--panel2)}
+.sg-m.up{border-color:color-mix(in srgb,var(--accb) 70%,var(--line))}
+.sg-mt{display:grid;grid-template-columns:30px 16px minmax(0,1fr) auto;gap:5px;align-items:center;font-size:12.5px}
+.sg-mt .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sg-mt .sc{font:700 13px var(--num);font-variant-numeric:tabular-nums}
+.sg-mt.w .nm{font-weight:650}
+.sg-mt.w .sc{color:var(--win)}
+.sg-mt.l{color:var(--mut)}
+.sg-mm{font-size:10.5px;color:var(--mut);display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-top:2px}
+.sg-upb{font:700 10px var(--num);letter-spacing:.1em;padding:0 6px;border-radius:2px;background:var(--accb);color:#141a21;white-space:nowrap}
+
+/* tables */
+.sg-tblw{overflow-x:auto}
+.sg-tbl{width:100%;border-collapse:separate;border-spacing:0;font-size:13px;font-variant-numeric:tabular-nums}
+.sg-tbl th{text-align:left;font-weight:600;color:var(--hudmut);font-size:11px;letter-spacing:.06em;padding:7px 8px;background:var(--hud);white-space:nowrap}
+.sg-tbl thead th:first-child{border-top-left-radius:4px}
+.sg-tbl thead th:last-child{border-top-right-radius:4px}
+.sg-tbl td{padding:7px 8px;border-bottom:1px solid var(--line2);vertical-align:middle;white-space:nowrap}
+.sg-tbl .n{text-align:right}
+.sg-tbl td.num,.sg-tbl td.n{font-family:var(--num)}
+.sg-tbl td.mut{color:var(--mut)}
+.sg-tbl tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--panel2) 70%,transparent)}
+.sg-tbl tbody tr:hover td{background:color-mix(in srgb,var(--accb) 9%,var(--panel))}
+.sg-tmc{display:inline-flex;align-items:center;gap:7px;vertical-align:middle}
+.sg-heat td.c{text-align:center;padding:5px 4px;min-width:62px}
+.sg-heat td.c b{display:block;font:700 13.5px/1.2 var(--num)}
+.sg-heat td.c small{display:block;font-size:10.5px;color:var(--mut)}
+.sg-heat td.c.few b{color:var(--mut);font-weight:500}
+.sg-heat td.c.none{color:var(--mut)}
+.sg-heat th.c{text-align:center}
+.sg-heat th.c .sg-mapimg{display:block;width:68px;height:38px;margin:0 auto 4px}
+.sg-heat td.tm{font-weight:600}
+.sg-heat td.tm small{display:block;font-weight:400;font-size:11px;color:var(--mut)}
+.sg-heat td.tm small b{font-family:var(--num);color:var(--fg)}
+.sg-heat td.tm,.sg-heat thead th:first-child{position:sticky;left:0;z-index:1;background:var(--panel)}
+.sg-heat thead th:first-child{background:var(--hud)}
+.sg-heat tr.grp td{background:var(--hud2) !important;color:var(--hudfg);font-size:12px;font-weight:600;padding:6px 10px;letter-spacing:.03em}
+.sg-heat tr.grp td small{color:var(--hudmut);font-weight:400;margin-left:6px}
+.sg-legend{display:flex;gap:6px 14px;flex-wrap:wrap;font-size:12px;color:var(--mut);margin-top:10px;align-items:center}
+.sg-legend span{display:inline-flex;align-items:center;gap:6px}
+.sg-sw{width:12px;height:12px;border-radius:2px;display:inline-block;flex:none}
+
+.sg-thb{all:unset;box-sizing:border-box;display:block;width:100%;cursor:pointer;color:var(--hudmut);font-size:11px;font-weight:600;letter-spacing:.06em;text-align:center;border-radius:3px}
+.sg-thb:hover{color:var(--hudfg)}
+.sg-thb.on{color:var(--accb)}
+.sg-thb.on::after{content:" ▼";font-size:9px}
+.sg-thb.asc::after{content:" ▲"}
+.sg-thb:focus-visible{outline:2px solid var(--accb);outline-offset:2px}
+.sg-heat th .sg-thb .sg-mapimg{display:block;width:68px;height:38px;margin:0 auto 4px}
+/* players (scoreboard) */
+.sg-ptools{display:flex;gap:8px 14px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+.sg-ptools label{display:inline-flex;gap:6px;align-items:center;font-size:12.5px;color:var(--mut)}
+.sg-sel{font:inherit;font-size:13px;color:var(--fg);background:var(--panel2);border:1px solid var(--line);border-radius:4px;padding:5px 8px;max-width:180px}
+.sg-pcount{font-size:12.5px;color:var(--mut);margin-left:auto}
+.sg-pcount b{color:var(--fg);font-family:var(--num)}
+.sg-ptbl th{padding:0;vertical-align:bottom}
+.sg-sortb{all:unset;box-sizing:border-box;display:block;width:100%;padding:7px 8px;cursor:pointer;color:var(--hudmut);font-size:11px;font-weight:600;letter-spacing:.06em;white-space:nowrap}
+.sg-ptbl th.n .sg-sortb{text-align:right}
+.sg-sortb:hover{color:var(--hudfg)}
+.sg-ptbl th[aria-sort="descending"] .sg-sortb,.sg-ptbl th[aria-sort="ascending"] .sg-sortb{color:var(--accb)}
+.sg-ptbl th[aria-sort="descending"] .sg-sortb::after{content:" ▼";font-size:9px}
+.sg-ptbl th[aria-sort="ascending"] .sg-sortb::after{content:" ▲";font-size:9px}
+.sg-ptbl .thl{display:block;padding:7px 8px}
+.sg-ptbl td{padding:4px 8px}
+.sg-ptbl .ix{position:sticky;left:0;z-index:1;width:34px;min-width:34px;text-align:right;color:var(--mut);font:600 12px var(--num);background:var(--panel)}
+.sg-ptbl .pl{position:sticky;left:34px;z-index:1;background:var(--panel);box-shadow:1px 0 0 var(--line)}
+.sg-ptbl thead .pl,.sg-ptbl thead .ix{background:var(--hud);z-index:2}
+.sg-pcell{display:flex;align-items:center;gap:8px;min-width:120px}
+.sg-pcell .ix{width:24px;text-align:right;color:var(--mut);font:600 12px var(--num);flex:none}
+.sg-pcell b{font-weight:650}
+.sg-face{display:inline-block;width:32px;height:40px;border-radius:4px;flex:none;background-color:color-mix(in srgb,var(--mut) 14%,transparent);background-repeat:no-repeat}
+.sg-stg{display:inline-block;font:600 10.5px var(--num);letter-spacing:.06em;padding:0 5px;border-radius:3px;border:1px solid var(--line);color:var(--mut);margin-right:3px}
+.sg-ptbl td.rt b{display:inline-block;min-width:34px;text-align:right;font:700 14px var(--num)}
+.sg-ptbl td.rt.hi b{color:var(--win)}
+.sg-ptbl td.rt.lo b{color:var(--loss)}
+.sg-ptbl td.few{color:var(--mut)}
+.sg-sbar{display:inline-block;height:5px;border-radius:1px;background:var(--accb);vertical-align:middle;margin-right:6px}
+.sg-pnote{margin:10px 0 0;font-size:12px;color:var(--mut);max-width:82ch}
+
+/* team cards */
+.sg-tools{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.sg-fbtn{border:1px solid var(--line);background:var(--panel);color:var(--fg);padding:5px 14px;border-radius:4px;font-size:13px;cursor:pointer}
+.sg-fbtn[aria-pressed="true"]{background:var(--hud);border-color:var(--hud);color:var(--accb)}
+.sg-teams{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(250px,100%),1fr));gap:12px;min-height:200px}
+.sg-tc{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;align-content:start;padding:15px}
+.sg-tc-h{display:flex;align-items:center;gap:6px 8px;flex-wrap:wrap}
+.sg-tc-h .sg-ico{width:30px;height:30px}
+.sg-tc-h b{font-size:16px;flex:1 1 auto;min-width:0}
+.sg-kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;font-size:12.5px;margin:0}
+.sg-kv dt{color:var(--mut)}
+.sg-kv dd{margin:0;min-width:0}
+.sg-kv dd span{white-space:nowrap}
+.sg-kv dd .sg-mapimg{width:26px;height:15px;margin-right:4px}
+.sg-mlist{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12px}
+.sg-mlist .sg-mapimg{width:26px;height:15px}
+.sg-path{display:flex;flex-wrap:wrap;gap:4px}
+.sg-pc{font-size:11px;border-radius:3px;padding:1px 6px;background:color-mix(in srgb,var(--mut) 10%,transparent);white-space:nowrap;border-left:2px solid transparent}
+.sg-pc.w{border-left-color:var(--win);background:color-mix(in srgb,var(--win) 12%,transparent)}
+.sg-pc.l{border-left-color:var(--loss);background:color-mix(in srgb,var(--loss) 10%,transparent)}
+.sg-tc p{margin:0;font-size:13px;line-height:1.65}
+
+/* lessons */
+.sg-lessons{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:12px}
+.sg-lesson{display:grid;gap:8px;align-content:start}
+.sg-lesson h3{margin:0;font-size:16.5px;font-weight:650;display:flex;gap:10px;align-items:baseline}
+.sg-lesson h3 i{font:700 13px var(--num);font-style:normal;color:var(--accb);letter-spacing:.1em}
+.sg-lesson p{margin:0;font-size:13.5px;line-height:1.75}
+.sg-lesson .next{border-top:1px dashed var(--line);padding-top:8px}
+.sg-lesson .next::before{content:"下次：";font-weight:700;color:var(--acc)}
+
+/* info view */
+.sg-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:10px}
+.sg-fact{display:grid;gap:2px;align-content:start;padding:14px}
+.sg-fact .l{font:600 10.5px var(--num);letter-spacing:.18em;color:var(--acc);text-transform:uppercase}
+.sg-fact .v{font-size:15px;font-weight:650}
+.sg-fact .s{font-size:12.5px;color:var(--mut);line-height:1.55}
+.sg-pool7{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px}
+.sg-pool7 figure{margin:0;position:relative;border-radius:4px;overflow:hidden;border:1px solid var(--line)}
+.sg-pool7 img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.sg-pool7 figcaption{position:absolute;left:0;right:0;bottom:0;padding:10px 8px 4px;font:700 12px var(--num);letter-spacing:.12em;text-transform:uppercase;color:#fff;background:linear-gradient(transparent,rgb(0 0 0 / .78))}
+.sg-pool7 figcaption small{display:block;font:500 10px var(--font-anthropic-sans);letter-spacing:0;text-transform:none;color:#f4c27a}
+.sg-hl{display:grid;gap:4px}
+.sg-hr{display:grid;grid-template-columns:34px 22px minmax(0,1fr) minmax(60px,34%) 42px;gap:8px;align-items:center;padding:4px 6px;border-radius:4px;font-size:13px}
+.sg-hr:nth-child(odd){background:var(--panel2)}
+.sg-hr .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.sg-hr .nm small{font-weight:400;color:var(--mut);margin-left:6px}
+.sg-hr .bar{height:6px;border-radius:1px;background:var(--line);overflow:hidden}
+.sg-hr .bar i{display:block;height:100%;background:var(--mut)}
+.sg-hr.mj .bar i{background:var(--accb)}
+.sg-hr .pts{text-align:right;font:700 13px var(--num);color:var(--mut)}
+.sg-hr.mj .pts{color:var(--fg)}
+.sg-hr .sg-ico{width:20px;height:20px}
+.sg-hsub{margin:12px 0 6px;font:700 11px var(--num);letter-spacing:.16em;color:var(--mut);text-transform:uppercase}
+.sg-top{display:grid;grid-template-columns:repeat(auto-fill,minmax(138px,1fr));gap:10px}
+.sg-tp{position:relative;display:grid;grid-template-columns:48px minmax(0,1fr);gap:4px 10px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:5px;background:var(--panel2);min-width:0}
+.sg-tp .sg-face{width:48px;height:60px;grid-row:span 3}
+.sg-tp .n{font:700 22px/1 var(--num);color:var(--acc)}
+.sg-tp b{font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sg-tp small{font-size:11px;color:var(--mut);display:flex;gap:5px;align-items:center;min-width:0;white-space:nowrap;overflow:hidden}
+.sg-tp.hm{padding:7px 9px}
+.sg-tp.hm .sg-face{width:36px;height:45px}
+.sg-tp.hm .n{font-size:16px}
+.sg-tp.hm{grid-template-columns:36px minmax(0,1fr)}
+.sg-foot{font-size:12px;color:var(--mut)}
+.sg-foot summary{cursor:pointer;color:var(--fg);font-weight:650;font-size:13.5px}
+.sg-foot ul{padding-left:18px;margin:8px 0;display:grid;gap:3px}
+.sg-foot p{margin:8px 0}
+.sg-foot a{color:var(--ct)}
+
+/* my pick'em: coin + progress, then one row per slot (my picks | final result) */
+.pkx{display:grid;gap:14px}
+.pkx-hero{display:flex;gap:20px;align-items:center;flex-wrap:wrap;padding:14px 16px;border-radius:8px;background:linear-gradient(120deg,#2a1a10,#3b2414 55%,#24170e);color:#f6e7d4}
+.pkx-coin{width:104px;height:104px;flex:none;border-radius:50%;display:grid;place-items:center;align-content:center;gap:0;
+background:radial-gradient(circle at 34% 28%,#ffe2ad 0%,#d79a52 38%,#9c5b25 72%,#5c3112 100%);
+box-shadow:inset 0 0 0 4px rgb(255 232 196 / .35),inset 0 0 0 10px rgb(92 49 18 / .35),0 10px 24px -10px rgb(0 0 0 / .7);color:#3a1d08;text-align:center}
+.pkx-coin .t{font:700 9px var(--num);letter-spacing:.2em;opacity:.8}
+.pkx-coin .v{font:800 34px/1.05 var(--num);color:#3a1d08}
+.pkx-coin .v small{font-size:16px;opacity:.75}
+.pkx-hi{flex:1 1 280px;display:grid;gap:8px;min-width:0}
+.pkx-title{margin:0;font-size:17px;font-weight:700}
+.pkx-title b{color:#ffb35c;font-family:var(--num);font-size:20px}
+.pkx-segs{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+.pkx-seg{height:12px;border-radius:3px;position:relative}
+.pkx-seg.ok{background:#3fcf7a;box-shadow:0 0 10px rgb(63 207 122 / .55)}
+.pkx-seg.bad{background:rgb(246 231 212 / .16)}
+.pkx-seg.line::after{content:"";position:absolute;right:-4px;top:-5px;bottom:-5px;width:2px;background:#ffd28a;border-radius:1px}
+.pkx-segl{display:flex;justify-content:space-between;font-size:11px;color:rgb(246 231 212 / .7);margin-top:3px}
+.pkx-segl .mid{color:#ffd28a}
+.pkx-take{margin:0;font-size:13px;line-height:1.65;color:rgb(246 231 212 / .88)}
+.pkx-take b,.pkx-take span{color:#fff}
+.pkx-head{display:grid;grid-template-columns:86px minmax(0,1fr) 64px minmax(0,1fr);gap:10px;font:700 11px var(--num);letter-spacing:.14em;color:var(--mut);text-transform:uppercase;padding:0 4px}
+.pkx-rows{display:grid;gap:12px}
+.pkx-row{--tone:var(--win);display:grid;grid-template-columns:86px minmax(0,1fr) 64px minmax(0,1fr);gap:10px;align-items:stretch;padding:10px;border-radius:8px;border:1px solid color-mix(in srgb,var(--tone) 35%,var(--line));background:color-mix(in srgb,var(--tone) 7%,var(--panel))}
+.pkx-row.t{--tone:#1f9d86}
+.pkx-row.r{--tone:var(--loss)}
+.pkx-slot{display:flex;flex-direction:column;justify-content:center;align-items:center;border-radius:6px;background:var(--tone);color:#fff;text-align:center;padding:8px 4px}
+.pkx-slot b{font:800 24px/1.05 var(--num)}
+.pkx-slot small{font-size:10.5px;opacity:.9;margin-top:2px}
+.pkx-tray{border-radius:6px;padding:6px 8px 8px;background:var(--panel);border:1px solid var(--line);min-width:0}
+.pkx-tl{display:none;font:700 10.5px var(--num);letter-spacing:.12em;color:var(--mut);margin-bottom:4px}
+.pkx-toks{display:flex;flex-wrap:wrap;gap:8px 10px;justify-content:flex-start}
+.pkx-tok{display:flex;flex-direction:column;align-items:center;gap:2px;width:64px;text-align:center}
+.pkx-c{position:relative;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--hud);border:2px solid var(--line)}
+.pkx-c .sg-ico{width:28px;height:28px}
+.pkx-c .sg-lg.has-dk .lt{display:none}
+.pkx-c .sg-lg.has-dk .dk{display:inline-block}
+.pkx-c .sg-lg:not(.has-dk) .lt{filter:drop-shadow(0 0 1px rgb(255 255 255 / .6))}
+.pkx-tok.ok .pkx-c,.pkx-tok.hit .pkx-c{border-color:var(--win);box-shadow:0 0 0 3px color-mix(in srgb,var(--win) 25%,transparent)}
+.pkx-tok.bad .pkx-c{border-color:var(--loss)}
+.pkx-tok.bad .pkx-c .sg-lg{opacity:.55}
+.pkx-b{position:absolute;right:-4px;top:-4px;width:18px;height:18px;border-radius:50%;font:700 11px/18px var(--num);font-style:normal;color:#fff;background:var(--win);text-align:center}
+.pkx-tok.bad .pkx-b{background:var(--loss)}
+.pkx-tok b{font-size:12px;max-width:64px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pkx-tok small{font:600 10.5px var(--num);color:var(--mut);white-space:nowrap}
+.pkx-tok.bad small{color:var(--loss)}
+.pkx-tok.ok small,.pkx-tok.hit small{color:var(--win)}
+.pkx-mid{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;color:var(--loss)}
+.pkx-mid.some{color:var(--win)}
+.pkx-mid .arr{font-size:20px;color:var(--mut);line-height:1}
+.pkx-mid b{font:800 22px/1.1 var(--num)}
+.pkx-mid small{font-size:11px;color:var(--mut)}
+.pkx-why{grid-column:1 / -1;margin:0;padding:6px 4px 0 10px;list-style:none;display:grid;gap:2px;font-size:12px;color:var(--mut);border-top:1px dashed var(--line)}
+.pkx-why li::before{content:"✗ ";color:var(--loss);font-weight:700}
+.pkx-why b{color:var(--fg);font-weight:600}
+@container (max-width:780px){
+.pkx-head{display:none}
+.pkx-row{grid-template-columns:minmax(0,1fr) auto}
+.pkx-slot{flex-direction:row;gap:8px;justify-content:flex-start;padding:6px 10px}
+.pkx-slot b{font-size:20px}
+.pkx-mid{flex-direction:row;gap:5px;justify-content:flex-end;grid-row:1;grid-column:2}
+.pkx-mid .arr{display:none}
+.pkx-tray{grid-column:1 / -1}
+.pkx-tl{display:block}
+.pkx-toks{gap:8px}
+.pkx-tok{width:58px}
+.pkx-c{width:42px;height:42px}
+}
+
+
+@media (prefers-reduced-motion:no-preference){
+.sg-card,.sg-hero{animation:sg-rise .5s cubic-bezier(.2,.7,.2,1) both}
+.sw-m{animation:sg-rise .45s cubic-bezier(.2,.7,.2,1) both}
+@keyframes sg-rise{from{transform:translateY(8px)}to{transform:none}}
+}
+/* narrow: library becomes a top bar; rounds stack vertically */
+.sg-railbtn{all:unset;box-sizing:border-box;display:none;flex-direction:column;align-items:center;gap:2px;padding:6px 0;margin-top:6px;border-radius:5px;cursor:pointer;color:var(--hudmut);font-size:10px;line-height:1.2;text-align:center;border:1px dashed var(--hudl)}
+.sg-railbtn svg{width:16px;height:16px}
+.sg-railbtn:hover{color:var(--hudfg);background:var(--hud2)}
+.sg-railbtn:focus-visible{outline:2px solid var(--accb);outline-offset:2px}
+.sg-railbtn .c,.sg .ls{display:none}
+/* tablet: same left column, a bit narrower */
+@container (max-width:900px){
+.sg{grid-template-columns:178px minmax(0,1fr);padding:10px;gap:10px;border-radius:10px}
+.sg-side{padding:10px 6px}
+.sg-brand small,.sg-libh small{display:none}
+.sg-li{padding:7px 8px;font-size:12.5px}
+.sg-nav{padding:5px 6px 5px 12px;font-size:12px}
+.sg-li.ev b{font-size:12px}
+.sg-card{padding:14px}
+.sg-hh{padding:9px 12px}
+}
+/* slim rail: on phones always; on wide screens when the sidebar is collapsed (« button) */
+.sg.side-mini{grid-template-columns:58px minmax(0,1fr)}
+.sg.side-mini:not(.lib-wide) .sg-side{padding:8px 3px;gap:1px}
+.sg.side-mini:not(.lib-wide) .sg-brand{justify-content:center;padding:0 0 6px;margin-bottom:4px}
+.sg.side-mini:not(.lib-wide) .sg-brand>span,.sg.side-mini:not(.lib-wide) .sg-mini,.sg.side-mini:not(.lib-wide) .sg-acts,.sg.side-mini:not(.lib-wide) .sg-next,.sg.side-mini:not(.lib-wide) .sg-li .chev,.sg.side-mini:not(.lib-wide) .sg-li small{display:none}
+.sg.side-mini:not(.lib-wide) .sg-brand svg{width:24px;height:24px}
+.sg.side-mini:not(.lib-wide) .sg-libh{justify-content:center;padding:2px 0 4px;font-size:10px;font-weight:600;color:var(--hudmut)}
+.sg.side-mini:not(.lib-wide) .sg-libh svg,.sg.side-mini:not(.lib-wide) .sg-libh small{display:none}
+.sg.side-mini:not(.lib-wide) .sg-li{flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:7px 1px;text-align:center;font-size:10.5px;line-height:1.2;border-left-width:2px}
+.sg.side-mini:not(.lib-wide) .sg-li svg{width:18px;height:18px}
+.sg.side-mini:not(.lib-wide) .sg-li.ev img{width:26px;height:26px}
+.sg.side-mini:not(.lib-wide) .sg-li.ev b{font-size:10.5px}
+.sg.side-mini:not(.lib-wide) .sg-year{text-align:center;padding:6px 0 0;font-size:9.5px;letter-spacing:.08em}
+.sg.side-mini:not(.lib-wide) .lf{display:none}
+.sg.side-mini:not(.lib-wide) .ls{display:inline}
+.sg.side-mini:not(.lib-wide) .sg-subs{margin:0;padding:3px 0 0;border-left:0;border-top:1px dashed var(--hudl)}
+.sg.side-mini:not(.lib-wide) .sg-stl{flex-direction:column;gap:2px;justify-content:center;padding:5px 0;font-size:10px;text-align:center}
+.sg.side-mini:not(.lib-wide) .sg-stl svg{width:15px;height:15px}
+.sg.side-mini:not(.lib-wide) .sg-nav{flex-direction:column;gap:2px;padding:6px 1px;font-size:10px;text-align:center;white-space:normal;line-height:1.2}
+.sg.side-mini:not(.lib-wide) .sg-nav svg{width:15px;height:15px}
+.sg.side-mini:not(.lib-wide) .sg-railbtn{display:flex}
+@container (max-width:640px){
+.sg{grid-template-columns:58px minmax(0,1fr);gap:8px;padding:8px}
+.sg:not(.lib-wide) .sg-side{padding:8px 3px;gap:1px}
+.sg:not(.lib-wide) .sg-brand{justify-content:center;padding:0 0 6px;margin-bottom:4px}
+.sg:not(.lib-wide) .sg-brand>span,.sg:not(.lib-wide) .sg-mini,.sg:not(.lib-wide) .sg-acts,.sg:not(.lib-wide) .sg-next,.sg:not(.lib-wide) .sg-li .chev,.sg:not(.lib-wide) .sg-li small{display:none}
+.sg:not(.lib-wide) .sg-brand svg{width:24px;height:24px}
+.sg:not(.lib-wide) .sg-libh{justify-content:center;padding:2px 0 4px;font-size:10px;font-weight:600;color:var(--hudmut)}
+.sg:not(.lib-wide) .sg-libh svg,.sg:not(.lib-wide) .sg-libh small{display:none}
+.sg:not(.lib-wide) .sg-li{flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:7px 1px;text-align:center;font-size:10.5px;line-height:1.2;border-left-width:2px}
+.sg:not(.lib-wide) .sg-li svg{width:18px;height:18px}
+.sg:not(.lib-wide) .sg-li.ev img{width:26px;height:26px}
+.sg:not(.lib-wide) .sg-li.ev b{font-size:10.5px}
+.sg:not(.lib-wide) .sg-year{text-align:center;padding:6px 0 0;font-size:9.5px;letter-spacing:.08em}
+.sg:not(.lib-wide) .lf{display:none}
+.sg:not(.lib-wide) .ls{display:inline}
+.sg:not(.lib-wide) .sg-subs{margin:0;padding:3px 0 0;border-left:0;border-top:1px dashed var(--hudl)}
+.sg:not(.lib-wide) .sg-stl{flex-direction:column;gap:2px;justify-content:center;padding:5px 0;font-size:10px;text-align:center}
+.sg:not(.lib-wide) .sg-stl svg{width:15px;height:15px}
+.sg:not(.lib-wide) .sg-nav{flex-direction:column;gap:2px;padding:6px 1px;font-size:10px;text-align:center;white-space:normal;line-height:1.2}
+.sg:not(.lib-wide) .sg-nav svg{width:15px;height:15px}
+.sg:not(.lib-wide) .sg-railbtn{display:flex}
+.sg.lib-wide .sg-side{width:236px;z-index:30;box-shadow:0 18px 44px -8px rgb(0 0 0 / .65)}
+.sg.lib-wide .sg-railbtn{display:flex;flex-direction:row;justify-content:center;gap:6px;font-size:12px}
+.sg.lib-wide .sg-railbtn .o{display:none}
+.sg.lib-wide .sg-railbtn .c{display:inline}
+.sg.lib-wide .sg-mini{display:none}
+.sg-card{padding:12px}
+.sg-hh h2{font-size:17px}
+.sg-top{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.sg-tp,.sg-tp.hm{grid-template-columns:30px minmax(0,1fr);gap:1px 6px;padding:7px 6px}
+.sg-tp .sg-face,.sg-tp.hm .sg-face{width:30px;height:38px}
+.sg-tp .n,.sg-tp.hm .n{font-size:15px}
+.sg-tp b{font-size:12.5px}
+.sg-tp small{font-size:10px;gap:3px}
+.sg-tp small .sg-ico{width:14px;height:14px}
+}
+@container (max-width:780px){
+.pkx-head{display:none}
+.pkx-row{grid-template-columns:minmax(0,1fr) auto}
+.pkx-slot{flex-direction:row;gap:8px;justify-content:flex-start;padding:6px 10px}
+.pkx-slot b{font-size:20px}
+.pkx-mid{flex-direction:row;gap:5px;justify-content:flex-end;grid-row:1;grid-column:2}
+.pkx-mid .arr{display:none}
+.pkx-tray{grid-column:1 / -1}
+.pkx-tl{display:block}
+.pkx-toks{gap:8px}
+.pkx-tok{width:58px}
+.pkx-c{width:42px;height:42px}
+}
+
+
+@media (prefers-reduced-motion:no-preference){
+.sg-card,.sg-hero{animation:sg-rise .5s cubic-bezier(.2,.7,.2,1) both}
+.sw-m{animation:sg-rise .45s cubic-bezier(.2,.7,.2,1) both}
+@keyframes sg-rise{from{transform:translateY(8px)}to{transform:none}}
+}
+/* narrow: library becomes a top bar; rounds stack vertically */
+.sg-railbtn{all:unset;box-sizing:border-box;display:none;flex-direction:column;align-items:center;gap:2px;padding:6px 0;margin-top:6px;border-radius:5px;cursor:pointer;color:var(--hudmut);font-size:10px;line-height:1.2;text-align:center;border:1px dashed var(--hudl)}
+.sg-railbtn svg{width:16px;height:16px}
+.sg-railbtn:hover{color:var(--hudfg);background:var(--hud2)}
+.sg-railbtn:focus-visible{outline:2px solid var(--accb);outline-offset:2px}
+.sg-railbtn .c,.sg .ls{display:none}
+/* tablet: same left column, a bit narrower */
+@container (max-width:900px){
+.sg{grid-template-columns:178px minmax(0,1fr);padding:10px;gap:10px;border-radius:10px}
+.sg-side{padding:10px 6px}
+.sg-brand small,.sg-libh small{display:none}
+.sg-li{padding:7px 8px;font-size:12.5px}
+.sg-nav{padding:5px 6px 5px 12px;font-size:12px}
+.sg-li.ev b{font-size:12px}
+.sg-card{padding:14px}
+.sg-hh{padding:9px 12px}
+}
+/* phone: the library stays on the left as a slim rail; 展开 opens the full list over the page */
+@container (max-width:640px){
+.sg{grid-template-columns:58px minmax(0,1fr);gap:8px;padding:8px}
+.sg-railbtn{display:flex}
+.sg:not(.lib-wide) .sg-side{padding:8px 3px;gap:1px}
+.sg:not(.lib-wide) .sg-brand{justify-content:center;padding:0 0 6px;margin-bottom:4px}
+.sg:not(.lib-wide) .sg-brand>span{display:none}
+.sg:not(.lib-wide) .sg-brand svg{width:24px;height:24px}
+.sg:not(.lib-wide) .sg-libh{justify-content:center;padding:2px 0 4px;font-size:10px;font-weight:600;color:var(--hudmut)}
+.sg:not(.lib-wide) .sg-libh svg{display:none}
+.sg:not(.lib-wide) .sg-li{flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:7px 1px;text-align:center;font-size:10.5px;line-height:1.2;border-left-width:2px}
+.sg:not(.lib-wide) .sg-li svg{width:18px;height:18px}
+.sg:not(.lib-wide) .sg-li small{display:none}
+.sg:not(.lib-wide) .sg-year{text-align:center;padding:6px 0 0;font-size:9.5px;letter-spacing:.08em}
+.sg:not(.lib-wide) .sg-ev{flex-direction:column;align-items:center;gap:3px;padding:4px 0;text-align:center}
+.sg:not(.lib-wide) .sg-ev img{width:26px;height:26px}
+.sg:not(.lib-wide) .sg-ev b{font-size:10.5px}
+.sg:not(.lib-wide) .sg-ev small{display:none}
+.sg:not(.lib-wide) .lf{display:none}
+.sg:not(.lib-wide) .ls{display:inline}
+.sg:not(.lib-wide) .sg-subs{margin:0;padding:3px 0 0;border-left:0;border-top:1px dashed var(--hudl)}
+.sg:not(.lib-wide) .sg-nav{flex-direction:column;gap:2px;padding:6px 1px;font-size:10px;text-align:center;white-space:normal;line-height:1.2}
+.sg:not(.lib-wide) .sg-nav svg{width:15px;height:15px}
+.sg:not(.lib-wide) .sg-next{display:none}
+.sg.lib-wide .sg-side{width:236px;z-index:30;box-shadow:0 18px 44px -8px rgb(0 0 0 / .65)}
+.sg.lib-wide .sg-railbtn{flex-direction:row;justify-content:center;gap:6px;font-size:12px}
+.sg.lib-wide .sg-railbtn .o{display:none}
+.sg.lib-wide .sg-railbtn .c{display:inline}
+.sg-card{padding:12px}
+.sg-hh h2{font-size:17px}
+.sg-top{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.sg-tp,.sg-tp.hm{grid-template-columns:30px minmax(0,1fr);gap:1px 6px;padding:7px 6px}
+.sg-tp .sg-face,.sg-tp.hm .sg-face{width:30px;height:38px}
+.sg-tp .n,.sg-tp.hm .n{font-size:15px}
+.sg-tp b{font-size:12.5px}
+.sg-tp small{font-size:10px;gap:3px}
+.sg-tp small .sg-ico{width:14px;height:14px}
+}
+@container (max-width:780px){
+.sw{display:block}
+.sw-col{margin-bottom:14px}
+.sw-col::after{display:none}
+.sw-col .sw-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+}
+@container (max-width:520px){.sg-srow{grid-template-columns:minmax(0,1fr)}.sg-slab{flex-direction:row;gap:8px;align-items:baseline}.sg-kpi-v{font-size:30px}.sg-hr{grid-template-columns:30px 20px minmax(0,1fr) 40px}.sg-hr .bar{display:none}}
+@container (max-width:400px){.sw-col .sw-list{grid-template-columns:minmax(0,1fr)}}
+@media print{.sg{display:block;background:none;padding:0}.sg-side{display:none}.sg-card{box-shadow:none;animation:none}.sg-view.is-off{display:grid}}
+</style>
+</head>
+<body>
+<div id="dash-root">
+<div class="sgw">
+<div class="sg" lang="zh-CN">
+<aside class="sg-side" aria-label="赛事库">
+<div class="sg-brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/><circle cx="12" cy="12" r=".8" fill="currentColor"/></svg><span><b>Major 竞猜分析</b><small>CS2 Pick'Em</small></span><button type="button" class="sg-mini" aria-label="收起侧栏" title="收起侧栏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button></div>
+<div class="sg-libh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h4v16H4zM10 4h4v16h-4z"/><path d="M16 5.2l3.4-.9 3 15.4-3.4.9z"/></svg>赛事库<small>EVENT LIBRARY</small></div>
+<div class="sg-grp" data-grp="info">
+<button type="button" class="sg-li gh" data-view="info" data-target="in-top" aria-pressed="false" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg><span>赛事信息<small>HLTV 排名 · 地图胜率 · 选手</small></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+<div class="sg-subs">
+<a class="sg-nav" href="#in-top" data-view="info" data-target="in-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 21h8M9.5 17h5"/></svg>赛事概况</a>
+<a class="sg-nav" href="#in-teams" data-view="info" data-target="in-teams"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/></svg>参赛战队</a>
+<a class="sg-nav" href="#in-hltv" data-view="info" data-target="in-hltv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V11M12 20V5M19 20v-7"/></svg>HLTV 排名</a>
+<a class="sg-nav" href="#in-top20" data-view="info" data-target="in-top20"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>Top 20</a>
+<a class="sg-nav" href="#in-maps" data-view="info" data-target="in-maps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6.4-6.4"/><circle cx="15.5" cy="15" r=".9" fill="currentColor"/></svg>地图胜率</a>
+<a class="sg-nav" href="#in-players" data-view="info" data-target="in-players"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>选手数据</a>
+</div></div>
+<div class="sg-year">2026</div>
+<div class="sg-grp is-open" data-grp="sg">
+<button type="button" class="sg-li gh ev is-on" data-view="sg" data-target="sg-overview" aria-pressed="true" aria-expanded="true"><img src="img/2026-singapore/event_singapore2026.webp" alt="" width="28" height="28"><span><b><span class="lf">PGL Major Singapore 2026</span><span class="ls">新加坡</span></b><small>11.24 – 12.13 · <span class="live">进行中</span></small></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+<div class="sg-subs">
+<span class="sg-stl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4h11l-2 4 2 4H5"/></svg><span>Stage1<span class="lf"> 总结</span></span></span>
+<a class="sg-nav" href="#sg-overview" data-view="sg" data-target="sg-overview"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/><circle cx="12" cy="12" r=".8" fill="currentColor"/></svg>总览</a>
+<a class="sg-nav" href="#sg-pickem" data-view="sg" data-target="sg-pickem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7.5 12.5l3 3 6-7"/></svg>我的竞猜</a>
+<a class="sg-nav" href="#sg-rounds" data-view="sg" data-target="sg-rounds"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="11" rx="1.5"/><path d="M7 8V5h4v3M6.5 12h5M6.5 15.5h5"/><rect x="14" y="11" width="4" height="5"/></svg>逐轮形势</a>
+<a class="sg-nav" href="#sg-maps" data-view="sg" data-target="sg-maps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6.4-6.4"/><circle cx="15.5" cy="15" r=".9" fill="currentColor"/></svg>地图胜率</a>
+<a class="sg-nav" href="#sg-teams" data-view="sg" data-target="sg-teams"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/></svg>战队速评</a>
+<a class="sg-nav" href="#sg-lessons" data-view="sg" data-target="sg-lessons"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg>总结经验</a>
+<span class="sg-li st off"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4h11l-2 4 2 4H5"/></svg><span>Stage2<span class="lf"> 总结</span><small>第二阶段结束后</small></span></span>
+</div></div>
+<div class="sg-next">下一届 Major 开赛后在这里新增一项，数据和总结单独存放。</div>
+<div class="sg-acts"><button type="button" data-act="open">全部展开</button><button type="button" data-act="fold">全部折叠</button><button type="button" data-act="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>回到顶部</button></div>
+<button type="button" class="sg-railbtn" aria-expanded="false" aria-label="展开或收起赛事库"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h4v16H4zM10 4h4v16h-4z"/><path d="M16 5.2l3.4-.9 3 15.4-3.4.9z"/></svg><span class="o">展开</span><span class="c">收起赛事库</span></button>
+</aside>
+<main class="sg-main">
+<div class="sg-view" id="sg-v-sg">
+<section class="sg-sec" id="sg-overview">
+<header class="sg-hero"><img class="bgimg" src="img/2026-singapore/map_dust2.webp" alt=""><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+<div class="sg-hero-row"><img src="img/2026-singapore/event_singapore2026.webp" alt="PGL Major Singapore 2026 徽标" width="62" height="62"><div><p class="sg-eyebrow">PGL Major Singapore 2026 · Stage 1 · 11.24 – 11.27</p><h1>新加坡 Major Stage1 总结</h1></div></div>
+<p class="sg-lede">HLTV 排名靠后的战队赢下了 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="upset_n" data-row="0" data-fmt="int">—</b> / <b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="matches_n" data-row="0" data-fmt="int">—</b> 场，这一阶段排名最低的 FlyQuest（HLTV 第 <b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="hltv_rank" data-where="team=FlyQuest" data-fmt="int">—</b>）打出 3-0。真正决定比赛的是近期状态和地图：赛前三个月地图胜率最高的 4 支战队有 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="top4_adv" data-row="0" data-fmt="int">—</b> 支晋级；BO1 里，赛前在这张图上战绩更好的战队赢了 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="bo1_form_pct" data-row="0" data-fmt="pct">—</b> 的地图。</p>
+<div class="sg-tags"><span class="sg-tag a">16 支战队</span><span class="sg-tag">瑞士轮 · 3 胜晋级</span><span class="sg-tag">BO1 / BO3</span><span class="sg-tag">HLTV 排名 11 月 23 日</span></div>
+</header>
+<div class="sg-card"><div class="sg-tools" style="justify-content:space-between;margin-bottom:10px"><h3 style="margin:0;font-size:16px">最终战绩</h3><span class="sg-kpi-s">#数字是 HLTV 世界排名（11 月 23 日）；同一战绩里按排名排列</span></div>
+<div class="sg-stand dash-skeleton" data-draw="standings" data-source="sg_teams" style="min-height:280px"></div></div>
+<div class="sg-kpis">
+<div class="sg-card sg-kpi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/><circle cx="12" cy="12" r=".8" fill="currentColor"/></svg><div class="sg-kpi-l">爆冷：HLTV 排名靠后的战队获胜</div><div class="sg-kpi-v"><b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="upset_n" data-row="0" data-fmt="int">—</b><small>/ <b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="matches_n" data-row="0" data-fmt="int">—</b> 场</small></div><div class="sg-kpi-s">占 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="upset_pct" data-row="0" data-fmt="pct">—</b>；第一轮 8 场里有 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="r1_upsets" data-row="0" data-fmt="int">—</b> 场</div></div>
+<div class="sg-card sg-kpi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6.4-6.4"/><circle cx="15.5" cy="15" r=".9" fill="currentColor"/></svg><div class="sg-kpi-l">BO1：赛前这张图战绩更好的战队获胜</div><div class="sg-kpi-v"><b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="bo1_form_pct" data-row="0" data-fmt="pct">—</b></div><div class="sg-kpi-s"><b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="bo1_form_w" data-row="0" data-fmt="int">—</b>/<b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="bo1_form_n" data-row="0" data-fmt="int">—</b> 张图；只看 HLTV 排名是 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="bo1_rank_pct" data-row="0" data-fmt="pct">—</b></div></div>
+<div class="sg-card sg-kpi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="11" rx="1.5"/><path d="M7 8V5h4v3M6.5 12h5M6.5 15.5h5"/><rect x="14" y="11" width="4" height="5"/></svg><div class="sg-kpi-l">BO3：赛前地图胜率更高的战队获胜</div><div class="sg-kpi-v"><b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="bo3_form_w" data-row="0" data-fmt="int">—</b><small>/ <b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="bo3_n" data-row="0" data-fmt="int">—</b> 场</small></div><div class="sg-kpi-s">HLTV 排名高的一方只赢了 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="bo3_rank_w" data-row="0" data-fmt="int">—</b> 场</div></div>
+<div class="sg-card sg-kpi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 21h8M9.5 17h5"/></svg><div class="sg-kpi-l">赛前地图胜率前四的战队晋级</div><div class="sg-kpi-v"><b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="top4_adv" data-row="0" data-fmt="int">—</b><small>/ 4 支</small></div><div class="sg-kpi-s"><span class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="top4_names" data-row="0" data-fmt="text">—</span></div></div>
+</div>
+</section>
+<section class="sg-sec" id="sg-pickem">
+<div class="sg-hh"><span class="k">My Pick'Em</span><h2>我的竞猜 vs 最终结果</h2><p>开赛前在游戏里填的 10 个竞猜，和第一阶段的最终结果放在一起看：左边是我的竞猜，右边是最终结果，绿色是猜中，红色是猜错。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+<div class="sg-card pkx">
+<div class="pkx-hero"><div class="pkx-coin" aria-hidden="true"><span class="t">STAGE 1</span><span class="v"><b class="dash-skeleton" data-draw="kv" data-source="c_pick" data-field="correct" data-row="0">—</b><small>/<b class="dash-skeleton" data-draw="kv" data-source="c_pick" data-field="total" data-row="0">—</b></small></span><span class="t">PICK'EM</span></div>
+<div class="pkx-hi"><p class="pkx-title">第一阶段竞猜：猜对 <b class="dash-skeleton" data-draw="kv" data-source="c_pick" data-field="correct" data-row="0">—</b> 个，还差 <b class="dash-skeleton" data-draw="kv" data-source="c_pick" data-field="short" data-row="0">—</b> 个</p><div class="pkx-bar dash-skeleton" data-draw="pkbar" data-source="sg_pickem" style="min-height:34px"></div>
+<p class="pkx-take">对的是 <span class="dash-skeleton" data-draw="kv" data-source="c_pick" data-field="right_names" data-row="0" data-fmt="text">—</span>。错得最多的是两类：按名气和排名放进晋级槽位的 FaZe、HEROIC、M80 都被淘汰；放进 0-3 的 Lynn Vision 赛前地图胜率 66%，最后 3-2 晋级。</p></div></div>
+<div class="pkx-head" aria-hidden="true"><span></span><span>我的竞猜</span><span></span><span>最终结果</span></div>
+<div class="pkx-rows dash-skeleton" data-draw="pickem" data-source="sg_pickem sg_teams" style="min-height:420px"></div>
+<p class="sg-pnote">计分：3-0 槽位必须 3-0；晋级槽位必须 3-1 或 3-2（3-0 不算）；0-3 槽位必须 0-3。#数字是 HLTV 世界排名。赛前三个月地图胜率前四的战队（FlyQuest、100 Thieves、Imperial、Lynn Vision）全部晋级，竞猜里只选了其中的 100 Thieves（放在 3-0，实际 3-2）。</p></div>
+</section>
+<section class="sg-sec" id="sg-rounds">
+<div class="sg-hh"><span class="k">Round by round</span><h2>逐轮形势</h2><p>和 majors.im 一样按轮看：每一列是一轮，按战绩分组，每张小卡是一场比赛，左边绿线是获胜方；从第 3 轮起，这一轮拿到 3 胜的战队进绿色“本轮晋级”框，3 负的进红色“本轮淘汰”框。#数字是 HLTV 世界排名。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+<div class="sg-card"><div class="sw dash-skeleton" data-draw="swiss" data-source="sg_matches sg_teams" style="min-height:360px"></div>
+<div class="sw-legend"><span><i style="background:var(--win)"></i>获胜方</span><span><i style="background:var(--accb)"></i>爆冷：HLTV 排名靠后的战队获胜</span><span>BO1 显示回合比分，BO3 显示地图比分</span></div></div>
+<div class="sg-card"><h3 style="margin:0 0 4px;font-size:16px">每场比分和地图</h3><p class="sg-sub">每场的地图和回合比分；#数字是 HLTV 世界排名，橙色标签是爆冷。窄屏可以左右滑动。</p>
+<div class="sg-scroll"><div class="dash-skeleton" data-draw="bracket" data-source="sg_matches" style="min-height:300px"></div></div></div>
+</section>
+<section class="sg-sec" id="sg-maps">
+<div class="sg-hh"><span class="k">Map results</span><h2>地图胜率（第一阶段）</h2><p>只算第一阶段的 53 张图：每支战队在每张图上的胜-负。近三个月的整体地图胜率在<a class="sg-jump" href="#in-maps" data-view="info" data-target="in-maps">赛事信息 → 地图胜率</a>。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+<div class="sg-card"><div class="sg-tblw dash-skeleton" data-draw="s1maps" data-source="sg_s1maps" style="min-height:420px"></div>
+<div class="sg-legend"><span><i class="sg-sw" style="background:color-mix(in srgb,var(--win) 55%,transparent)"></i>这张图全胜</span><span><i class="sg-sw" style="background:color-mix(in srgb,var(--mut) 14%,transparent)"></i>有胜有负</span><span><i class="sg-sw" style="background:color-mix(in srgb,var(--loss) 50%,transparent)"></i>这张图全败</span><span>— 没打过</span></div></div>
+</section>
+<section class="sg-sec" id="sg-teams">
+<div class="sg-hh"><span class="k">Team reports</span><h2>战队速评</h2><p>第一阶段 16 支战队：HLTV 排名、赛前三个月地图战绩、这届 Major 的表现，再加一句话速评。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+<div class="sg-tools" role="group" aria-label="筛选战队"><button type="button" id="sg-f-all" class="sg-fbtn" data-filter="all" aria-pressed="true">全部</button><button type="button" id="sg-f-adv" class="sg-fbtn" data-filter="adv" aria-pressed="false">晋级</button><button type="button" id="sg-f-out" class="sg-fbtn" data-filter="out" aria-pressed="false">淘汰</button></div>
+<div class="sg-teams dash-skeleton" data-draw="cards" data-source="sg_teams sg_matches"></div>
+</section>
+<section class="sg-sec" id="sg-lessons">
+<div class="sg-hh"><span class="k">Lessons</span><h2>总结经验</h2><p>这一阶段最值得带到下一次预测里的思路。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+<div class="sg-lessons">
+<article class="sg-card sg-lesson"><h3><i>01</i>近况比排名重要</h3><p>赛前三个月地图胜率最高的 4 支战队全部晋级：FlyQuest <b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="pre_pct" data-where="team=FlyQuest" data-fmt="pct">—</b>（HLTV 第 <b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="hltv_rank" data-where="team=FlyQuest" data-fmt="int">—</b>）、100 Thieves <b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="pre_pct" data-where="team=100 Thieves" data-fmt="pct">—</b>（第 <b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="hltv_rank" data-where="team=100 Thieves" data-fmt="int">—</b>）、Imperial <b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="pre_pct" data-where="team=Imperial" data-fmt="pct">—</b>（第 <b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="hltv_rank" data-where="team=Imperial" data-fmt="int">—</b>）、Lynn Vision <b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="pre_pct" data-where="team=Lynn Vision" data-fmt="pct">—</b>（第 <b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="hltv_rank" data-where="team=Lynn Vision" data-fmt="int">—</b>）。反过来，HLTV 第 <b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="hltv_rank" data-where="team=9z" data-fmt="int">—</b> 的 9z 赛前只有 <b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="pre_pct" data-where="team=9z" data-fmt="pct">—</b>，<b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="record" data-where="team=9z">—</b> 出局。这一阶段 HLTV 排名高的战队只赢了 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="rank_w" data-row="0" data-fmt="int">—</b>/<b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="matches_n" data-row="0" data-fmt="int">—</b> 场：排名是几个月的积分累积，反应慢，Major 这几天更看近期状态。</p><p class="next">先排一张近三个月地图胜率表，再看排名。对手强度要打折：FlyQuest 赛前 27 场全是 B、C 级赛事，Lynn Vision 16 场里 11 场是 C 级赛事，但不能因此把他们当弱队。</p></article>
+<article class="sg-card sg-lesson"><h3><i>02</i>BO1 看地图，BO3 看整体</h3><p><b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="bo1_form_n" data-row="0" data-fmt="int">—</b> 张 BO1 地图里，赛前在这张图上战绩更好的战队赢了 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="bo1_form_w" data-row="0" data-fmt="int">—</b> 张，HLTV 排名高的战队只赢了 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="bo1_rank_w" data-row="0" data-fmt="int">—</b> 张。HEROIC 在赛前 5-6 的 Mirage 输给 Imperial，PVISION 在赛前 2-7 的 Dust2 输给 Dust2 赛前 12-1 的 FlyQuest。<b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="bo3_n" data-row="0" data-fmt="int">—</b> 场 BO3 里，赛前三个月地图胜率更高的战队赢了 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="bo3_form_w" data-row="0" data-fmt="int">—</b> 场：双方都能选图，比的是图池深度和整体状态。</p><p class="next">判断 BO1，先推演 BP：双方各会禁哪张图、最后大概率落到哪张图、谁在那张图上更强。判断 BO3，看谁的图池更深、短板更少。</p></article>
+<article class="sg-card sg-lesson"><h3><i>03</i>3-0 看路径，不只看实力</h3><p>NIP 第一轮碰 M80，第二轮碰 Lynn Vision，路径最顺，四张图全胜，一次都没打到赛前 4-6 的 Dust2。PVISION 第二轮碰上同样 1-0 的 FlyQuest，还落到自己赛前 2-7 的 Dust2，3-0 落空，最后 3-1。瑞士轮按 Valve 排名（VRS）配对：第二轮在 1-0 组里排名最高的碰最低的，所以前两轮的对手能提前推出来。</p><p class="next">在 majors.im 上一轮一轮把每场的胜负都设一遍，看每种结果下一轮会碰到谁、大概率打哪张图。路径顺、前两场 BO1 都不用打弱图的强队才放 3-0；实力强但路径难的放晋级槽位。3-0 的战队不算晋级分。</p></article>
+<article class="sg-card sg-lesson"><h3><i>04</i>名气和新阵容要打折</h3><p>FaZe（HLTV 第 <b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="hltv_rank" data-where="team=FaZe" data-fmt="int">—</b>）是新阵容，赛前地图 <b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="pre_pct" data-where="team=FaZe" data-fmt="pct">—</b>，<b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="record" data-where="team=FaZe">—</b> 出局，frozen Rating <b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="star_rating" data-where="team=FaZe" data-fmt="dec2">—</b> 个人在线，全队打不出来。s1mple 加入的 GOSH 是新组合，赛前 <b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="pre_pct" data-where="team=GOSH" data-fmt="pct">—</b>，<b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="record" data-where="team=GOSH">—</b>，s1mple 本人 Rating <b class="dash-skeleton" data-draw="kv" data-source="sg_players" data-field="rating" data-where="id=s1mple" data-fmt="dec2">—</b>。名气说明的是上限，不是现在的状态；新组合第一场 BO1 输掉以后，最容易一路崩下去。</p><p class="next">大牌战队先看近三个月战绩和阵容磨合时间。状态平平的新阵容，不要放进最稳的位置。</p></article>
+<article class="sg-card sg-lesson"><h3><i>05</i>亚洲 Major 里的亚太战队</h3><p>这一阶段 HLTV 排名最低的 6 支战队里有 4 支是亚太战队：FlyQuest（第 <b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="hltv_rank" data-where="team=FlyQuest" data-fmt="int">—</b>）、Chinggis Warriors（第 <b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="hltv_rank" data-where="team=Chinggis Warriors" data-fmt="int">—</b>）、Lynn Vision（第 <b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="hltv_rank" data-where="team=Lynn Vision" data-fmt="int">—</b>）、GOSH（第 <b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="hltv_rank" data-where="team=GOSH" data-fmt="int">—</b>）。其中 FlyQuest <b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="record" data-where="team=FlyQuest">—</b>、Lynn Vision <b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="record" data-where="team=Lynn Vision">—</b> 晋级，Lynn Vision 最强的 Dust2（赛前 10-3）在关键场次派上了用场。比赛在新加坡，时差和现场观众都对亚洲战队有利。</p><p class="next">在亚洲举办的 Major，亚太战队不能只按排名放进最弱的一档。先看他们的强图会不会在前两轮出现。</p></article>
+<article class="sg-card sg-lesson"><h3><i>06</i>0-3 要找“战绩有水分”的战队</h3><p>0-2 组里排名靠后的战队会互相碰面，总有一支能拿到一场胜利，这次是 Chinggis Warriors 2-1 GOSH。真正 0-3 的是 DENDELE（HLTV 第 <b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="hltv_rank" data-where="team=DENDELE" data-fmt="int">—</b>，赛前 26 场里 18 场是 B 级赛事）和 GOSH（第 <b class="dash-skeleton" data-draw="kv" data-source="sg_teams" data-field="hltv_rank" data-where="team=GOSH" data-fmt="int">—</b>，新组合），都不是排名最低的战队。</p><p class="next">0-3 找两种战队：战绩靠弱对手堆出来的，或者阵容刚组建的。再用 majors.im 看他们掉进 0-2 组后会碰到谁，对手不弱才可能 0-3。</p></article>
+</div></section>
+<details class="sg-card sg-foot"><summary>数据来源</summary>
+<p>比赛、逐图比分、选手数据和选手照片来自 bo3.gg（选手数据只用新加坡 Major 的比赛）；地图胜率和赛前战绩用 bo3.gg 上近三个月的全部正式比赛。HLTV 世界排名是 2026 年 11 月 23 日（第一阶段开赛前一天）的版本：HLTV 官网拒绝了这个网络环境的访问，排名是通过搜索读取 HLTV 排名页面和 egamersworld 的 HLTV 排名镜像核对得到的。Valve 排名和战队队标取自 majors.im，地图缩略图是 CS2 游戏内截图，来自公开图库 ghostcap-gaming/cs2-map-images。</p>
+<ul><li><a href="https://majors.im/2026/singapore" target="_blank" rel="noopener">majors.im · PGL Major Singapore 2026</a></li><li><a href="https://bo3.gg/tournaments/pgl-major-singapore-2026-stage-1" target="_blank" rel="noopener">bo3.gg · Stage 1</a></li><li><a href="https://www.hltv.org/ranking/teams/2026/november/23" target="_blank" rel="noopener">HLTV · 世界排名 2026-11-23</a></li><li><a href="https://github.com/ghostcap-gaming/cs2-map-images" target="_blank" rel="noopener">ghostcap-gaming/cs2-map-images</a></li></ul>
+</details>
+</div>
+<div class="sg-view is-off" id="sg-v-info">
+<section class="sg-sec" id="in-top">
+<header class="sg-hero"><img class="bgimg" src="img/2026-singapore/map_mirage.webp" alt=""><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+<div class="sg-hero-row"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 21h8M9.5 17h5"/></svg><div><p class="sg-eyebrow">赛事库 · 当前 Major：新加坡</p><h1>赛事信息</h1></div></div>
+<p class="sg-lede">HLTV 世界排名、HLTV 年度 Top 20 选手、各战队近三个月的地图胜率、本届 Major 全部选手数据，以及赛程、赛制、地图池和全部参赛战队。HLTV 排名每周一更新，这里跟着更新。</p>
+<div class="sg-tags"><span class="sg-tag a">当前 Major：新加坡</span><span class="sg-tag">HLTV 排名 2026-11-23</span><span class="sg-tag">HLTV Top 20 · 2025</span></div>
+</header>
+<div class="sg-facts"><div class="sg-card sg-fact"><span class="l">Dates</span><span class="v">2026 年 11 月 24 日 – 12 月 13 日</span><span class="s">第一阶段 11.24–27 · 第二阶段 11.28–12.1 · 第三阶段 12.2–6 · 淘汰赛 12.10–13</span></div><div class="sg-card sg-fact"><span class="l">Venue</span><span class="v">新加坡</span><span class="s">淘汰赛在新加坡室内体育馆（Singapore Indoor Stadium）</span></div><div class="sg-card sg-fact"><span class="l">Prize pool</span><span class="v">总奖金 125 万美元</span><span class="s">冠军 50 万美元</span></div><div class="sg-card sg-fact"><span class="l">Teams</span><span class="v">32 支战队</span><span class="s">全部按 Valve 排名（VRS）邀请：第一阶段 16 支，第二、第三阶段各直邀 8 支。受新加坡博彩法规影响，BC.Game 以 GOSH、PARIVISION 以 PVISION、1win 以 The One、BetBoom 以 BB Team 的名字参赛</span></div><div class="sg-card sg-fact"><span class="l">Format</span><span class="v">三个瑞士轮阶段 + 8 队淘汰赛</span><span class="s">瑞士轮 3 胜晋级、3 负淘汰，BO1 为主，晋级战和淘汰战 BO3，第三阶段全部 BO3；淘汰赛 BO3，决赛 BO5，本届加了季军赛</span></div><div class="sg-card sg-fact"><span class="l">Pick'Em</span><span class="v">每个瑞士轮阶段 10 个竞猜</span><span class="s">2 个 3-0、6 个 3-1/3-2、2 个 0-3，至少对 5 个；钻石币要完成全部 11 项挑战。3-0 的战队不算晋级槽位</span></div></div>
+<div class="sg-card"><h3 style="margin:0 0 10px;font-size:16px">地图池（7 张）</h3><div class="sg-pool7"><figure><img src="img/2026-singapore/map_ancient.webp" alt="Ancient 地图" loading="lazy"><figcaption>Ancient</figcaption></figure><figure><img src="img/2026-singapore/map_anubis.webp" alt="Anubis 地图" loading="lazy"><figcaption>Anubis</figcaption></figure><figure><img src="img/2026-singapore/map_cache.webp" alt="Cache 地图" loading="lazy"><figcaption>Cache<small>7 月 6 日起替换 Overpass</small></figcaption></figure><figure><img src="img/2026-singapore/map_dust2.webp" alt="Dust2 地图" loading="lazy"><figcaption>Dust2</figcaption></figure><figure><img src="img/2026-singapore/map_inferno.webp" alt="Inferno 地图" loading="lazy"><figcaption>Inferno</figcaption></figure><figure><img src="img/2026-singapore/map_mirage.webp" alt="Mirage 地图" loading="lazy"><figcaption>Mirage</figcaption></figure><figure><img src="img/2026-singapore/map_nuke.webp" alt="Nuke 地图" loading="lazy"><figcaption>Nuke</figcaption></figure></div></div>
+</section>
+<section class="sg-sec" id="in-teams">
+<div class="sg-hh"><span class="k">Field</span><h2>本届 Major 全部 32 支战队</h2><p>按出场阶段分组；#数字是 HLTV 世界排名，后面是 Valve 排名（决定分组和对阵）和目前战绩。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+<div class="sg-card"><div class="sg-tblw dash-skeleton" data-draw="teams32" data-source="info_teams" style="min-height:400px"></div></div>
+</section>
+<section class="sg-sec" id="in-hltv">
+<div class="sg-hh"><span class="k">HLTV world ranking</span><h2>HLTV 世界排名</h2><p>2026-11-23 版本，前 30 名和排名 30 以外的本届 Major 战队；橙色条是本届 Major 的战队，数字是 HLTV 积分。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+<div class="sg-card"><div class="sg-hl dash-skeleton" data-draw="hltv" data-source="info_hltv" style="min-height:420px"></div></div>
+</section>
+<section class="sg-sec" id="in-top20">
+<div class="sg-hh"><span class="k">HLTV Top 20</span><h2>HLTV 年度 Top 20 选手（2025）</h2><p>HLTV 评出的 2025 年最佳 20 名选手，加上第 21 到 30 名荣誉提名；战队是现在所在的战队，30 人都在这届 Major。2026 年的名单年底公布后更新。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+<div class="sg-card"><div class="sg-top dash-skeleton" data-draw="top" data-source="info_top" data-part="main" style="min-height:300px"></div>
+<p class="sg-hsub">第 21 – 30 名 · 荣誉提名</p><div class="sg-top dash-skeleton" data-draw="top" data-source="info_top" data-part="hm" style="min-height:120px"></div></div>
+</section>
+<section class="sg-sec" id="in-maps">
+<div class="sg-hh"><span class="k">Map pool</span><h2>地图胜率（近三个月）</h2><p>8 月 31 日到 11 月 29 日的全部正式比赛，本届 Major 32 支战队；点表头可以按某张图的胜率排序。数据来自 bo3.gg。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+<div class="sg-card"><div class="sg-tblw dash-skeleton" data-draw="mapheat" data-source="sg_team_maps" style="min-height:420px"></div>
+<div class="sg-legend"><span><i class="sg-sw" style="background:color-mix(in srgb,var(--win) 55%,transparent)"></i>65% 以上</span><span><i class="sg-sw" style="background:color-mix(in srgb,var(--win) 24%,transparent)"></i>55% 到 65%</span><span><i class="sg-sw" style="background:color-mix(in srgb,var(--mut) 14%,transparent)"></i>45% 到 55%</span><span><i class="sg-sw" style="background:color-mix(in srgb,var(--loss) 22%,transparent)"></i>35% 到 45%</span><span><i class="sg-sw" style="background:color-mix(in srgb,var(--loss) 50%,transparent)"></i>35% 以下</span><span>灰字：少于 3 张图，参考价值低</span></div></div>
+</section>
+<section class="sg-sec" id="in-players">
+<div class="sg-hh"><span class="k">Scoreboard</span><h2>选手数据</h2><p>新加坡 Major 全部 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="players_n" data-row="0" data-fmt="int">—</b> 名出场选手（截至第二阶段第 2 轮），只用这届 Major 的数据，按 Rating 从高到低；点表头可以换排序。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+<div class="sg-card">
+<div class="sg-ptools"><label>战队<select id="sg-p-team" class="sg-sel"><option value="all">全部战队</option><option value="100 Thieves">100 Thieves</option><option value="9z">9z</option><option value="Astralis">Astralis</option><option value="Chinggis Warriors">Chinggis Warriors</option><option value="DENDELE">DENDELE</option><option value="Eternal Fire">Eternal Fire</option><option value="FaZe">FaZe</option><option value="FlyQuest">FlyQuest</option><option value="FUT">FUT</option><option value="G2">G2</option><option value="GOSH">GOSH</option><option value="HEROIC">HEROIC</option><option value="Imperial">Imperial</option><option value="Liquid">Liquid</option><option value="Lynn Vision">Lynn Vision</option><option value="M80">M80</option><option value="MIBR">MIBR</option><option value="NAVI">NAVI</option><option value="Nemiga">Nemiga</option><option value="NIP">NIP</option><option value="PVISION">PVISION</option><option value="The MongolZ">The MongolZ</option><option value="The One">The One</option><option value="Wildcard">Wildcard</option></select></label><label>地图数<select id="sg-p-min" class="sg-sel"><option value="0">全部选手</option><option value="3">至少 3 张图</option><option value="5">至少 5 张图</option></select></label><span class="sg-pcount dash-skeleton" data-draw="pcount" data-source="sg_players">—</span></div>
+<div class="sg-tblw"><table class="sg-tbl sg-ptbl" data-source="sg_players" data-row-key="id"><thead><tr><th class="ix"><span class="thl">#</span></th><th class="pl" data-field="player"><span class="thl">选手</span></th><th data-field="team"><span class="thl">战队</span></th><th><span class="thl">阶段</span></th><th class="n" data-field="maps" aria-sort="none"><button type="button" class="sg-sortb" data-sort="maps">地图</button></th><th class="n" data-field="rating" aria-sort="descending"><button type="button" class="sg-sortb" data-sort="rating">Rating</button></th><th class="n" data-field="kda" aria-sort="none"><button type="button" class="sg-sortb" data-sort="kda">KDA</button></th><th class="n" data-field="kd" aria-sort="none"><button type="button" class="sg-sortb" data-sort="kd">K/D</button></th><th class="n" data-field="adr" aria-sort="none"><button type="button" class="sg-sortb" data-sort="adr">ADR</button></th><th class="n" data-field="kast" aria-sort="none"><button type="button" class="sg-sortb" data-sort="kast">KAST</button></th><th class="n" data-field="hs_pct" aria-sort="none"><button type="button" class="sg-sortb" data-sort="hs_pct">爆头率</button></th><th class="n" data-field="opening_diff" aria-sort="none"><button type="button" class="sg-sortb" data-sort="opening_diff">首杀差</button></th></tr></thead><tbody class="dash-skeleton" data-draw="ptable"></tbody></table></div>
+<p class="sg-pnote">Rating 用 HLTV 经典 Rating 1.0 公式和 bo3.gg 的逐图数据算出，1.00 是平均水平，不是 HLTV 官方的 Rating 3.0。KDA =（击杀 + 助攻）÷ 死亡；ADR 是每回合平均伤害；KAST 是有击杀、助攻、存活或被队友补枪的回合占比；首杀差 = 首杀 − 首死。S1、S2 指第一、第二阶段。只打了一两张图的选手波动大，可以用“地图数”筛选。第三阶段直邀的 8 支战队还没出场，打完后再补进来。选手照片取自 bo3.gg 的选手资料照，无法确认是不是这届 Major 的官方定妆照。</p>
+</div></section>
+<details class="sg-card sg-foot"><summary>数据来源</summary>
+<p>HLTV 官网拒绝了这个网络环境的访问。世界排名通过搜索读取 HLTV 的排名页面（世界、欧洲、美国、中国、巴西）和 egamersworld 的 HLTV 排名镜像核对得到；第 15 名 Legacy 按积分排定（148 分，介于第 14 名的 150 分和第 16 名的 122 分之间）；FlyQuest 的积分来源里没有给出。Top 20 名单来自 HLTV《Top 20 players of 2025: Final list》，第 21–30 名来自 dust2.in 的报道。选手现在所在的战队、照片和队标（非本届 Major 战队）来自 bo3.gg；赛事信息来自维基百科的赛事条目和 bo3.gg 赛程。</p>
+<ul><li><a href="https://www.hltv.org/ranking/teams/2026/november/23" target="_blank" rel="noopener">HLTV · 世界排名 2026-11-23</a></li><li><a href="https://www.hltv.org/news/43492/top-20-players-of-2025-final-list" target="_blank" rel="noopener">HLTV · Top 20 players of 2025: Final list</a></li><li><a href="https://egamersworld.com/counterstrike/teams/ranking/hltv" target="_blank" rel="noopener">egamersworld · HLTV 排名镜像</a></li><li><a href="https://en.wikipedia.org/wiki/PGL_Major_Singapore_2026" target="_blank" rel="noopener">Wikipedia · PGL Major Singapore 2026</a></li></ul>
+</details>
+</div>
+</main>
+</div>
+</div>
+<script src="data/data.js"></script>
+<script src="js/dash.js"></script>
+<script>
+window.SG = (function () {
+  const SG = {state: {pk: 'mine', filter: 'all', view: 'sg', p: {team: 'all', min: 0, sort: 'rating', dir: -1}}};
+  SG.SHORT = {'Chinggis Warriors': 'Chinggis'};
+  SG.TINY = {'Eternal Fire': 'EF', '100 Thieves': '100T', 'Chinggis Warriors': 'Chinggis', 'Lynn Vision': 'LVG', 'The MongolZ': 'MongolZ'};
+  SG.short = (t) => SG.SHORT[t] || t;
+  SG.tiny = (t) => SG.TINY[t] || t;
+  SG.motion = () => { try { return window.matchMedia('(prefers-reduced-motion: no-preference)').matches; } catch (e) { return false; } };
+  const seen = new WeakSet();
+  SG.first = (el) => { if (seen.has(el)) return false; seen.add(el); return SG.motion(); };
+  SG.ready = (ids) => ids.every((id) => { const d = dash.data(id); return d.status === 'ok' && Array.isArray(d.data) && d.data.length > 0; });
+  SG.failed = (ids) => ids.some((id) => { const s = dash.data(id).status; return s === 'error' || s === 'missing'; });
+  SG.wait = (el, ids) => {
+    if (!SG.failed(ids)) return;
+    el.classList.remove('dash-skeleton');
+    const p = document.createElement('p');
+    p.className = 'sg-err';
+    p.textContent = '这部分数据没有加载出来，请刷新页面再试。';
+    el.replaceChildren(p);
+  };
+  SG.fmt = (v, f) => {
+    if (v === null || v === undefined || v === '' || (typeof v === 'number' && !isFinite(v))) return '—';
+    if (typeof v !== 'number') return String(v);
+    if (f === 'pct') return Math.round(v) + '%';
+    if (f === 'dec2') return v.toFixed(2);
+    if (f === 'dec1') return v.toFixed(1);
+    if (f === 'signed') return (v > 0 ? '+' : '') + Math.round(v);
+    if (f === 'int') return String(Math.round(v));
+    return String(v);
+  };
+  SG.setNum = (el, v, f) => {
+    const txt = SG.fmt(v, f);
+    if (typeof v === 'number' && isFinite(v) && f && f !== 'text' && SG.first(el)) {
+      const t0 = performance.now(), dur = 800, round = f === 'int' || f === 'pct' || f === 'signed';
+      const step = (t) => {
+        const p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+        el.textContent = p < 1 ? SG.fmt(round ? Math.round(v * e) : v * e, f) : txt;
+        if (p < 1) requestAnimationFrame(step);
+      };
+      el.textContent = SG.fmt(0, f);
+      requestAnimationFrame(step);
+    } else {
+      el.textContent = txt;
+    }
+  };
+  SG.el = (tag, cls, text) => {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined && text !== null) e.textContent = text;
+    return e;
+  };
+  SG.mark = (e, src, field, where) => { e.dataset.source = src; if (field) e.dataset.field = field; if (where) e.dataset.where = where; return e; };
+  // team logos as majors.im shows them ([light, dark] when majors.im has a dark-theme version); others from bo3.gg
+  SG.LOGO = {
+    'NIP': ['img/2026-singapore/team_nip.webp', 'img/2026-singapore/team_nip-dark.webp'], 'PVISION': ['img/2026-singapore/team_pv.webp'],
+    'HEROIC': ['img/2026-singapore/team_hero.webp'], 'FaZe': ['img/2026-singapore/team_faze.webp', 'img/2026-singapore/team_faze-dark.webp'],
+    'Liquid': ['img/2026-singapore/team_liqu.webp', 'img/2026-singapore/team_liqu-dark.webp'], 'Eternal Fire': ['img/2026-singapore/team_ef.webp'],
+    '100 Thieves': ['img/2026-singapore/team_100t.webp', 'img/2026-singapore/team_100t-dark.webp'],
+    '9z': ['img/2026-singapore/team_9z.webp', 'img/2026-singapore/team_9z-dark.webp'], 'M80': ['img/2026-singapore/team_m80.webp'],
+    'DENDELE': ['img/2026-singapore/team_dend.webp'], 'Imperial': ['img/2026-singapore/team_impe.webp'],
+    'Wildcard': ['img/2026-singapore/team_wild.webp', 'img/2026-singapore/team_wild-dark.webp'],
+    'GOSH': ['img/2026-singapore/team_bcg.webp', 'img/2026-singapore/team_bcg.webp'], 'FlyQuest': ['img/2026-singapore/team_fly.webp'],
+    'Chinggis Warriors': ['img/2026-singapore/team_cw.webp'], 'Lynn Vision': ['img/2026-singapore/team_lvg.webp'],
+    'FUT': ['img/2026-singapore/team_fut.webp', 'img/2026-singapore/team_fut-dark.webp'], 'G2': ['img/2026-singapore/team_g2.webp', 'img/2026-singapore/team_g2-dark.webp'],
+    'The One': ['img/2026-singapore/team_1win.webp', 'img/2026-singapore/team_1win-dark.webp'], 'NAVI': ['img/2026-singapore/team_navi.webp', 'img/2026-singapore/team_navi-dark.webp'],
+    'MIBR': ['img/2026-singapore/team_mibr.webp', 'img/2026-singapore/team_mibr-dark.webp'], 'Nemiga': ['img/2026-singapore/team_nemi.webp'],
+    'Astralis': ['img/2026-singapore/team_astr.webp'], 'The MongolZ': ['img/2026-singapore/team_mong.webp'],
+    'MOUZ': ['img/2026-singapore/team_mouz.webp'], 'Vitality': ['img/2026-singapore/team_vita.webp', 'img/2026-singapore/team_vita-dark.webp'],
+    'FURIA': ['img/2026-singapore/team_furi.webp'], 'Aurora': ['img/2026-singapore/team_auro.webp'],
+    'Spirit': ['img/2026-singapore/team_spir.webp', 'img/2026-singapore/team_spir-dark.webp'], 'BB Team': ['img/2026-singapore/team_betb.webp'],
+    'Falcons': ['img/2026-singapore/team_falc.webp'], 'Legacy': ['img/2026-singapore/team_lega.webp'],
+    'B8': ['img/info/team_b8.webp'], 'BIG': ['img/info/team_big.webp'], 'fnatic': ['img/info/team_fnatic.webp'],
+    'GamerLegion': ['img/info/team_gamerlegion.webp'], 'HOTU': ['img/info/team_hotu.webp'], 'Luminosity': ['img/info/team_luminosity-cs-go.webp'],
+    'magic': ['img/info/team_magic-ru.webp'], 'TYLOO': ['img/info/team_tyloo-cs-go.webp']
+  };
+  SG.MAPIMG = {
+    'Ancient': 'img/2026-singapore/map_ancient.webp', 'Anubis': 'img/2026-singapore/map_anubis.webp', 'Cache': 'img/2026-singapore/map_cache.webp',
+    'Dust2': 'img/2026-singapore/map_dust2.webp', 'Inferno': 'img/2026-singapore/map_inferno.webp', 'Mirage': 'img/2026-singapore/map_mirage.webp',
+    'Nuke': 'img/2026-singapore/map_nuke.webp'
+  };
+  SG.SPRITE = {major: {url: 'img/2026-singapore/players_sprite.webp', rows: 10}, top: {url: 'img/info/top_players_sprite.webp', rows: 3}, cols: 12};
+  SG.DKBG = new Set(['B8', 'BIG', 'fnatic', 'GamerLegion', 'HOTU', 'Luminosity', 'magic', 'TYLOO']);
+  SG.logo = (team) => {
+    const src = SG.LOGO[team] || [];
+    const wrap = SG.el('span', 'sg-lg' + (src[1] ? ' has-dk' : '') + (SG.DKBG.has(team) ? ' dkbg' : ''));
+    src.slice(0, 2).forEach((u, i) => {
+      const img = document.createElement('img');
+      img.className = 'sg-ico ' + (i ? 'dk' : 'lt');
+      img.alt = i ? '' : team + ' 队标';
+      img.loading = 'lazy';
+      img.src = u;
+      wrap.appendChild(img);
+    });
+    if (!src.length) wrap.appendChild(SG.el('span', 'sg-ico'));
+    return wrap;
+  };
+  SG.rank = (r) => { const s = SG.el('span', 'rk' + (r ? '' : ' none'), r ? '#' + r : '—'); s.title = r ? 'HLTV 世界排名第 ' + r : '没有 HLTV 排名'; return s; };
+  SG.mapImg = (map) => {
+    const img = document.createElement('img');
+    img.className = 'sg-mapimg';
+    img.alt = map + ' 地图';
+    img.loading = 'lazy';
+    if (SG.MAPIMG[map]) img.src = SG.MAPIMG[map];
+    return img;
+  };
+  SG.mapChip = (text) => {
+    const name = String(text).split(' ')[0];
+    const c = SG.el('span', 'sg-mapchip');
+    c.append(SG.mapImg(name), SG.el('span', null, text));
+    return c;
+  };
+  SG.face = (p, which) => {
+    const f = SG.el('span', 'sg-face');
+    f.setAttribute('role', 'img');
+    f.setAttribute('aria-label', p.player + ' 照片');
+    if (p.face >= 0) {
+      const s = SG.SPRITE[which], cols = SG.SPRITE.cols, c = p.face % cols, r = Math.floor(p.face / cols);
+      f.style.backgroundImage = 'url(' + s.url + ')';
+      f.style.backgroundSize = (cols * 100) + '% ' + (s.rows * 100) + '%';
+      f.style.backgroundPosition = (cols > 1 ? 100 * c / (cols - 1) : 0) + '% ' + (s.rows > 1 ? 100 * r / (s.rows - 1) : 0) + '%';
+    }
+    return f;
+  };
+  SG.flag = (cc) => { if (!cc || cc.length !== 2) return ''; try { return String.fromCodePoint(...cc.toUpperCase().split('').map((c) => 127397 + c.charCodeAt(0))); } catch (e) { return cc; } };
+  SG.poolSort = (a, b) => (Number(b.split('-')[0]) - Number(a.split('-')[0])) || (Number(a.split('-')[1]) - Number(b.split('-')[1]));
+  return SG;
+})();
+</script>
+<script>
+dash.loader('sg_pickem', {description: '取出 singapore_2026.json 里第一阶段 10 个竞猜和最终战绩的数组', fn: ({answer}) => answer.pickem});
+dash.loader('sg_s1maps', {description: '取出 singapore_2026.json 里第一阶段 16 支战队在每张图上的胜负数组', fn: ({answer}) => answer.stage1_maps});
+dash.loader('sg_teams', {description: '取出 singapore_2026.json 里第一阶段 16 支战队的数组', fn: ({answer}) => answer.teams});
+dash.loader('sg_matches', {description: '取出 singapore_2026.json 里第一阶段 33 场比赛的数组', fn: ({answer}) => answer.matches});
+dash.loader('sg_maps', {description: '取出 singapore_2026.json 里第一阶段逐图结果的数组', fn: ({answer}) => answer.maps});
+dash.loader('sg_players', {description: '取出 singapore_2026.json 里新加坡 Major 全部出场选手的数组', fn: ({answer}) => answer.players});
+dash.loader('sg_team_maps', {description: '取出 singapore_2026.json 里 32 支战队近三个月的地图战绩数组', fn: ({answer}) => answer.team_maps});
+dash.loader('info_hltv', {description: '取出 info.json 里 HLTV 世界排名的数组', fn: ({answer}) => answer.hltv_teams});
+dash.loader('info_top', {description: '取出 info.json 里 HLTV 年度 Top 20 和荣誉提名选手的数组', fn: ({answer}) => answer.top_players});
+dash.loader('info_teams', {description: '取出 info.json 里本届 Major 32 支战队的数组', fn: ({answer}) => answer.major_teams});
+
+dash.calc('c_pick', {
+  inputs: ['sg_pickem'],
+  title: '第一阶段竞猜对了几个',
+  description: '10 个竞猜里猜对的数量和猜对的战队',
+  fn: (picks) => [{correct: picks.filter((p) => p.correct === 1).length, total: picks.length,
+    short: Math.max(0, 5 - picks.filter((p) => p.correct === 1).length),
+    right_names: picks.filter((p) => p.correct === 1).map((p) => p.team).join('、') || '无'}]
+});
+dash.calc('c_kpi', {
+  inputs: ['sg_matches', 'sg_teams', 'sg_maps', 'sg_players', 'sg_team_maps'],
+  title: 'Stage1 核心数字',
+  description: '按 HLTV 排名算的爆冷数；BO1 里赛前地图战绩更好的一方的胜率；BO3 里赛前三个月地图胜率更高的一方的胜场；赛前地图胜率前四的晋级数',
+  fn: (matches, teams, maps, players, teamMaps) => {
+    const pct = (a, b) => Math.round(100 * a / (b || 1));
+    const T = {};
+    teams.forEach((t) => { T[t.team] = t; });
+    const bo1 = maps.filter((m) => m.bo === 1);
+    const fav = bo1.filter((m) => m.form_fav);
+    const bo3 = matches.filter((m) => m.format === 'BO3');
+    const up = matches.filter((m) => m.upset === 1).length;
+    const top4 = teams.slice().sort((a, b) => b.pre_pct - a.pre_pct).slice(0, 4);
+    const favW = fav.filter((m) => m.form_fav === m.map_winner).length;
+    const rankW1 = bo1.filter((m) => m.upset !== 1).length;
+    return [{
+      matches_n: matches.length, maps_n: maps.length, upset_n: up, upset_pct: pct(up, matches.length),
+      r1_upsets: matches.filter((m) => m.round === 1 && m.upset === 1).length, rank_w: matches.length - up,
+      bo1_form_n: fav.length, bo1_form_w: favW, bo1_form_pct: pct(favW, fav.length), bo1_rank_w: rankW1, bo1_rank_pct: pct(rankW1, bo1.length),
+      bo3_n: bo3.length, bo3_form_w: bo3.filter((m) => T[m.winner].pre_pct > T[m.loser].pre_pct).length,
+      bo3_rank_w: bo3.filter((m) => m.upset !== 1).length,
+      top4_adv: top4.filter((t) => t.advanced === 1).length, top4_names: top4.map((t) => t.team).join('、'),
+      players_n: players.length, teams_n: teamMaps.length
+    }];
+  }
+});
+</script>
+<script>
+(function () {
+  const SG = window.SG;
+
+  dash.draw('kv', (el) => {
+    const src = el.dataset.source;
+    const d = dash.data(src);
+    if (d.status !== 'ok' || !Array.isArray(d.data) || !d.data.length) {
+      if (SG.failed([src])) { el.classList.remove('dash-skeleton'); el.textContent = '—'; }
+      return;
+    }
+    let row;
+    if (el.dataset.where) {
+      const w = el.dataset.where, i = w.indexOf('=');
+      const key = decodeURIComponent(w.slice(0, i)), val = decodeURIComponent(w.slice(i + 1));
+      row = d.data.find((r) => String(r[key]) === val);
+    } else {
+      row = d.data[+(el.dataset.row || 0)];
+    }
+    el.classList.remove('dash-skeleton');
+    SG.setNum(el, row ? row[el.dataset.field] : null, el.dataset.fmt || 'text');
+  });
+
+  dash.draw('standings', (el) => {
+    if (!SG.ready(['sg_teams'])) { SG.wait(el, ['sg_teams']); return; }
+    el.classList.remove('dash-skeleton');
+    const teams = dash.data('sg_teams').data;
+    const rows = [['3-0', '晋级', 'up'], ['3-1', '晋级', 'up'], ['3-2', '晋级', 'up'], ['2-3', '淘汰', 'down'], ['1-3', '淘汰', 'down'], ['0-3', '淘汰', 'down']];
+    const out = [];
+    rows.forEach((r, i) => {
+      if (i === 3) out.push(SG.el('div', 'sg-divider'));
+      const row = SG.el('div', 'sg-srow ' + r[2]);
+      const lab = SG.el('div', 'sg-slab', r[0]);
+      lab.appendChild(SG.el('small', null, r[1]));
+      const chips = SG.el('div', 'sg-chips');
+      teams.filter((t) => t.record === r[0]).sort((a, b) => a.hltv_rank - b.hltv_rank).forEach((t) => {
+        const c = SG.mark(SG.el('span', 'sg-tchip'), 'sg_teams', 'record', 'team=' + t.team);
+        c.append(SG.rank(t.hltv_rank), SG.logo(t.team), SG.el('b', null, t.team));
+        chips.appendChild(c);
+      });
+      row.append(lab, chips);
+      out.push(row);
+    });
+    el.replaceChildren(...out);
+  });
+
+  function tile(m) {
+    const card = SG.el('div', 'sw-m' + (m.upset ? ' up' : ''));
+    const sc = String(m.series).split('-');
+    [[m.team_a, m.rank_a, sc[0]], [m.team_b, m.rank_b, sc[1]]].forEach((q) => {
+      const row = SG.el('div', 'sw-t ' + (q[0] === m.winner ? 'w' : 'l'));
+      const nm = SG.el('span', 'nm', SG.tiny(q[0]));
+      nm.title = q[0];
+      row.append(SG.rank(q[1]), SG.logo(q[0]), nm, SG.el('b', 'sc', q[2]));
+      card.appendChild(row);
+    });
+    if (m.upset) card.appendChild(SG.el('span', 'sw-up', '爆冷'));
+    card.title = m.team_a + ' ' + m.series + ' ' + m.team_b + ' · ' + m.maps;
+    return card;
+  }
+  function decided(kind, rec, teams) {
+    const list = teams.filter((t) => t.record === rec).sort((a, b) => a.hltv_rank - b.hltv_rank);
+    const box = SG.el('div', 'sw-box ' + kind);
+    const bh = SG.el('div', 'bh', kind === 'adv' ? '本轮晋级' : '本轮淘汰');
+    bh.appendChild(SG.el('b', null, rec));
+    const bt = SG.el('div', 'bt');
+    list.forEach((t) => {
+      const s = SG.mark(SG.el('span'), 'sg_teams', 'record', 'team=' + t.team);
+      s.append(SG.rank(t.hltv_rank), SG.logo(t.team), SG.el('i', null, t.team));
+      bt.appendChild(s);
+    });
+    box.append(bh, bt);
+    return box;
+  }
+  dash.draw('swiss', (el) => {
+    if (!SG.ready(['sg_matches', 'sg_teams'])) { SG.wait(el, ['sg_matches', 'sg_teams']); return; }
+    el.classList.remove('dash-skeleton');
+    const ms = dash.data('sg_matches').data, teams = dash.data('sg_teams').data;
+    const cols = [];
+    for (let c = 1; c <= 5; c++) {
+      const col = SG.el('div', 'sw-col');
+      const rm = ms.filter((m) => m.round === c);
+      const head = SG.el('div', 'sw-h', '第 ' + c + ' 轮');
+      if (rm.length) head.appendChild(SG.el('small', null, String(rm[0].date).slice(5).replace('-', '/') + ' · ' + Array.from(new Set(rm.map((m) => m.format))).sort().join('/')));
+      col.appendChild(head);
+      Array.from(new Set(rm.map((m) => m.pool))).sort(SG.poolSort).forEach((p) => {
+        const wl = String(p).split('-').map(Number);
+        const lab = SG.el('div', 'sw-pool');
+        lab.appendChild(SG.el('b', null, p));
+        lab.append(wl[0] === 2 && wl[1] === 2 ? ' · 胜者晋级，败者淘汰' : wl[0] === 2 ? ' · 胜者晋级' : wl[1] === 2 ? ' · 败者淘汰' : '');
+        const list = SG.el('div', 'sw-list');
+        rm.filter((m) => m.pool === p).forEach((m) => list.appendChild(tile(m)));
+        col.append(lab, list);
+      });
+      if (c >= 3) col.append(decided('adv', '3-' + (c - 3), teams), decided('out', (c - 3) + '-3', teams));
+      cols.push(col);
+    }
+    el.replaceChildren(...cols);
+  });
+
+  dash.draw('bracket', (el) => {
+    if (!SG.ready(['sg_matches'])) { SG.wait(el, ['sg_matches']); return; }
+    el.classList.remove('dash-skeleton');
+    const ms = dash.data('sg_matches').data;
+    const grid = SG.el('div', 'sg-bracket');
+    [1, 2, 3, 4, 5].forEach((r) => {
+      const rm = ms.filter((m) => m.round === r);
+      if (!rm.length) return;
+      const col = SG.el('div', 'sg-col');
+      const fm = Array.from(new Set(rm.map((m) => m.format))).sort().join(' / ');
+      col.appendChild(SG.el('h4', null, '第 ' + r + ' 轮 · ' + String(rm[0].date).slice(5).replace('-', '/') + ' · ' + fm));
+      Array.from(new Set(rm.map((m) => m.pool))).sort(SG.poolSort).forEach((p) => {
+        const pg = SG.el('div', 'sg-pool');
+        const wl = String(p).split('-').map(Number);
+        const stake = wl[0] === 2 && wl[1] === 2 ? '胜者晋级 · 败者淘汰' : wl[0] === 2 ? '胜者晋级' : wl[1] === 2 ? '败者淘汰' : '';
+        const pl = SG.el('div', 'sg-pool-l');
+        pl.append(SG.el('b', null, p), ' 组');
+        if (stake) pl.appendChild(SG.el('span', 'sg-stake', '· ' + stake));
+        pg.appendChild(pl);
+        rm.filter((m) => m.pool === p).forEach((m) => {
+          const card = SG.el('div', 'sg-m' + (m.upset ? ' up' : ''));
+          const sc = String(m.series).split('-');
+          [[m.team_a, m.rank_a, sc[0]], [m.team_b, m.rank_b, sc[1]]].forEach((q) => {
+            const row = SG.el('div', 'sg-mt ' + (q[0] === m.winner ? 'w' : 'l'));
+            row.append(SG.rank(q[1]), SG.logo(q[0]), SG.el('span', 'nm', SG.short(q[0])), SG.el('span', 'sc', q[2]));
+            card.appendChild(row);
+          });
+          const mm = SG.el('div', 'sg-mm');
+          const chips = SG.mark(SG.el('span', 'sg-mapchips'), 'sg_matches', 'maps', 'id=' + m.id);
+          String(m.maps).split(' · ').forEach((part) => chips.appendChild(SG.mapChip(part)));
+          mm.appendChild(chips);
+          if (m.upset) mm.appendChild(SG.el('span', 'sg-upb', '爆冷'));
+          card.appendChild(mm);
+          pg.appendChild(card);
+        });
+        col.appendChild(pg);
+      });
+      grid.appendChild(col);
+    });
+    el.replaceChildren(grid);
+  });
+
+  SG.MAPS = ['Ancient', 'Anubis', 'Cache', 'Dust2', 'Inferno', 'Mirage', 'Nuke'];
+  SG.tint = (p) => p >= 65 ? 'color-mix(in srgb, var(--win) 55%, transparent)' : p >= 55 ? 'color-mix(in srgb, var(--win) 24%, transparent)'
+    : p >= 45 ? 'color-mix(in srgb, var(--mut) 14%, transparent)' : p >= 35 ? 'color-mix(in srgb, var(--loss) 22%, transparent)' : 'color-mix(in srgb, var(--loss) 50%, transparent)';
+  SG.mapHead = (labelFirst, sortable, state, redraw) => {
+    const head = SG.el('tr');
+    const cell = (key, label, img) => {
+      const th = SG.el('th', key === 'team' ? null : 'c');
+      if (!sortable) { if (img) th.appendChild(SG.mapImg(img)); th.append(label); return th; }
+      const b = SG.el('button', 'sg-thb' + (state.key === key ? ' on' + (state.dir > 0 && key !== 'team' ? ' asc' : '') : ''));
+      b.type = 'button';
+      if (img) b.appendChild(SG.mapImg(img));
+      b.append(label);
+      b.title = key === 'team' ? '按 HLTV 排名排序' : '按' + label + '胜率排序';
+      b.addEventListener('click', () => { if (state.key === key) state.dir = -state.dir; else { state.key = key; state.dir = key === 'team' ? 1 : -1; } redraw(); });
+      th.appendChild(b);
+      return th;
+    };
+    head.appendChild(cell('team', labelFirst));
+    SG.MAPS.forEach((m) => head.appendChild(cell(m, m, m)));
+    head.appendChild(cell('all', '全部'));
+    return head;
+  };
+  dash.draw('mapheat', (el) => {
+    if (!SG.ready(['sg_team_maps'])) { SG.wait(el, ['sg_team_maps']); return; }
+    el.classList.remove('dash-skeleton');
+    const st = SG.state.ms || (SG.state.ms = {key: 'team', dir: 1});
+    const pct = (r, m) => { const n = r[m + '_w'] + r[m + '_l']; return n ? r[m + '_w'] / n : -1; };
+    const rows = dash.data('sg_team_maps').data.slice().sort((a, b) => {
+      if (st.key === 'team') return st.dir * (a.hltv_rank - b.hltv_rank);
+      return st.dir * (pct(a, st.key) - pct(b, st.key)) || (a.hltv_rank - b.hltv_rank);
+    });
+    const table = SG.el('table', 'sg-tbl sg-heat');
+    const thead = SG.el('thead'); thead.appendChild(SG.mapHead('战队', true, st, () => dash.draw('mapheat')));
+    const tbody = SG.el('tbody');
+    rows.forEach((r) => {
+      const W = 'team=' + r.team;
+      const tr = SG.el('tr');
+      const name = SG.el('td', 'tm');
+      const box = SG.el('span', 'sg-tmc');
+      const txt = SG.el('span', null, r.team);
+      txt.appendChild(SG.el('small', null, '近三个月 ' + r.matches_n + ' 场 · ' + r.region));
+      box.append(SG.rank(r.hltv_rank), SG.logo(r.team), txt);
+      name.appendChild(box);
+      tr.appendChild(name);
+      SG.MAPS.concat(['all']).forEach((m) => {
+        const w = r[m + '_w'], l = r[m + '_l'], n = w + l;
+        if (!n) { tr.appendChild(SG.el('td', 'c none', '—')); return; }
+        const p = Math.round(100 * w / n);
+        const td = SG.el('td', 'c' + (n < 3 ? ' few' : ''));
+        td.append(SG.mark(SG.el('b', null, w + '-' + l), 'sg_team_maps', m + '_w', W), SG.el('small', null, p + '%'));
+        if (n >= 3) td.style.background = SG.tint(p);
+        tr.appendChild(td);
+      });
+      tbody.appendChild(tr);
+    });
+    table.append(thead, tbody);
+    el.replaceChildren(table);
+  });
+
+  dash.draw('s1maps', (el) => {
+    if (!SG.ready(['sg_s1maps'])) { SG.wait(el, ['sg_s1maps']); return; }
+    el.classList.remove('dash-skeleton');
+    const rows = dash.data('sg_s1maps').data.slice().sort((a, b) => (a.order - b.order) || (a.hltv_rank - b.hltv_rank));
+    const table = SG.el('table', 'sg-tbl sg-heat');
+    const thead = SG.el('thead'); thead.appendChild(SG.mapHead('战队', false));
+    const tbody = SG.el('tbody');
+    rows.forEach((r) => {
+      const W = 'team=' + r.team;
+      const tr = SG.el('tr');
+      const name = SG.el('td', 'tm');
+      const box = SG.el('span', 'sg-tmc');
+      const txt = SG.el('span', null, r.team);
+      const sub = SG.el('small');
+      sub.append('Stage1 ', SG.mark(SG.el('b', null, r.record), 'sg_s1maps', 'record', W), ' · 回合差 ' + SG.fmt(r.round_diff, 'signed'));
+      txt.appendChild(sub);
+      box.append(SG.rank(r.hltv_rank), SG.logo(r.team), txt);
+      name.appendChild(box);
+      tr.appendChild(name);
+      SG.MAPS.concat(['all']).forEach((m) => {
+        const w = r[m + '_w'], l = r[m + '_l'], n = w + l;
+        if (!n) { tr.appendChild(SG.el('td', 'c none', '—')); return; }
+        const td = SG.el('td', 'c');
+        td.appendChild(SG.mark(SG.el('b', null, w + '-' + l), 'sg_s1maps', m + '_w', W));
+        if (m === 'all') td.appendChild(SG.el('small', null, Math.round(100 * w / n) + '%'));
+        td.style.background = !l ? 'color-mix(in srgb, var(--win) 55%, transparent)' : !w ? 'color-mix(in srgb, var(--loss) 50%, transparent)' : 'color-mix(in srgb, var(--mut) 14%, transparent)';
+        tr.appendChild(td);
+      });
+      tbody.appendChild(tr);
+    });
+    table.append(thead, tbody);
+    el.replaceChildren(table);
+  });
+
+  SG.pRows = () => {
+    const st = SG.state.p;
+    const rows = dash.data('sg_players').data.filter((p) => (st.team === 'all' || p.team === st.team) && p.maps >= st.min);
+    const k = st.sort, d = st.dir;
+    return rows.sort((a, b) => (d * (a[k] - b[k])) || (b.rating - a.rating) || (b.adr - a.adr) || a.player.localeCompare(b.player));
+  };
+  dash.draw('pcount', (el) => {
+    if (!SG.ready(['sg_players'])) { SG.wait(el, ['sg_players']); return; }
+    el.classList.remove('dash-skeleton');
+    const n = SG.pRows().length, all = dash.data('sg_players').data.length;
+    el.replaceChildren('显示 ', SG.el('b', null, String(n)), n === all ? ' 名选手' : ' / ' + all + ' 名选手');
+  });
+  dash.draw('ptable', (tb) => {
+    if (!SG.ready(['sg_players'])) { SG.wait(tb, ['sg_players']); return; }
+    tb.classList.remove('dash-skeleton');
+    const rows = SG.pRows();
+    const max = Math.max.apply(null, dash.data('sg_players').data.map((p) => p.rating));
+    const num = (v, f, cls) => SG.el('td', 'n' + (cls ? ' ' + cls : ''), SG.fmt(v, f));
+    tb.replaceChildren(...rows.map((p, i) => {
+      const tr = SG.el('tr');
+      tr.dataset.key = p.id;
+      const ix = SG.el('td', 'ix', String(i + 1));
+      const pl = SG.el('td', 'pl');
+      const cell = SG.el('span', 'sg-pcell');
+      const nm = SG.el('b', null, p.player);
+      if (p.real_name) nm.title = p.real_name;
+      cell.append(SG.face(p, 'major'), nm);
+      pl.appendChild(cell);
+      const tm = SG.el('td');
+      const tmc = SG.el('span', 'sg-tmc');
+      tmc.append(SG.logo(p.team), SG.el('span', null, p.team));
+      tm.appendChild(tmc);
+      const stg = SG.el('td');
+      String(p.stages).split(' + ').forEach((s) => stg.appendChild(SG.el('span', 'sg-stg', s === '第一阶段' ? 'S1' : s === '第二阶段' ? 'S2' : s === '第三阶段' ? 'S3' : '淘汰赛')));
+      const rt = SG.el('td', 'n rt' + (p.rating >= 1.1 ? ' hi' : p.rating < 0.9 ? ' lo' : ''));
+      const bar = SG.el('span', 'sg-sbar');
+      bar.style.width = Math.max(4, Math.round(40 * p.rating / max)) + 'px';
+      rt.append(bar, SG.el('b', null, p.rating.toFixed(2)));
+      tr.append(ix, pl, tm, stg, num(p.maps, 'int', p.maps < 3 ? 'few' : ''), rt, num(p.kda, 'dec2'), num(p.kd, 'dec2'),
+        num(p.adr, 'dec1'), SG.el('td', 'n', p.kast.toFixed(1) + '%'), SG.el('td', 'n', p.hs_pct.toFixed(1) + '%'), num(p.opening_diff, 'signed'));
+      return tr;
+    }));
+  });
+
+  function card(t, ms) {
+    const W = 'team=' + t.team;
+    const c = SG.el('article', 'sg-card sg-tc');
+    const h = SG.el('div', 'sg-tc-h');
+    const nm = SG.el('b', null, t.team);
+    if (t.alias) nm.appendChild(SG.el('span', 'sg-alias', ' 也称 ' + t.alias));
+    h.append(SG.rank(t.hltv_rank), SG.logo(t.team), nm);
+    c.appendChild(h);
+    const st = SG.el('div');
+    st.appendChild(SG.mark(SG.el('span', 'sg-pill ' + (t.advanced ? 'ok' : 'bad'), (t.advanced ? '晋级 ' : '淘汰 ') + t.record), 'sg_teams', 'record', W));
+    c.appendChild(st);
+    const dl = SG.el('dl', 'sg-kv');
+    const add = (k, node) => { dl.append(SG.el('dt', null, k)); const dd = SG.el('dd'); dd.append(...node); dl.append(dd); };
+    add('HLTV 排名', ['第 ', SG.mark(SG.el('span', null, String(t.hltv_rank)), 'sg_teams', 'hltv_rank', W), ' · Valve 第 ',
+      SG.mark(SG.el('span', null, String(t.vrs_rank)), 'sg_teams', 'vrs_rank', W), ' · ' + t.region]);
+    add('赛前地图', [SG.mark(SG.el('span', null, t.pre_pct + '%'), 'sg_teams', 'pre_pct', W), '（' + t.pre_w + '-' + t.pre_l + '）']);
+    add('赛前最强', [SG.mapImg(String(t.best_map).split(' ')[0]), SG.mark(SG.el('span', null, t.best_map), 'sg_teams', 'best_map', W)]);
+    add('赛前最弱', [SG.mapImg(String(t.worst_map).split(' ')[0]), SG.mark(SG.el('span', null, t.worst_map), 'sg_teams', 'worst_map', W)]);
+    add('本阶段最佳', [SG.mark(SG.el('span', null, t.star), 'sg_teams', 'star', W), ' ', SG.mark(SG.el('span', null, Number(t.star_rating).toFixed(2)), 'sg_teams', 'star_rating', W)]);
+    if (t.s2_record) add('第二阶段', ['目前 ', SG.mark(SG.el('span', null, t.s2_record), 'sg_teams', 's2_record', W)]);
+    c.appendChild(dl);
+    const ml = SG.mark(SG.el('div', 'sg-mlist'), 'sg_teams', 'map_list', W);
+    String(t.map_list).split(' · ').forEach((part) => ml.appendChild(SG.mapChip(part)));
+    c.appendChild(ml);
+    const path = SG.el('div', 'sg-path');
+    ms.filter((m) => m.team_a === t.team || m.team_b === t.team).sort((a, b) => a.round - b.round).forEach((m) => {
+      const won = m.winner === t.team, opp = m.team_a === t.team ? m.team_b : m.team_a;
+      const sc = String(m.series).split('-');
+      const mine = m.team_a === t.team ? sc[0] + '-' + sc[1] : sc[1] + '-' + sc[0];
+      path.appendChild(SG.el('span', 'sg-pc ' + (won ? 'w' : 'l'), '第' + m.round + '轮' + (won ? ' 胜 ' : ' 负 ') + SG.tiny(opp) + ' ' + mine));
+    });
+    c.appendChild(path);
+    c.appendChild(SG.mark(SG.el('p', null, t.note), 'sg_teams', 'note', W));
+    return c;
+  }
+  dash.draw('cards', (el) => {
+    if (!SG.ready(['sg_teams', 'sg_matches'])) { SG.wait(el, ['sg_teams', 'sg_matches']); return; }
+    el.classList.remove('dash-skeleton');
+    const teams = dash.data('sg_teams').data, ms = dash.data('sg_matches').data, f = SG.state.filter;
+    const list = teams.filter((t) => f === 'all' || (f === 'adv' ? t.advanced === 1 : t.advanced !== 1)).sort((a, b) => (a.order - b.order) || (a.hltv_rank - b.hltv_rank));
+    el.replaceChildren(...list.map((t) => card(t, ms)));
+  });
+
+  dash.draw('pkbar', (el) => {
+    if (!SG.ready(['sg_pickem'])) { SG.wait(el, ['sg_pickem']); return; }
+    el.classList.remove('dash-skeleton');
+    const picks = dash.data('sg_pickem').data.slice().sort((a, b) => b.correct - a.correct || a.id - b.id);
+    const segs = SG.el('div', 'pkx-segs');
+    picks.forEach((p, i) => {
+      const s = SG.mark(SG.el('span', 'pkx-seg ' + (p.correct ? 'ok' : 'bad')), 'sg_pickem', 'correct', 'id=' + p.id);
+      s.title = p.slot + ' · ' + p.team + ' · 实际 ' + p.actual;
+      if (i === 4) s.classList.add('line');
+      segs.appendChild(s);
+    });
+    const lab = SG.el('div', 'pkx-segl');
+    lab.append(SG.el('span', null, '0'), SG.el('span', 'mid', '挑战线：5 个'), SG.el('span', null, '10'));
+    el.replaceChildren(segs, lab);
+  });
+
+  dash.draw('pickem', (el) => {
+    const ids = ['sg_pickem', 'sg_teams'];
+    if (!SG.ready(ids)) { SG.wait(el, ids); return; }
+    el.classList.remove('dash-skeleton');
+    const picks = dash.data('sg_pickem').data, teams = dash.data('sg_teams').data;
+    const slots = [['3-0', '3-0', '3 胜 0 负', ['3-0'], 'g'], ['晋级', '晋级', '3-1 或 3-2', ['3-1', '3-2'], 't'], ['0-3', '0-3', '0 胜 3 负', ['0-3'], 'r']];
+    const token = (team, cls, line, src, field, where) => {
+      const t = SG.el('div', 'pkx-tok ' + cls);
+      const c = SG.el('span', 'pkx-c');
+      c.appendChild(SG.logo(team));
+      if (cls === 'ok' || cls === 'bad' || cls === 'hit') c.appendChild(SG.el('i', 'pkx-b', cls === 'bad' ? '✗' : '✓'));
+      t.append(c, SG.mark(SG.el('b', null, SG.tiny(team)), src, field, where), SG.el('small', null, line));
+      t.title = team;
+      return t;
+    };
+    el.replaceChildren(...slots.map(([slot, big, sub, recs, tone]) => {
+      const mine = picks.filter((p) => p.slot === slot);
+      const real = teams.filter((t) => recs.includes(t.record)).sort((a, b) => a.hltv_rank - b.hltv_rank);
+      const ok = mine.filter((p) => p.correct === 1).length;
+      const row = SG.el('div', 'pkx-row ' + tone);
+      const lab = SG.el('div', 'pkx-slot');
+      lab.append(SG.el('b', null, big), SG.el('small', null, sub));
+      const a = SG.el('div', 'pkx-tray mine');
+      a.appendChild(SG.el('span', 'pkx-tl', '我的竞猜'));
+      const at = SG.el('div', 'pkx-toks');
+      mine.forEach((p) => at.appendChild(token(p.team, p.correct ? 'ok' : 'bad', '实际 ' + p.actual, 'sg_pickem', 'team', 'id=' + p.id)));
+      a.appendChild(at);
+      const mid = SG.el('div', 'pkx-mid' + (ok ? ' some' : ''));
+      mid.append(SG.el('span', 'arr', '→'), SG.el('b', null, ok + '/' + mine.length), SG.el('small', null, '猜中'));
+      const r = SG.el('div', 'pkx-tray real');
+      r.appendChild(SG.el('span', 'pkx-tl', '最终结果'));
+      const rt = SG.el('div', 'pkx-toks');
+      real.forEach((t) => {
+        const hit = mine.some((p) => p.team === t.team);
+        rt.appendChild(token(t.team, hit ? 'hit' : 'plain', '#' + t.hltv_rank + (slot === '晋级' ? ' · ' + t.record : ''), 'sg_teams', 'record', 'team=' + t.team));
+      });
+      r.appendChild(rt);
+      row.append(lab, a, mid, r);
+      const why = SG.el('ul', 'pkx-why');
+      mine.filter((p) => !p.correct).forEach((p) => {
+        const li = SG.el('li');
+        li.append(SG.el('b', null, p.team + '：'), SG.mark(SG.el('span', null, p.why), 'sg_pickem', 'why', 'id=' + p.id));
+        why.appendChild(li);
+      });
+      if (why.children.length) row.appendChild(why);
+      return row;
+    }));
+  });
+
+  // ---- pinned info view ----
+  dash.draw('teams32', (el) => {
+    if (!SG.ready(['info_teams'])) { SG.wait(el, ['info_teams']); return; }
+    el.classList.remove('dash-skeleton');
+    const rows = dash.data('info_teams').data;
+    const table = SG.el('table', 'sg-tbl');
+    const head = SG.el('tr');
+    [['战队', ''], ['HLTV 积分', 'n'], ['Valve 排名', 'n'], ['地区', ''], ['战绩', '']].forEach(([t, c]) => head.appendChild(SG.el('th', c, t)));
+    const thead = SG.el('thead'); thead.appendChild(head);
+    const tbody = SG.el('tbody');
+    [[1, '第一阶段（16 支）'], [2, '第二阶段直邀（8 支）'], [3, '第三阶段直邀（8 支）']].forEach(([s, label]) => {
+      const gr = SG.el('tr', 'grp');
+      const gd = SG.el('td', null, label);
+      gd.colSpan = 5;
+      gr.appendChild(gd);
+      gr.style.cssText = '';
+      tbody.appendChild(gr);
+      rows.filter((r) => r.entry === s).sort((a, b) => a.hltv_rank - b.hltv_rank).forEach((r) => {
+        const W = 'team=' + r.team;
+        const tr = SG.el('tr');
+        const td = SG.el('td');
+        const box = SG.el('span', 'sg-tmc');
+        box.append(SG.rank(r.hltv_rank), SG.logo(r.team), SG.el('b', null, r.team));
+        td.appendChild(box);
+        const rec = [];
+        if (r.stage1) rec.push('S1 ' + r.stage1 + (r.stage2 ? '' : (['3-0', '3-1', '3-2'].includes(r.stage1) ? '' : ' 淘汰')));
+        if (r.stage2) rec.push('S2 目前 ' + r.stage2);
+        tr.append(td, SG.mark(SG.el('td', 'n', SG.fmt(r.hltv_points, 'int')), 'info_teams', 'hltv_points', W),
+          SG.mark(SG.el('td', 'n', '第 ' + r.vrs_rank), 'info_teams', 'vrs_rank', W), SG.el('td', 'mut', r.region || ''),
+          SG.el('td', rec.length ? '' : 'mut', rec.length ? rec.join(' · ') : '第三阶段出场'));
+        tbody.appendChild(tr);
+      });
+    });
+    table.className = 'sg-tbl sg-heat';
+    table.append(thead, tbody);
+    el.replaceChildren(table);
+  });
+
+  dash.draw('hltv', (el) => {
+    if (!SG.ready(['info_hltv'])) { SG.wait(el, ['info_hltv']); return; }
+    el.classList.remove('dash-skeleton');
+    const rows = dash.data('info_hltv').data;
+    const max = Math.max.apply(null, rows.map((r) => r.points || 0));
+    const line = (r) => {
+      const name = r.major_name || r.team;
+      const d = SG.mark(SG.el('div', 'sg-hr' + (r.major_name ? ' mj' : '')), 'info_hltv', 'points', 'rank=' + r.rank);
+      const nm = SG.el('span', 'nm', name);
+      if (r.major_name && r.major_name !== r.team) nm.appendChild(SG.el('small', null, r.team));
+      if (!r.major_name) nm.appendChild(SG.el('small', null, '未参加本届 Major'));
+      const bar = SG.el('span', 'bar');
+      const fill = SG.el('i');
+      fill.style.width = Math.max(1, Math.round(100 * (r.points || 0) / max)) + '%';
+      bar.appendChild(fill);
+      d.append(SG.rank(r.rank), SG.logo(name), nm, bar, SG.el('span', 'pts', r.points === null || r.points === undefined ? '—' : String(r.points)));
+      return d;
+    };
+    const top = rows.filter((r) => r.rank <= 30).map(line);
+    const rest = rows.filter((r) => r.rank > 30 && r.major_name);
+    const out = top;
+    if (rest.length) { out.push(SG.el('p', 'sg-hsub', '30 名以外的本届 Major 战队')); rest.forEach((r) => out.push(line(r))); }
+    el.replaceChildren(...out);
+  });
+
+  dash.draw('top', (el) => {
+    if (!SG.ready(['info_top'])) { SG.wait(el, ['info_top']); return; }
+    el.classList.remove('dash-skeleton');
+    const hm = el.dataset.part === 'hm';
+    const rows = dash.data('info_top').data.filter((p) => !!p.honorable === hm).sort((a, b) => a.rank - b.rank);
+    el.replaceChildren(...rows.map((p) => {
+      const c = SG.mark(SG.el('div', 'sg-tp' + (hm ? ' hm' : '')), 'info_top', 'player', 'rank=' + p.rank);
+      const sub = SG.el('small');
+      const team = p.major_team || p.team;
+      if (team) sub.append(SG.logo(team), team);
+      if (p.country) sub.append(' ' + SG.flag(p.country));
+      const nm = SG.el('b', null, p.player);
+      if (p.real_name) nm.title = p.real_name;
+      c.append(SG.face(p, 'top'), SG.el('span', 'n', '#' + p.rank), nm, sub);
+      return c;
+    }));
+  });
+
+})();
+</script>
+<script>
+(function () {
+  const SG = window.SG;
+  const KEY = 'cs2-major-library-v1';
+  const load = () => { try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } };
+  const prefs = load();
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(prefs)); } catch (e) { /* storage unavailable */ } };
+  const root = document.querySelector('.sg'), wrap = document.querySelector('.sgw');
+  const views = {sg: document.getElementById('sg-v-sg'), info: document.getElementById('sg-v-info')};
+  const groups = Array.from(document.querySelectorAll('.sg-grp[data-grp]'));
+  const heads = Array.from(document.querySelectorAll('.sg-li.gh[data-view]'));
+  const links = Array.from(document.querySelectorAll('.sg-nav[data-target]'));
+  const railBtn = document.querySelector('.sg-railbtn'), miniBtn = document.querySelector('.sg-mini');
+  const narrow = () => (wrap ? wrap.clientWidth : window.innerWidth) <= 640;
+
+  // sidebar: groups open like an accordion; the active view's group stays open
+  const openGroup = (g, on) => {
+    g.classList.toggle('is-open', on);
+    const h = g.querySelector('.sg-li.gh');
+    if (h) h.setAttribute('aria-expanded', on ? 'true' : 'false');
+  };
+  const setView = (v) => {
+    if (!views[v]) return;
+    SG.state.view = v;
+    Object.keys(views).forEach((k) => views[k].classList.toggle('is-off', k !== v));
+    heads.forEach((b) => { const on = b.dataset.view === v; b.classList.toggle('is-on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+    groups.forEach((g) => openGroup(g, g.dataset.grp === v));
+    links.forEach((a) => { if (a.dataset.view !== v) a.classList.remove('is-on'); });
+  };
+  // sections fold from their header
+  const secs = Array.from(document.querySelectorAll('.sg-sec[id]'));
+  prefs.folded = Array.isArray(prefs.folded) ? prefs.folded : [];
+  const fold = (sec, on, keep) => {
+    sec.classList.toggle('is-collapsed', on);
+    sec.querySelectorAll(':scope > .sg-hh .sg-fold, :scope > .sg-hero .sg-fold').forEach((b) => b.setAttribute('aria-expanded', on ? 'false' : 'true'));
+    const i = prefs.folded.indexOf(sec.id);
+    if (on && i < 0) prefs.folded.push(sec.id);
+    if (!on && i >= 0) prefs.folded.splice(i, 1);
+    if (!keep) save();
+  };
+  secs.forEach((sec) => {
+    if (prefs.folded.indexOf(sec.id) >= 0) fold(sec, true, true);
+    const hh = sec.querySelector(':scope > .sg-hh');
+    if (hh) hh.addEventListener('click', (ev) => { if (ev.target.closest('a')) return; fold(sec, !sec.classList.contains('is-collapsed')); });
+    const hb = sec.querySelector(':scope > .sg-hero .sg-fold');
+    if (hb) hb.addEventListener('click', (ev) => { ev.stopPropagation(); fold(sec, !sec.classList.contains('is-collapsed')); });
+  });
+  // the library: overlay on phones (展开), collapsible rail on wide screens (« button)
+  const setWide = (on) => { if (!root) return; root.classList.toggle('lib-wide', on); if (railBtn) railBtn.setAttribute('aria-expanded', on ? 'true' : 'false'); };
+  const setMini = (on) => { if (!root) return; root.classList.toggle('side-mini', on); prefs.mini = on; save(); };
+  if (prefs.mini && !narrow()) root.classList.add('side-mini');
+  if (miniBtn) miniBtn.addEventListener('click', () => setMini(true));
+  if (railBtn) railBtn.addEventListener('click', () => {
+    if (root.classList.contains('side-mini') && !narrow()) { setMini(false); return; }
+    setWide(!root.classList.contains('lib-wide'));
+  });
+  const mainEl = document.querySelector('.sg-main');
+  if (mainEl) mainEl.addEventListener('click', () => { if (root && root.classList.contains('lib-wide')) setWide(false); });
+  const go = (v, id, smooth) => {
+    setView(v);
+    const t = document.getElementById(id);
+    if (t && t.classList.contains('sg-sec') && t.classList.contains('is-collapsed')) fold(t, false);
+    if (t) t.scrollIntoView({behavior: smooth && SG.motion() ? 'smooth' : 'auto', block: 'start'});
+    try { dash.setLink(id); } catch (e) { /* optional */ }
+  };
+  heads.forEach((b) => b.addEventListener('click', (ev) => {
+    ev.preventDefault();
+    const g = b.closest('.sg-grp');
+    if (ev.target.closest('.chev') && g && !narrow() && !root.classList.contains('side-mini')) { openGroup(g, !g.classList.contains('is-open')); return; }
+    setWide(false);
+    go(b.dataset.view, b.dataset.target, true);
+  }));
+  links.concat(Array.from(document.querySelectorAll('.sg-jump[data-target]'))).forEach((a) => a.addEventListener('click', (ev) => {
+    ev.preventDefault();
+    ev.stopPropagation();
+    setWide(false);
+    go(a.dataset.view, a.dataset.target, true);
+  }));
+  // quick actions
+  document.querySelectorAll('.sg-acts [data-act]').forEach((b) => b.addEventListener('click', () => {
+    const v = views[SG.state.view || 'sg'];
+    const inView = secs.filter((s) => v && v.contains(s));
+    if (b.dataset.act === 'open') { inView.forEach((s) => fold(s, false, true)); save(); }
+    if (b.dataset.act === 'fold') { inView.forEach((s) => fold(s, true, true)); save(); }
+    if (b.dataset.act === 'top' && inView[0]) inView[0].scrollIntoView({behavior: SG.motion() ? 'smooth' : 'auto', block: 'start'});
+  }));
+  // highlight the section in view
+  const targets = links.map((a) => document.getElementById(a.dataset.target)).filter(Boolean);
+  if ('IntersectionObserver' in window && targets.length) {
+    const io = new IntersectionObserver((ents) => {
+      ents.forEach((en) => { if (en.isIntersecting) links.forEach((a) => a.classList.toggle('is-on', a.dataset.target === en.target.id && a.dataset.view === SG.state.view)); });
+    }, {root: document, rootMargin: '-30% 0px -60% 0px', threshold: 0});
+    targets.forEach((s) => io.observe(s));
+  }
+  const btns = Array.from(document.querySelectorAll('.sg-fbtn[data-filter]'));
+  btns.forEach((b) => b.addEventListener('click', () => {
+    SG.state.filter = b.dataset.filter;
+    btns.forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+    dash.draw('cards');
+  }));
+  const redrawPlayers = () => { dash.draw('ptable'); dash.draw('pcount'); };
+  const team = document.getElementById('sg-p-team'), min = document.getElementById('sg-p-min');
+  if (team) team.addEventListener('change', () => { SG.state.p.team = team.value; redrawPlayers(); });
+  if (min) min.addEventListener('change', () => { SG.state.p.min = Number(min.value) || 0; redrawPlayers(); });
+  const sorts = Array.from(document.querySelectorAll('.sg-sortb[data-sort]'));
+  sorts.forEach((b) => b.addEventListener('click', () => {
+    const k = b.dataset.sort, st = SG.state.p;
+    if (st.sort === k) st.dir = -st.dir; else { st.sort = k; st.dir = -1; }
+    sorts.forEach((x) => x.parentElement.setAttribute('aria-sort', x === b ? (st.dir < 0 ? 'descending' : 'ascending') : 'none'));
+    redrawPlayers();
+  }));
+  const h = (location.hash || '').slice(1);
+  if (/^in-/.test(h)) setTimeout(() => go('info', h, false), 300);
+  else if (/^sg-/.test(h)) setTimeout(() => go('sg', h, false), 300);
+})();
+</script>
+<script src="js/site.js"></script>
+<script>dash.start();</script>
+</div>
+</body>
+</html>
