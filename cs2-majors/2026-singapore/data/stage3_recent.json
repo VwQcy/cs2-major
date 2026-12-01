@@ -1,0 +1,2690 @@
+{
+ "MOUZ": {
+  "since": "2026-10-01",
+  "tiers": [
+   "s",
+   "a"
+  ],
+  "maps": 52,
+  "players": [
+   {
+    "player": "torzsi",
+    "maps": 52,
+    "rating": 1.13,
+    "adr": 69.4,
+    "kast": 76.6,
+    "hs_pct": 34.5,
+    "kd": 1.31,
+    "opening_diff": 46,
+    "opening_per_round": 0.149,
+    "clutches": 17,
+    "low_hs": true
+   },
+   {
+    "player": "Spinx",
+    "maps": 52,
+    "rating": 1.11,
+    "adr": 79.1,
+    "kast": 78.0,
+    "hs_pct": 56.6,
+    "kd": 1.23,
+    "opening_diff": 28,
+    "opening_per_round": 0.164,
+    "clutches": 12
+   },
+   {
+    "player": "PR",
+    "maps": 52,
+    "rating": 1.06,
+    "adr": 77.8,
+    "kast": 77.0,
+    "hs_pct": 49.0,
+    "kd": 1.15,
+    "opening_diff": 30,
+    "opening_per_round": 0.172,
+    "clutches": 9
+   },
+   {
+    "player": "xertioN",
+    "maps": 52,
+    "rating": 1.03,
+    "adr": 80.0,
+    "kast": 74.0,
+    "hs_pct": 50.4,
+    "kd": 1.04,
+    "opening_diff": -19,
+    "opening_per_round": 0.273,
+    "clutches": 13
+   },
+   {
+    "player": "xelex",
+    "maps": 52,
+    "rating": 0.99,
+    "adr": 72.1,
+    "kast": 75.0,
+    "hs_pct": 67.7,
+    "kd": 1.02,
+    "opening_diff": -14,
+    "opening_per_round": 0.238,
+    "clutches": 11
+   }
+  ],
+  "events": [
+   {
+    "event": "BLAST Rivals Fall 2026",
+    "tier": "s",
+    "start": "2026-11-11",
+    "results": [
+     "L G2 1-2",
+     "W FUT 2-1",
+     "W Vitality 2-0",
+     "L Spirit 0-2"
+    ],
+    "end": "2026-11-14"
+   },
+   {
+    "event": "Intel Extreme Masters Beijing 2026",
+    "tier": "s",
+    "start": "2026-11-02",
+    "results": [
+     "W TYLOO 2-0",
+     "W BB Team 2-0",
+     "W PVISION 2-0",
+     "W BB Team 2-0",
+     "W The MongolZ 3-0"
+    ],
+    "end": "2026-11-08"
+   },
+   {
+    "event": "PGL Masters Bucharest 2026",
+    "tier": "s",
+    "start": "2026-10-24",
+    "results": [
+     "L Liquid 1-2",
+     "W 9z 2-0",
+     "W The MongolZ 2-0",
+     "W Spirit 2-1",
+     "W Aurora 2-0",
+     "L FURIA 1-2",
+     "W Vitality 2-0"
+    ],
+    "end": "2026-10-31"
+   },
+   {
+    "event": "ESL Pro League Season 24",
+    "tier": "s",
+    "start": "2026-10-03",
+    "results": [
+     "W M80 2-0",
+     "W FURIA 2-0",
+     "W Spirit 2-0",
+     "W FURIA 2-0",
+     "W Spirit 2-1",
+     "L Vitality 0-3"
+    ],
+    "end": "2026-10-11"
+   },
+   {
+    "event": "StarLadder StarSeries Fall 2026",
+    "tier": "s",
+    "start": "2026-09-17",
+    "results": [
+     "L NRG 1-2",
+     "W NAVI 2-1",
+     "L FURIA 1-2"
+    ],
+    "end": "2026-09-19"
+   },
+   {
+    "event": "BLAST Open Fall 2026",
+    "tier": "s",
+    "start": "2026-08-27",
+    "results": [
+     "W 9z 2-0",
+     "W Inner Circle 2-0",
+     "W Falcons 2-1",
+     "W Vitality 2-0",
+     "L Spirit 1-3"
+    ],
+    "end": "2026-09-06"
+   },
+   {
+    "event": "Esports World Cup 2026",
+    "tier": "s",
+    "start": "2026-08-16",
+    "results": [
+     "W PVISION 2-0",
+     "W GamerLegion 2-1",
+     "L FUT 0-2"
+    ],
+    "end": "2026-08-21"
+   }
+  ]
+ },
+ "Vitality": {
+  "since": "2026-10-01",
+  "tiers": [
+   "s",
+   "a"
+  ],
+  "maps": 39,
+  "players": [
+   {
+    "player": "ZywOo",
+    "maps": 39,
+    "rating": 1.21,
+    "adr": 79.8,
+    "kast": 76.7,
+    "hs_pct": 41.2,
+    "kd": 1.33,
+    "opening_diff": 45,
+    "opening_per_round": 0.208,
+    "clutches": 8,
+    "low_hs": true
+   },
+   {
+    "player": "ropz",
+    "maps": 39,
+    "rating": 1.13,
+    "adr": 73.6,
+    "kast": 76.9,
+    "hs_pct": 52.2,
+    "kd": 1.29,
+    "opening_diff": 19,
+    "opening_per_round": 0.158,
+    "clutches": 13
+   },
+   {
+    "player": "flameZ",
+    "maps": 39,
+    "rating": 1.06,
+    "adr": 78.8,
+    "kast": 74.2,
+    "hs_pct": 49.8,
+    "kd": 1.08,
+    "opening_diff": 4,
+    "opening_per_round": 0.288,
+    "clutches": 5
+   },
+   {
+    "player": "mezii",
+    "maps": 39,
+    "rating": 0.97,
+    "adr": 69.3,
+    "kast": 74.2,
+    "hs_pct": 57.7,
+    "kd": 1.0,
+    "opening_diff": -5,
+    "opening_per_round": 0.153,
+    "clutches": 9
+   },
+   {
+    "player": "jL",
+    "maps": 16,
+    "rating": 0.89,
+    "adr": 61.5,
+    "kast": 74.8,
+    "hs_pct": 56.7,
+    "kd": 0.89,
+    "opening_diff": -2,
+    "opening_per_round": 0.14,
+    "clutches": 6
+   },
+   {
+    "player": "apEX",
+    "maps": 23,
+    "rating": 0.77,
+    "adr": 60.9,
+    "kast": 70.6,
+    "hs_pct": 54.3,
+    "kd": 0.73,
+    "opening_diff": -23,
+    "opening_per_round": 0.196,
+    "clutches": 4
+   }
+  ],
+  "events": [
+   {
+    "event": "BLAST Rivals Fall 2026",
+    "tier": "s",
+    "start": "2026-11-11",
+    "results": [
+     "W Falcons 2-0",
+     "L FURIA 1-2",
+     "L MOUZ 0-2"
+    ],
+    "end": "2026-11-13"
+   },
+   {
+    "event": "PGL Masters Bucharest 2026",
+    "tier": "s",
+    "start": "2026-10-24",
+    "results": [
+     "W 9z 2-0",
+     "W The MongolZ 2-0",
+     "L FUT 1-2",
+     "W NAVI 2-0",
+     "W NAVI 2-1",
+     "L Nemiga 0-2",
+     "L MOUZ 0-2"
+    ],
+    "end": "2026-10-31"
+   },
+   {
+    "event": "ESL Pro League Season 24",
+    "tier": "s",
+    "start": "2026-10-03",
+    "results": [
+     "W The One 2-0",
+     "W NAVI 2-1",
+     "W Falcons 2-1",
+     "W PVISION 2-0",
+     "W Aurora 2-1",
+     "W MOUZ 3-0"
+    ],
+    "end": "2026-10-11"
+   },
+   {
+    "event": "StarLadder StarSeries Fall 2026",
+    "tier": "s",
+    "start": "2026-09-17",
+    "results": [
+     "W magic 2-0",
+     "W FURIA 2-0",
+     "L Aurora 1-2",
+     "W FURIA 2-0",
+     "W Aurora 3-1"
+    ],
+    "end": "2026-09-20"
+   },
+   {
+    "event": "BLAST Open Fall 2026",
+    "tier": "s",
+    "start": "2026-08-27",
+    "results": [
+     "L Inner Circle 0-2",
+     "W 9z 2-0",
+     "W Legacy 2-1",
+     "W FUT 2-0",
+     "W FURIA 2-1",
+     "L MOUZ 0-2"
+    ],
+    "end": "2026-09-05"
+   },
+   {
+    "event": "Esports World Cup 2026",
+    "tier": "s",
+    "start": "2026-08-16",
+    "results": [
+     "W Lynn Vision 2-0",
+     "W FaZe 2-0",
+     "L Spirit 1-2"
+    ],
+    "end": "2026-08-21"
+   }
+  ]
+ },
+ "FURIA": {
+  "since": "2026-10-01",
+  "tiers": [
+   "s",
+   "a"
+  ],
+  "maps": 69,
+  "players": [
+   {
+    "player": "molodoy",
+    "maps": 69,
+    "rating": 1.17,
+    "adr": 76.1,
+    "kast": 76.0,
+    "hs_pct": 36.5,
+    "kd": 1.3,
+    "opening_diff": 69,
+    "opening_per_round": 0.206,
+    "clutches": 21,
+    "low_hs": true
+   },
+   {
+    "player": "KSCERATO",
+    "maps": 69,
+    "rating": 1.13,
+    "adr": 80.9,
+    "kast": 77.7,
+    "hs_pct": 50.4,
+    "kd": 1.25,
+    "opening_diff": 25,
+    "opening_per_round": 0.187,
+    "clutches": 21
+   },
+   {
+    "player": "YEKINDAR",
+    "maps": 69,
+    "rating": 1.02,
+    "adr": 80.1,
+    "kast": 73.7,
+    "hs_pct": 58.0,
+    "kd": 1.03,
+    "opening_diff": -26,
+    "opening_per_round": 0.32,
+    "clutches": 14
+   },
+   {
+    "player": "yuurih",
+    "maps": 69,
+    "rating": 0.96,
+    "adr": 69.6,
+    "kast": 75.8,
+    "hs_pct": 45.5,
+    "kd": 1.03,
+    "opening_diff": 16,
+    "opening_per_round": 0.114,
+    "clutches": 10
+   },
+   {
+    "player": "FalleN",
+    "maps": 69,
+    "rating": 0.87,
+    "adr": 62.8,
+    "kast": 72.2,
+    "hs_pct": 53.1,
+    "kd": 0.85,
+    "opening_diff": -46,
+    "opening_per_round": 0.166,
+    "clutches": 15
+   }
+  ],
+  "events": [
+   {
+    "event": "BLAST Rivals Fall 2026",
+    "tier": "s",
+    "start": "2026-11-11",
+    "results": [
+     "W Legacy 2-0",
+     "W Vitality 2-1",
+     "W Falcons 2-0",
+     "W Spirit 3-0"
+    ],
+    "end": "2026-11-15"
+   },
+   {
+    "event": "Intel Extreme Masters Beijing 2026",
+    "tier": "s",
+    "start": "2026-11-02",
+    "results": [
+     "W FaZe 2-1",
+     "W NAVI 2-1",
+     "L The MongolZ 1-2",
+     "L BB Team 1-2"
+    ],
+    "end": "2026-11-06"
+   },
+   {
+    "event": "PGL Masters Bucharest 2026",
+    "tier": "s",
+    "start": "2026-10-24",
+    "results": [
+     "W DENDELE 2-0",
+     "L NAVI 0-2",
+     "L Spirit 1-2",
+     "W TYLOO 2-0",
+     "W Liquid 2-0",
+     "W BB Team 2-0",
+     "W MOUZ 2-1",
+     "W Nemiga 3-2"
+    ],
+    "end": "2026-10-31"
+   },
+   {
+    "event": "Thunderpick World Championship 2026",
+    "tier": "s",
+    "start": "2026-10-14",
+    "results": [
+     "W BB Team 2-0",
+     "W Legacy 2-1",
+     "W Aurora 2-0",
+     "W BB Team 3-2"
+    ],
+    "end": "2026-10-18"
+   },
+   {
+    "event": "ESL Pro League Season 24",
+    "tier": "s",
+    "start": "2026-10-03",
+    "results": [
+     "W BB Team 2-0",
+     "L MOUZ 0-2",
+     "W PVISION 2-1",
+     "L Aurora 1-2",
+     "W 9z 2-0",
+     "L MOUZ 0-2"
+    ],
+    "end": "2026-10-09"
+   },
+   {
+    "event": "StarLadder StarSeries Fall 2026",
+    "tier": "s",
+    "start": "2026-09-17",
+    "results": [
+     "W MIBR 2-1",
+     "L Vitality 0-2",
+     "W MOUZ 2-1",
+     "W MIBR 2-0",
+     "L Vitality 0-2"
+    ],
+    "end": "2026-09-20"
+   },
+   {
+    "event": "FISSURE Playground 3",
+    "tier": "s",
+    "start": "2026-09-08",
+    "results": [
+     "W GamerLegion 2-1",
+     "W PVISION 2-0",
+     "L Legacy 0-2",
+     "L G2 0-2"
+    ],
+    "end": "2026-09-11"
+   },
+   {
+    "event": "BLAST Open Fall 2026",
+    "tier": "s",
+    "start": "2026-08-26",
+    "results": [
+     "W paiN 2-0",
+     "W M80 2-0",
+     "L Spirit 0-2",
+     "L Vitality 1-2"
+    ],
+    "end": "2026-09-04"
+   },
+   {
+    "event": "Esports World Cup 2026",
+    "tier": "s",
+    "start": "2026-08-15",
+    "results": [
+     "W 9z 2-1",
+     "W Aurora 2-1",
+     "W G2 2-1",
+     "L FUT 1-2",
+     "L Legacy 1-2"
+    ],
+    "end": "2026-08-23"
+   }
+  ]
+ },
+ "Aurora": {
+  "since": "2026-10-01",
+  "tiers": [
+   "s",
+   "a"
+  ],
+  "maps": 47,
+  "players": [
+   {
+    "player": "woxic",
+    "maps": 47,
+    "rating": 1.07,
+    "adr": 71.6,
+    "kast": 70.9,
+    "hs_pct": 35.1,
+    "kd": 1.11,
+    "opening_diff": 34,
+    "opening_per_round": 0.193,
+    "clutches": 17,
+    "low_hs": true
+   },
+   {
+    "player": "Wicadia",
+    "maps": 47,
+    "rating": 1.05,
+    "adr": 77.4,
+    "kast": 70.3,
+    "hs_pct": 51.2,
+    "kd": 1.06,
+    "opening_diff": 7,
+    "opening_per_round": 0.212,
+    "clutches": 15
+   },
+   {
+    "player": "Jimpphat",
+    "maps": 47,
+    "rating": 1.05,
+    "adr": 74.1,
+    "kast": 74.1,
+    "hs_pct": 56.0,
+    "kd": 1.11,
+    "opening_diff": -3,
+    "opening_per_round": 0.12,
+    "clutches": 16
+   },
+   {
+    "player": "XANTARES",
+    "maps": 47,
+    "rating": 0.91,
+    "adr": 73.5,
+    "kast": 70.3,
+    "hs_pct": 54.1,
+    "kd": 0.91,
+    "opening_diff": 22,
+    "opening_per_round": 0.261,
+    "clutches": 8
+   },
+   {
+    "player": "kyxsan",
+    "maps": 47,
+    "rating": 0.8,
+    "adr": 61.6,
+    "kast": 72.4,
+    "hs_pct": 58.9,
+    "kd": 0.77,
+    "opening_diff": -49,
+    "opening_per_round": 0.212,
+    "clutches": 13
+   }
+  ],
+  "events": [
+   {
+    "event": "Intel Extreme Masters Beijing 2026",
+    "tier": "s",
+    "start": "2026-11-02",
+    "results": [
+     "L Liquid 0-2",
+     "W G2 2-1",
+     "L BB Team 0-2"
+    ],
+    "end": "2026-11-04"
+   },
+   {
+    "event": "PGL Masters Bucharest 2026",
+    "tier": "s",
+    "start": "2026-10-24",
+    "results": [
+     "L The MongolZ 1-2",
+     "W G2 2-0",
+     "W Nemiga 2-0",
+     "W Liquid 2-1",
+     "L MOUZ 0-2"
+    ],
+    "end": "2026-10-29"
+   },
+   {
+    "event": "Thunderpick World Championship 2026",
+    "tier": "s",
+    "start": "2026-10-14",
+    "results": [
+     "L 9z 0-2",
+     "W NIP 2-0",
+     "W 9z 2-0",
+     "L FURIA 0-2",
+     "W Falcons 2-1"
+    ],
+    "end": "2026-10-18"
+   },
+   {
+    "event": "ESL Pro League Season 24",
+    "tier": "s",
+    "start": "2026-10-03",
+    "results": [
+     "W 9z 2-0",
+     "L Falcons 0-2",
+     "W BB Team 2-1",
+     "W FURIA 2-1",
+     "W The One 2-0",
+     "L Vitality 1-2",
+     "W Spirit 2-0"
+    ],
+    "end": "2026-10-11"
+   },
+   {
+    "event": "StarLadder StarSeries Fall 2026",
+    "tier": "s",
+    "start": "2026-09-17",
+    "results": [
+     "W NAVI 2-0",
+     "W NRG 2-0",
+     "W Vitality 2-1",
+     "L Vitality 1-3"
+    ],
+    "end": "2026-09-20"
+   },
+   {
+    "event": "BLAST Open Fall 2026",
+    "tier": "s",
+    "start": "2026-08-26",
+    "results": [
+     "L G2 0-2",
+     "W DENDELE 2-0",
+     "W M80 2-0",
+     "L G2 1-2"
+    ],
+    "end": "2026-08-31"
+   },
+   {
+    "event": "Esports World Cup 2026",
+    "tier": "s",
+    "start": "2026-08-15",
+    "results": [
+     "W JiJieHao 2-0",
+     "L FURIA 1-2"
+    ],
+    "end": "2026-08-19"
+   }
+  ]
+ },
+ "Spirit": {
+  "since": "2026-10-01",
+  "tiers": [
+   "s",
+   "a"
+  ],
+  "maps": 44,
+  "players": [
+   {
+    "player": "donk",
+    "maps": 44,
+    "rating": 1.22,
+    "adr": 89.9,
+    "kast": 73.2,
+    "hs_pct": 62.7,
+    "kd": 1.22,
+    "opening_diff": 32,
+    "opening_per_round": 0.296,
+    "clutches": 5
+   },
+   {
+    "player": "sh1ro",
+    "maps": 44,
+    "rating": 1.09,
+    "adr": 72.1,
+    "kast": 73.5,
+    "hs_pct": 35.2,
+    "kd": 1.21,
+    "opening_diff": 24,
+    "opening_per_round": 0.131,
+    "clutches": 11,
+    "low_hs": true
+   },
+   {
+    "player": "tN1R",
+    "maps": 44,
+    "rating": 0.92,
+    "adr": 70.5,
+    "kast": 71.9,
+    "hs_pct": 57.1,
+    "kd": 0.93,
+    "opening_diff": -10,
+    "opening_per_round": 0.195,
+    "clutches": 9
+   },
+   {
+    "player": "magixx",
+    "maps": 44,
+    "rating": 0.89,
+    "adr": 71.1,
+    "kast": 72.2,
+    "hs_pct": 51.5,
+    "kd": 0.89,
+    "opening_diff": 11,
+    "opening_per_round": 0.187,
+    "clutches": 8
+   },
+   {
+    "player": "zont1x",
+    "maps": 44,
+    "rating": 0.88,
+    "adr": 66.6,
+    "kast": 70.1,
+    "hs_pct": 37.3,
+    "kd": 0.88,
+    "opening_diff": -10,
+    "opening_per_round": 0.188,
+    "clutches": 13
+   }
+  ],
+  "events": [
+   {
+    "event": "BLAST Rivals Fall 2026",
+    "tier": "s",
+    "start": "2026-11-11",
+    "results": [
+     "W FUT 2-1",
+     "W G2 2-1",
+     "W MOUZ 2-0",
+     "L FURIA 0-3"
+    ],
+    "end": "2026-11-15"
+   },
+   {
+    "event": "PGL Masters Bucharest 2026",
+    "tier": "s",
+    "start": "2026-10-24",
+    "results": [
+     "L BB Team 1-2",
+     "W TYLOO 2-0",
+     "W FURIA 2-1",
+     "L MOUZ 1-2",
+     "L NAVI 1-2"
+    ],
+    "end": "2026-10-28"
+   },
+   {
+    "event": "ESL Pro League Season 24",
+    "tier": "s",
+    "start": "2026-10-03",
+    "results": [
+     "W ShindeN 2-1",
+     "W PVISION 2-1",
+     "L MOUZ 0-2",
+     "L The One 0-2",
+     "W M80 2-0",
+     "W Falcons 2-0",
+     "L MOUZ 1-2",
+     "L Aurora 0-2"
+    ],
+    "end": "2026-10-11"
+   },
+   {
+    "event": "BLAST Open Fall 2026",
+    "tier": "s",
+    "start": "2026-08-26",
+    "results": [
+     "W DENDELE 2-0",
+     "W G2 2-0",
+     "W FURIA 2-0",
+     "W Falcons 2-0",
+     "W MOUZ 3-1"
+    ],
+    "end": "2026-09-06"
+   },
+   {
+    "event": "Esports World Cup 2026",
+    "tier": "s",
+    "start": "2026-08-15",
+    "results": [
+     "W BIG 2-1",
+     "W B8 2-0",
+     "W Vitality 2-1",
+     "W Legacy 2-0",
+     "W FUT 3-1"
+    ],
+    "end": "2026-08-23"
+   }
+  ]
+ },
+ "BB Team": {
+  "since": "2026-10-01",
+  "tiers": [
+   "s",
+   "a"
+  ],
+  "maps": 51,
+  "players": [
+   {
+    "player": "zorte",
+    "maps": 51,
+    "rating": 1.08,
+    "adr": 71.2,
+    "kast": 73.4,
+    "hs_pct": 30.3,
+    "kd": 1.16,
+    "opening_diff": 33,
+    "opening_per_round": 0.188,
+    "clutches": 16,
+    "low_hs": true
+   },
+   {
+    "player": "Magnojez",
+    "maps": 51,
+    "rating": 1.03,
+    "adr": 80.4,
+    "kast": 70.9,
+    "hs_pct": 52.4,
+    "kd": 1.05,
+    "opening_diff": 8,
+    "opening_per_round": 0.265,
+    "clutches": 13
+   },
+   {
+    "player": "s1ren",
+    "maps": 51,
+    "rating": 1.02,
+    "adr": 72.6,
+    "kast": 73.4,
+    "hs_pct": 56.3,
+    "kd": 1.03,
+    "opening_diff": 8,
+    "opening_per_round": 0.151,
+    "clutches": 16
+   },
+   {
+    "player": "d1Ledez",
+    "maps": 51,
+    "rating": 0.93,
+    "adr": 72.3,
+    "kast": 72.0,
+    "hs_pct": 56.7,
+    "kd": 0.93,
+    "opening_diff": 2,
+    "opening_per_round": 0.181,
+    "clutches": 12
+   },
+   {
+    "player": "Boombl4",
+    "maps": 51,
+    "rating": 0.82,
+    "adr": 65.7,
+    "kast": 71.5,
+    "hs_pct": 44.2,
+    "kd": 0.79,
+    "opening_diff": -46,
+    "opening_per_round": 0.214,
+    "clutches": 8
+   }
+  ],
+  "events": [
+   {
+    "event": "Intel Extreme Masters Beijing 2026",
+    "tier": "s",
+    "start": "2026-11-02",
+    "results": [
+     "W 9z 2-1",
+     "L MOUZ 0-2",
+     "W Aurora 2-0",
+     "W Liquid 2-1",
+     "W FURIA 2-1",
+     "L MOUZ 0-2",
+     "L NAVI 0-2"
+    ],
+    "end": "2026-11-08"
+   },
+   {
+    "event": "PGL Masters Bucharest 2026",
+    "tier": "s",
+    "start": "2026-10-24",
+    "results": [
+     "W Spirit 2-1",
+     "W Nemiga 2-0",
+     "W NAVI 2-0",
+     "L FURIA 0-2"
+    ],
+    "end": "2026-10-29"
+   },
+   {
+    "event": "Thunderpick World Championship 2026",
+    "tier": "s",
+    "start": "2026-10-14",
+    "results": [
+     "L FURIA 0-2",
+     "W PVISION 2-1",
+     "W Legacy 2-1",
+     "W Falcons 2-1",
+     "L FURIA 2-3"
+    ],
+    "end": "2026-10-18"
+   },
+   {
+    "event": "ESL Pro League Season 24",
+    "tier": "s",
+    "start": "2026-10-03",
+    "results": [
+     "L FURIA 0-2",
+     "W M80 2-0",
+     "L Aurora 1-2",
+     "L 9z 0-2"
+    ],
+    "end": "2026-10-06"
+   },
+   {
+    "event": "FISSURE Playground 3",
+    "tier": "s",
+    "start": "2026-09-08",
+    "results": [
+     "W BIG 2-0",
+     "W Astralis 2-0",
+     "W MIBR 2-0",
+     "L G2 1-2"
+    ],
+    "end": "2026-09-12"
+   }
+  ]
+ },
+ "Falcons": {
+  "since": "2026-10-01",
+  "tiers": [
+   "s",
+   "a"
+  ],
+  "maps": 42,
+  "players": [
+   {
+    "player": "m0NESY",
+    "maps": 42,
+    "rating": 1.16,
+    "adr": 77.4,
+    "kast": 76.2,
+    "hs_pct": 41.6,
+    "kd": 1.3,
+    "opening_diff": 51,
+    "opening_per_round": 0.207,
+    "clutches": 16,
+    "low_hs": true
+   },
+   {
+    "player": "kyousuke",
+    "maps": 42,
+    "rating": 1.03,
+    "adr": 77.5,
+    "kast": 72.7,
+    "hs_pct": 65.2,
+    "kd": 1.02,
+    "opening_diff": 2,
+    "opening_per_round": 0.239,
+    "clutches": 6
+   },
+   {
+    "player": "NiKo",
+    "maps": 42,
+    "rating": 1.0,
+    "adr": 76.7,
+    "kast": 72.7,
+    "hs_pct": 57.3,
+    "kd": 1.03,
+    "opening_diff": 1,
+    "opening_per_round": 0.196,
+    "clutches": 8
+   },
+   {
+    "player": "TeSeS",
+    "maps": 42,
+    "rating": 0.95,
+    "adr": 66.1,
+    "kast": 71.4,
+    "hs_pct": 56.1,
+    "kd": 0.98,
+    "opening_diff": -9,
+    "opening_per_round": 0.156,
+    "clutches": 13
+   },
+   {
+    "player": "karrigan",
+    "maps": 42,
+    "rating": 0.77,
+    "adr": 55.0,
+    "kast": 67.1,
+    "hs_pct": 51.6,
+    "kd": 0.72,
+    "opening_diff": -46,
+    "opening_per_round": 0.173,
+    "clutches": 11
+   }
+  ],
+  "events": [
+   {
+    "event": "BLAST Rivals Fall 2026",
+    "tier": "s",
+    "start": "2026-11-11",
+    "results": [
+     "L Vitality 0-2",
+     "W Legacy 2-0",
+     "W G2 2-1",
+     "L FURIA 0-2"
+    ],
+    "end": "2026-11-14"
+   },
+   {
+    "event": "Intel Extreme Masters Beijing 2026",
+    "tier": "s",
+    "start": "2026-11-02",
+    "results": [
+     "L NAVI 0-2",
+     "W FaZe 2-1",
+     "W HEROIC 2-0",
+     "L NAVI 1-2"
+    ],
+    "end": "2026-11-04"
+   },
+   {
+    "event": "Thunderpick World Championship 2026",
+    "tier": "s",
+    "start": "2026-10-14",
+    "results": [
+     "W NIP 2-0",
+     "W 9z 2-1",
+     "L BB Team 1-2",
+     "L Aurora 1-2"
+    ],
+    "end": "2026-10-18"
+   },
+   {
+    "event": "ESL Pro League Season 24",
+    "tier": "s",
+    "start": "2026-10-03",
+    "results": [
+     "W TYLOO 2-0",
+     "W Aurora 2-0",
+     "L Vitality 1-2",
+     "W NAVI 2-1",
+     "L Spirit 0-2"
+    ],
+    "end": "2026-10-09"
+   },
+   {
+    "event": "BLAST Open Fall 2026",
+    "tier": "s",
+    "start": "2026-08-27",
+    "results": [
+     "W Lynn Vision 2-1",
+     "W Legacy 2-1",
+     "L MOUZ 1-2",
+     "W G2 2-0",
+     "L Spirit 0-2"
+    ],
+    "end": "2026-09-05"
+   },
+   {
+    "event": "Esports World Cup 2026",
+    "tier": "s",
+    "start": "2026-08-20",
+    "results": [
+     "W The MongolZ 2-0",
+     "L Legacy 0-2"
+    ],
+    "end": "2026-08-21"
+   }
+  ]
+ },
+ "Legacy": {
+  "since": "2026-10-01",
+  "tiers": [
+   "s",
+   "a"
+  ],
+  "maps": 36,
+  "players": [
+   {
+    "player": "try",
+    "maps": 36,
+    "rating": 1.1,
+    "adr": 72.7,
+    "kast": 73.3,
+    "hs_pct": 30.7,
+    "kd": 1.18,
+    "opening_diff": 30,
+    "opening_per_round": 0.193,
+    "clutches": 15,
+    "low_hs": true
+   },
+   {
+    "player": "latto",
+    "maps": 36,
+    "rating": 1.05,
+    "adr": 79.6,
+    "kast": 76.1,
+    "hs_pct": 50.9,
+    "kd": 1.13,
+    "opening_diff": 15,
+    "opening_per_round": 0.158,
+    "clutches": 11
+   },
+   {
+    "player": "dumau",
+    "maps": 36,
+    "rating": 0.95,
+    "adr": 77.0,
+    "kast": 72.0,
+    "hs_pct": 48.5,
+    "kd": 0.95,
+    "opening_diff": 9,
+    "opening_per_round": 0.259,
+    "clutches": 5
+   },
+   {
+    "player": "n1ssim",
+    "maps": 26,
+    "rating": 0.91,
+    "adr": 65.9,
+    "kast": 68.0,
+    "hs_pct": 52.3,
+    "kd": 0.93,
+    "opening_diff": -5,
+    "opening_per_round": 0.139,
+    "clutches": 5
+   },
+   {
+    "player": "arT",
+    "maps": 26,
+    "rating": 0.69,
+    "adr": 62.6,
+    "kast": 68.5,
+    "hs_pct": 44.5,
+    "kd": 0.65,
+    "opening_diff": -39,
+    "opening_per_round": 0.242,
+    "clutches": 0
+   }
+  ],
+  "events": [
+   {
+    "event": "BLAST Rivals Fall 2026",
+    "tier": "s",
+    "start": "2026-11-11",
+    "results": [
+     "L FURIA 0-2",
+     "L Falcons 0-2"
+    ],
+    "end": "2026-11-12"
+   },
+   {
+    "event": "Intel Extreme Masters Beijing 2026",
+    "tier": "s",
+    "start": "2026-11-02",
+    "results": [
+     "L The MongolZ 1-2",
+     "L B8 1-2"
+    ],
+    "end": "2026-11-03"
+   },
+   {
+    "event": "PGL Masters Bucharest 2026",
+    "tier": "s",
+    "start": "2026-10-24",
+    "results": [
+     "L Nemiga 0-2",
+     "W DENDELE 2-0",
+     "L Liquid 0-2",
+     "L The MongolZ 0-2"
+    ],
+    "end": "2026-10-27"
+   },
+   {
+    "event": "Thunderpick World Championship 2026",
+    "tier": "s",
+    "start": "2026-10-14",
+    "results": [
+     "W PVISION 2-0",
+     "L FURIA 1-2",
+     "L BB Team 1-2"
+    ],
+    "end": "2026-10-16"
+   },
+   {
+    "event": "ESL Pro League Season 24",
+    "tier": "s",
+    "start": "2026-10-03",
+    "results": [
+     "L PVISION 1-2",
+     "W ShindeN 2-0",
+     "L The One 0-2",
+     "L M80 1-2"
+    ],
+    "end": "2026-10-06"
+   },
+   {
+    "event": "FISSURE Playground 3",
+    "tier": "s",
+    "start": "2026-09-08",
+    "results": [
+     "W magic 2-1",
+     "W Alliance 2-0",
+     "W FURIA 2-0",
+     "W MIBR 2-1",
+     "W G2 3-0"
+    ],
+    "end": "2026-09-13"
+   },
+   {
+    "event": "BLAST Open Fall 2026",
+    "tier": "s",
+    "start": "2026-08-27",
+    "results": [
+     "W FUT 2-0",
+     "L Falcons 1-2",
+     "L Vitality 1-2"
+    ],
+    "end": "2026-08-30"
+   },
+   {
+    "event": "Esports World Cup 2026",
+    "tier": "s",
+    "start": "2026-08-16",
+    "results": [
+     "W MIBR 2-0",
+     "W NAVI 2-0",
+     "W Falcons 2-0",
+     "L Spirit 0-2",
+     "W FURIA 2-1"
+    ],
+    "end": "2026-08-23"
+   }
+  ]
+ },
+ "FUT": {
+  "since": "2026-10-01",
+  "tiers": [
+   "s",
+   "a"
+  ],
+  "maps": 19,
+  "players": [
+   {
+    "player": "SunPayus",
+    "maps": 19,
+    "rating": 1.14,
+    "adr": 74.1,
+    "kast": 76.6,
+    "hs_pct": 33.2,
+    "kd": 1.33,
+    "opening_diff": 27,
+    "opening_per_round": 0.179,
+    "clutches": 8,
+    "low_hs": true
+   },
+   {
+    "player": "dem0n",
+    "maps": 19,
+    "rating": 1.08,
+    "adr": 85.1,
+    "kast": 74.0,
+    "hs_pct": 64.0,
+    "kd": 1.13,
+    "opening_diff": -4,
+    "opening_per_round": 0.177,
+    "clutches": 3
+   },
+   {
+    "player": "Krabeni",
+    "maps": 13,
+    "rating": 1.0,
+    "adr": 77.5,
+    "kast": 71.5,
+    "hs_pct": 64.2,
+    "kd": 1.01,
+    "opening_diff": -9,
+    "opening_per_round": 0.32,
+    "clutches": 0
+   },
+   {
+    "player": "xfl0ud",
+    "maps": 19,
+    "rating": 0.98,
+    "adr": 71.9,
+    "kast": 78.0,
+    "hs_pct": 54.8,
+    "kd": 1.03,
+    "opening_diff": 4,
+    "opening_per_round": 0.191,
+    "clutches": 4
+   },
+   {
+    "player": "dziugss",
+    "maps": 19,
+    "rating": 0.93,
+    "adr": 74.0,
+    "kast": 73.7,
+    "hs_pct": 49.6,
+    "kd": 0.97,
+    "opening_diff": 9,
+    "opening_per_round": 0.179,
+    "clutches": 3
+   },
+   {
+    "player": "coolio",
+    "maps": 6,
+    "rating": 0.79,
+    "adr": 51.1,
+    "kast": 65.9,
+    "hs_pct": 53.5,
+    "kd": 0.76,
+    "opening_diff": -12,
+    "opening_per_round": 0.178,
+    "clutches": 3
+   }
+  ],
+  "events": [
+   {
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "tier": "s",
+    "start": "2026-11-28",
+    "results": [
+     "W FlyQuest 1-0",
+     "W 100 Thieves 1-0",
+     "W Astralis 2-0"
+    ],
+    "end": "2026-11-29"
+   },
+   {
+    "event": "BLAST Rivals Fall 2026",
+    "tier": "s",
+    "start": "2026-11-11",
+    "results": [
+     "L Spirit 1-2",
+     "L MOUZ 1-2"
+    ],
+    "end": "2026-11-12"
+   },
+   {
+    "event": "PGL Masters Bucharest 2026",
+    "tier": "s",
+    "start": "2026-10-24",
+    "results": [
+     "W TYLOO 2-0",
+     "W Liquid 2-0",
+     "W Vitality 2-1",
+     "L Nemiga 0-2"
+    ],
+    "end": "2026-10-29"
+   },
+   {
+    "event": "BLAST Open Fall 2026",
+    "tier": "s",
+    "start": "2026-08-27",
+    "results": [
+     "L Legacy 0-2",
+     "W Lynn Vision 2-1",
+     "W Inner Circle 2-0",
+     "L Vitality 0-2"
+    ],
+    "end": "2026-08-31"
+   },
+   {
+    "event": "Esports World Cup 2026",
+    "tier": "s",
+    "start": "2026-08-19",
+    "results": [
+     "W magic 2-1",
+     "W MOUZ 2-0",
+     "W FURIA 2-1",
+     "L Spirit 1-3"
+    ],
+    "end": "2026-08-23"
+   }
+  ]
+ },
+ "G2": {
+  "since": "2026-10-01",
+  "tiers": [
+   "s",
+   "a"
+  ],
+  "maps": 36,
+  "players": [
+   {
+    "player": "HeavyGod",
+    "maps": 36,
+    "rating": 1.01,
+    "adr": 76.7,
+    "kast": 71.3,
+    "hs_pct": 59.2,
+    "kd": 1.0,
+    "opening_diff": -19,
+    "opening_per_round": 0.184,
+    "clutches": 3
+   },
+   {
+    "player": "Nertz",
+    "maps": 36,
+    "rating": 0.98,
+    "adr": 78.6,
+    "kast": 69.7,
+    "hs_pct": 58.8,
+    "kd": 0.96,
+    "opening_diff": 17,
+    "opening_per_round": 0.274,
+    "clutches": 9
+   },
+   {
+    "player": "MATYS",
+    "maps": 36,
+    "rating": 0.94,
+    "adr": 67.2,
+    "kast": 70.7,
+    "hs_pct": 62.4,
+    "kd": 0.95,
+    "opening_diff": -24,
+    "opening_per_round": 0.18,
+    "clutches": 10
+   },
+   {
+    "player": "r1nkle",
+    "maps": 36,
+    "rating": 0.93,
+    "adr": 63.2,
+    "kast": 72.1,
+    "hs_pct": 37.4,
+    "kd": 0.95,
+    "opening_diff": 32,
+    "opening_per_round": 0.153,
+    "clutches": 12,
+    "low_hs": true
+   },
+   {
+    "player": "huNter-",
+    "maps": 36,
+    "rating": 0.86,
+    "adr": 66.0,
+    "kast": 68.7,
+    "hs_pct": 57.6,
+    "kd": 0.8,
+    "opening_diff": -22,
+    "opening_per_round": 0.208,
+    "clutches": 13
+   }
+  ],
+  "events": [
+   {
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "tier": "s",
+    "start": "2026-11-28",
+    "results": [
+     "W Liquid 1-0",
+     "W NIP 1-0",
+     "W The One 2-0"
+    ],
+    "end": "2026-11-29"
+   },
+   {
+    "event": "BLAST Rivals Fall 2026",
+    "tier": "s",
+    "start": "2026-11-11",
+    "results": [
+     "W MOUZ 2-1",
+     "L Spirit 1-2",
+     "L Falcons 1-2"
+    ],
+    "end": "2026-11-13"
+   },
+   {
+    "event": "Intel Extreme Masters Beijing 2026",
+    "tier": "s",
+    "start": "2026-11-02",
+    "results": [
+     "L PVISION 1-2",
+     "L Aurora 1-2"
+    ],
+    "end": "2026-11-03"
+   },
+   {
+    "event": "PGL Masters Bucharest 2026",
+    "tier": "s",
+    "start": "2026-10-24",
+    "results": [
+     "L NAVI 0-2",
+     "L Aurora 0-2",
+     "L DENDELE 1-2"
+    ],
+    "end": "2026-10-26"
+   },
+   {
+    "event": "ESL Pro League Season 24",
+    "tier": "s",
+    "start": "2026-10-03",
+    "results": [
+     "L NAVI 0-2",
+     "L The One 1-2",
+     "W ShindeN 2-0",
+     "L PVISION 1-2"
+    ],
+    "end": "2026-10-06"
+   },
+   {
+    "event": "FISSURE Playground 3",
+    "tier": "s",
+    "start": "2026-09-08",
+    "results": [
+     "L Astralis 1-2",
+     "W BIG 2-1",
+     "W 9z 2-1",
+     "W 5star 2-0",
+     "W FURIA 2-0",
+     "W BB Team 2-1",
+     "L Legacy 0-3"
+    ],
+    "end": "2026-09-13"
+   },
+   {
+    "event": "BLAST Open Fall 2026",
+    "tier": "s",
+    "start": "2026-08-26",
+    "results": [
+     "W Aurora 2-0",
+     "L Spirit 0-2",
+     "W NAVI 2-0",
+     "W Aurora 2-1",
+     "L Falcons 0-2"
+    ],
+    "end": "2026-09-04"
+   },
+   {
+    "event": "Esports World Cup 2026",
+    "tier": "s",
+    "start": "2026-08-19",
+    "results": [
+     "W Astralis 2-1",
+     "L FURIA 1-2"
+    ],
+    "end": "2026-08-20"
+   }
+  ]
+ },
+ "NIP": {
+  "since": "2026-10-01",
+  "tiers": [
+   "s",
+   "a"
+  ],
+  "maps": 21,
+  "players": [
+   {
+    "player": "stavn",
+    "maps": 20,
+    "rating": 1.05,
+    "adr": 70.8,
+    "kast": 74.5,
+    "hs_pct": 24.4,
+    "kd": 1.11,
+    "opening_diff": 11,
+    "opening_per_round": 0.149,
+    "clutches": 6,
+    "low_hs": true
+   },
+   {
+    "player": "adamb",
+    "maps": 20,
+    "rating": 0.98,
+    "adr": 72.3,
+    "kast": 72.5,
+    "hs_pct": 61.2,
+    "kd": 0.98,
+    "opening_diff": -6,
+    "opening_per_round": 0.211,
+    "clutches": 4
+   },
+   {
+    "player": "sjuush",
+    "maps": 20,
+    "rating": 0.97,
+    "adr": 70.6,
+    "kast": 70.9,
+    "hs_pct": 55.8,
+    "kd": 0.99,
+    "opening_diff": 2,
+    "opening_per_round": 0.211,
+    "clutches": 8
+   },
+   {
+    "player": "xKacpersky",
+    "maps": 20,
+    "rating": 0.96,
+    "adr": 78.9,
+    "kast": 73.4,
+    "hs_pct": 56.0,
+    "kd": 0.93,
+    "opening_diff": -5,
+    "opening_per_round": 0.236,
+    "clutches": 2
+   },
+   {
+    "player": "Krimbo",
+    "maps": 20,
+    "rating": 0.92,
+    "adr": 67.8,
+    "kast": 70.9,
+    "hs_pct": 54.5,
+    "kd": 0.94,
+    "opening_diff": -12,
+    "opening_per_round": 0.174,
+    "clutches": 9
+   }
+  ],
+  "events": [
+   {
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "tier": "s",
+    "start": "2026-11-28",
+    "results": [
+     "W Nemiga 1-0",
+     "L G2 0-1",
+     "W MIBR 1-0",
+     "W NAVI 2-1"
+    ],
+    "end": "2026-11-30"
+   },
+   {
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "tier": "s",
+    "start": "2026-11-24",
+    "results": [
+     "W M80 1-0",
+     "W Lynn Vision 1-0",
+     "W Liquid 2-0"
+    ],
+    "end": "2026-11-25"
+   },
+   {
+    "event": "Stake Ranked Episode 6",
+    "tier": "a",
+    "start": "2026-11-17",
+    "results": [
+     "W UNiTY 2-0",
+     "L Luminosity 0-2",
+     "L BIG 1-2"
+    ],
+    "end": "2026-11-19"
+   },
+   {
+    "event": "Stake Pulse Beat III",
+    "tier": "b",
+    "start": "2026-10-12",
+    "results": [
+     "W Betclic 2-1",
+     "W Inner Circle 2-0",
+     "W Liquid 2-1",
+     "W HEROIC 2-1",
+     "W MIBR 2-1"
+    ],
+    "end": "2026-10-17"
+   },
+   {
+    "event": "Thunderpick World Championship 2026",
+    "tier": "s",
+    "start": "2026-10-14",
+    "results": [
+     "L Falcons 0-2",
+     "L Aurora 0-2"
+    ],
+    "end": "2026-10-15"
+   },
+   {
+    "event": "Journey Autumn 2026",
+    "tier": "b",
+    "start": "2026-10-02",
+    "results": [
+     "W XEPT 1-0",
+     "L Sangal 0-1",
+     "W HAVU 1-0",
+     "W SportsBetExpert 1-0",
+     "W BBL 1-0",
+     "W Johnny Speeds 2-0",
+     "W SINNERS 2-1",
+     "W BBL 2-0",
+     "W Eternal Fire 2-0"
+    ],
+    "end": "2026-10-03"
+   },
+   {
+    "event": "1win Private Club 1",
+    "tier": "a",
+    "start": "2026-09-25",
+    "results": [
+     "W 3DMAX 2-0",
+     "W SINNERS 2-1",
+     "W magic 2-1",
+     "W GamerLegion 3-1"
+    ],
+    "end": "2026-09-28"
+   },
+   {
+    "event": "Logitech G Play Connect 2026",
+    "tier": "a",
+    "start": "2026-09-17",
+    "results": [
+     "L M80 0-1",
+     "L B8 0-1",
+     "W Metizport 1-0",
+     "L GamerLegion 0-1",
+     "L Luminosity 0-1"
+    ],
+    "end": "2026-09-17"
+   },
+   {
+    "event": "Thunderpick World Championship 2026: Global Qualifier",
+    "tier": "a",
+    "start": "2026-09-09",
+    "results": [
+     "L FOKUS 0-2",
+     "W INFINITE 2-0",
+     "L The One 1-2"
+    ],
+    "end": "2026-09-11"
+   },
+   {
+    "event": "PGL Masters Bucharest 2026: European Qualifier",
+    "tier": "b",
+    "start": "2026-09-09",
+    "results": [
+     "L SINNERS 1-2",
+     "L Inner Circle 1-2"
+    ],
+    "end": "2026-09-10"
+   },
+   {
+    "event": "Stake Ranked Episode 4: Closed Qualifier",
+    "tier": "b",
+    "start": "2026-09-03",
+    "results": [
+     "W Sangal 2-1",
+     "W Nuclear TigeRES 2-0",
+     "L fnatic 1-2"
+    ],
+    "end": "2026-09-06"
+   },
+   {
+    "event": "Esports World Cup 2026",
+    "tier": "s",
+    "start": "2026-08-16",
+    "results": [
+     "L Astralis 1-2"
+    ],
+    "end": "2026-08-16"
+   }
+  ]
+ },
+ "The One": {
+  "since": "2026-10-01",
+  "tiers": [
+   "s",
+   "a"
+  ],
+  "maps": 18,
+  "players": [
+   {
+    "player": "Artfr0st",
+    "maps": 18,
+    "rating": 1.07,
+    "adr": 68.5,
+    "kast": 76.2,
+    "hs_pct": 27.1,
+    "kd": 1.23,
+    "opening_diff": 14,
+    "opening_per_round": 0.148,
+    "clutches": 5,
+    "low_hs": true
+   },
+   {
+    "player": "Ax1Le",
+    "maps": 18,
+    "rating": 1.02,
+    "adr": 80.4,
+    "kast": 73.4,
+    "hs_pct": 45.0,
+    "kd": 1.03,
+    "opening_diff": -10,
+    "opening_per_round": 0.186,
+    "clutches": 5
+   },
+   {
+    "player": "fame",
+    "maps": 18,
+    "rating": 1.0,
+    "adr": 69.2,
+    "kast": 73.4,
+    "hs_pct": 60.4,
+    "kd": 0.98,
+    "opening_diff": 4,
+    "opening_per_round": 0.164,
+    "clutches": 6
+   },
+   {
+    "player": "BELCHONOKK",
+    "maps": 18,
+    "rating": 0.92,
+    "adr": 76.9,
+    "kast": 73.2,
+    "hs_pct": 49.8,
+    "kd": 0.92,
+    "opening_diff": -10,
+    "opening_per_round": 0.241,
+    "clutches": 4
+   },
+   {
+    "player": "nafany",
+    "maps": 18,
+    "rating": 0.77,
+    "adr": 66.8,
+    "kast": 69.3,
+    "hs_pct": 56.5,
+    "kd": 0.75,
+    "opening_diff": -29,
+    "opening_per_round": 0.26,
+    "clutches": 2
+   }
+  ],
+  "events": [
+   {
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "tier": "s",
+    "start": "2026-11-28",
+    "results": [
+     "W Eternal Fire 1-0",
+     "W The MongolZ 1-0",
+     "L G2 0-2",
+     "W Nemiga 2-1"
+    ],
+    "end": "2026-11-30"
+   },
+   {
+    "event": "ESL Pro League Season 24",
+    "tier": "s",
+    "start": "2026-10-03",
+    "results": [
+     "L Vitality 0-2",
+     "W G2 2-1",
+     "W Legacy 2-0",
+     "W Spirit 2-0",
+     "L Aurora 0-2"
+    ],
+    "end": "2026-10-09"
+   },
+   {
+    "event": "PGL Masters Bucharest 2026: European Qualifier",
+    "tier": "b",
+    "start": "2026-09-09",
+    "results": [
+     "W Nuclear TigeRES 2-0",
+     "W B8 2-0",
+     "L Nemiga 0-2",
+     "L B8 0-2"
+    ],
+    "end": "2026-09-12"
+   },
+   {
+    "event": "Thunderpick World Championship 2026: Global Qualifier",
+    "tier": "a",
+    "start": "2026-09-09",
+    "results": [
+     "W INFINITE 2-1",
+     "L FOKUS 0-2",
+     "W NIP 2-1",
+     "L HEROIC 1-2"
+    ],
+    "end": "2026-09-12"
+   },
+   {
+    "event": "PGL Masters Bucharest 2026: European Open Qualifier 2",
+    "tier": "b",
+    "start": "2026-09-06",
+    "results": [
+     "W GenOne 1-0",
+     "W ASTRAL 2-0",
+     "W HEROIC 2-1"
+    ],
+    "end": "2026-09-06"
+   },
+   {
+    "event": "PGL Masters Bucharest 2026: European Open Qualifier 1",
+    "tier": "b",
+    "start": "2026-09-04",
+    "results": [
+     "W Bushido Wildcats 1-0",
+     "L BRUTE 0-2"
+    ],
+    "end": "2026-09-04"
+   },
+   {
+    "event": "NODWIN Clutch Series 11",
+    "tier": "b",
+    "start": "2026-09-01",
+    "results": [
+     "W INOX Division 2-1",
+     "L Nemesis 0-2"
+    ],
+    "end": "2026-09-02"
+   }
+  ]
+ },
+ "Astralis": {
+  "since": "2026-10-01",
+  "tiers": [
+   "s",
+   "a"
+  ],
+  "maps": 36,
+  "players": [
+   {
+    "player": "ryu",
+    "maps": 36,
+    "rating": 1.08,
+    "adr": 77.9,
+    "kast": 75.9,
+    "hs_pct": 51.4,
+    "kd": 1.12,
+    "opening_diff": 24,
+    "opening_per_round": 0.185,
+    "clutches": 12
+   },
+   {
+    "player": "Staehr",
+    "maps": 36,
+    "rating": 1.06,
+    "adr": 85.8,
+    "kast": 77.9,
+    "hs_pct": 54.3,
+    "kd": 1.11,
+    "opening_diff": 24,
+    "opening_per_round": 0.252,
+    "clutches": 11
+   },
+   {
+    "player": "jabbi",
+    "maps": 27,
+    "rating": 1.04,
+    "adr": 74.3,
+    "kast": 72.8,
+    "hs_pct": 63.7,
+    "kd": 1.08,
+    "opening_diff": 0,
+    "opening_per_round": 0.191,
+    "clutches": 5
+   },
+   {
+    "player": "phzy",
+    "maps": 36,
+    "rating": 1.03,
+    "adr": 70.3,
+    "kast": 75.1,
+    "hs_pct": 28.3,
+    "kd": 1.08,
+    "opening_diff": 21,
+    "opening_per_round": 0.171,
+    "clutches": 18,
+    "low_hs": true
+   },
+   {
+    "player": "HooXi",
+    "maps": 18,
+    "rating": 0.92,
+    "adr": 65.4,
+    "kast": 76.3,
+    "hs_pct": 55.3,
+    "kd": 0.96,
+    "opening_diff": -12,
+    "opening_per_round": 0.184,
+    "clutches": 5
+   },
+   {
+    "player": "siuhy",
+    "maps": 18,
+    "rating": 0.82,
+    "adr": 64.0,
+    "kast": 69.9,
+    "hs_pct": 52.0,
+    "kd": 0.8,
+    "opening_diff": -17,
+    "opening_per_round": 0.223,
+    "clutches": 5
+   }
+  ],
+  "events": [
+   {
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "tier": "s",
+    "start": "2026-11-28",
+    "results": [
+     "W Imperial 1-0",
+     "W NAVI 1-0",
+     "L FUT 0-2",
+     "W The MongolZ 2-1"
+    ],
+    "end": "2026-11-30"
+   },
+   {
+    "event": "Stake Ranked Episode 5",
+    "tier": "a",
+    "start": "2026-10-27",
+    "results": [
+     "L fnatic 0-2",
+     "W magic 2-1",
+     "W Inner Circle 2-1",
+     "L Eternal Fire 1-2"
+    ],
+    "end": "2026-10-29"
+   },
+   {
+    "event": "Stake Pulse Beat III",
+    "tier": "b",
+    "start": "2026-10-14",
+    "results": [
+     "W Sashi 2-0",
+     "W HOTU 2-1",
+     "L MIBR 1-2"
+    ],
+    "end": "2026-10-16"
+   },
+   {
+    "event": "Stake Ranked Episode 4",
+    "tier": "a",
+    "start": "2026-10-01",
+    "results": [
+     "L Alliance 1-2",
+     "W FaZe 2-1",
+     "W BIG 2-1",
+     "W fnatic 2-0",
+     "W Luminosity 2-1",
+     "W Nemiga 3-1"
+    ],
+    "end": "2026-10-04"
+   },
+   {
+    "event": "Stake Pulse Beat II",
+    "tier": "b",
+    "start": "2026-09-21",
+    "results": [
+     "W Sangal 2-1",
+     "W FOKUS 2-0",
+     "W Betclic 2-1",
+     "L 100 Thieves 1-2"
+    ],
+    "end": "2026-09-26"
+   },
+   {
+    "event": "FISSURE Playground 3",
+    "tier": "s",
+    "start": "2026-09-08",
+    "results": [
+     "W G2 2-1",
+     "L BB Team 0-2",
+     "L 5star 1-2"
+    ],
+    "end": "2026-09-10"
+   },
+   {
+    "event": "Esports World Cup 2026",
+    "tier": "s",
+    "start": "2026-08-16",
+    "results": [
+     "W NIP 2-1",
+     "L G2 1-2"
+    ],
+    "end": "2026-08-19"
+   }
+  ]
+ },
+ "Nemiga": {
+  "since": "2026-10-01",
+  "tiers": [
+   "s",
+   "a"
+  ],
+  "maps": 37,
+  "players": [
+   {
+    "player": "khaN",
+    "maps": 37,
+    "rating": 1.03,
+    "adr": 67.7,
+    "kast": 73.9,
+    "hs_pct": 34.1,
+    "kd": 1.12,
+    "opening_diff": 2,
+    "opening_per_round": 0.159,
+    "clutches": 16,
+    "low_hs": true
+   },
+   {
+    "player": "SYPH0",
+    "maps": 37,
+    "rating": 1.01,
+    "adr": 76.0,
+    "kast": 73.0,
+    "hs_pct": 53.9,
+    "kd": 1.04,
+    "opening_diff": -3,
+    "opening_per_round": 0.152,
+    "clutches": 10
+   },
+   {
+    "player": "Xant3r",
+    "maps": 37,
+    "rating": 0.97,
+    "adr": 73.0,
+    "kast": 68.0,
+    "hs_pct": 56.1,
+    "kd": 0.95,
+    "opening_diff": -7,
+    "opening_per_round": 0.179,
+    "clutches": 18
+   },
+   {
+    "player": "KaiR0N-",
+    "maps": 37,
+    "rating": 0.95,
+    "adr": 75.8,
+    "kast": 69.3,
+    "hs_pct": 62.8,
+    "kd": 0.94,
+    "opening_diff": -9,
+    "opening_per_round": 0.238,
+    "clutches": 4
+   },
+   {
+    "player": "robo",
+    "maps": 37,
+    "rating": 0.94,
+    "adr": 77.9,
+    "kast": 69.6,
+    "hs_pct": 52.7,
+    "kd": 0.93,
+    "opening_diff": -11,
+    "opening_per_round": 0.262,
+    "clutches": 11
+   }
+  ],
+  "events": [
+   {
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "tier": "s",
+    "start": "2026-11-28",
+    "results": [
+     "L NIP 0-1",
+     "W Lynn Vision 1-0",
+     "W 100 Thieves 1-0",
+     "L The One 1-2",
+     "W MIBR 2-0"
+    ],
+    "end": "2026-12-01"
+   },
+   {
+    "event": "PGL Masters Bucharest 2026",
+    "tier": "s",
+    "start": "2026-10-24",
+    "results": [
+     "W Legacy 2-0",
+     "L BB Team 0-2",
+     "L Aurora 0-2",
+     "W DENDELE 2-0",
+     "W The MongolZ 2-0",
+     "W FUT 2-0",
+     "W Vitality 2-0",
+     "L FURIA 2-3"
+    ],
+    "end": "2026-10-31"
+   },
+   {
+    "event": "CCT Europe 2026 Series 10",
+    "tier": "b",
+    "start": "2026-10-08",
+    "results": [
+     "W Lavked 2-0",
+     "L Iberian Soul 1-2"
+    ],
+    "end": "2026-10-10"
+   },
+   {
+    "event": "Stake Ranked Episode 4",
+    "tier": "a",
+    "start": "2026-10-01",
+    "results": [
+     "W FaZe 2-0",
+     "W Alliance 2-0",
+     "W Luminosity 2-0",
+     "L Astralis 1-3"
+    ],
+    "end": "2026-10-04"
+   },
+   {
+    "event": "NODWIN Clutch Series 12",
+    "tier": "b",
+    "start": "2026-09-25",
+    "results": [
+     "W INOX Division 2-0",
+     "W Color 2-1",
+     "W FOKUS 2-0",
+     "W 33 2-0"
+    ],
+    "end": "2026-09-28"
+   },
+   {
+    "event": "CCT Europe 2026 Series 9",
+    "tier": "b",
+    "start": "2026-09-24",
+    "results": [
+     "W Just Players 2-0",
+     "L Black Phoenix 1-2"
+    ],
+    "end": "2026-09-26"
+   },
+   {
+    "event": "CCT Europe 2026 Series 8",
+    "tier": "b",
+    "start": "2026-09-12",
+    "results": [
+     "W Just Players 2-0",
+     "W SINNERS 2-0",
+     "W Metizport 2-0"
+    ],
+    "end": "2026-09-14"
+   },
+   {
+    "event": "PGL Masters Bucharest 2026: European Qualifier",
+    "tier": "b",
+    "start": "2026-09-09",
+    "results": [
+     "W Inner Circle 2-0",
+     "W SINNERS 2-1",
+     "W The One 2-0",
+     "W B8 3-0"
+    ],
+    "end": "2026-09-12"
+   },
+   {
+    "event": "1win Private Club 1: Closed Qualifier",
+    "tier": "b",
+    "start": "2026-09-08",
+    "results": [
+     "W Color 2-0",
+     "W HOTU 2-1",
+     "L K27 1-2"
+    ],
+    "end": "2026-09-10"
+   },
+   {
+    "event": "Stake Ranked Episode 4: Closed Qualifier",
+    "tier": "b",
+    "start": "2026-09-03",
+    "results": [
+     "W Iberian Soul 2-1",
+     "W Nemesis 2-0",
+     "W FOKUS 2-0"
+    ],
+    "end": "2026-09-06"
+   },
+   {
+    "event": "PGL Masters Bucharest 2026: European Open Qualifier 1",
+    "tier": "b",
+    "start": "2026-09-04",
+    "results": [
+     "W Betclic 1-0",
+     "W ASTRAL 2-1",
+     "W BRUTE 2-1"
+    ],
+    "end": "2026-09-04"
+   },
+   {
+    "event": "Intel Extreme Masters Beijing 2026: Global Qualifier",
+    "tier": "a",
+    "start": "2026-09-02",
+    "results": [
+     "W BIG 2-1",
+     "L HOTU 0-2",
+     "L K27 0-2"
+    ],
+    "end": "2026-09-03"
+   },
+   {
+    "event": "CCT Europe 2026 Series 7",
+    "tier": "b",
+    "start": "2026-08-27",
+    "results": [
+     "W Black Phoenix 2-0",
+     "L Phantom 1-2"
+    ],
+    "end": "2026-08-29"
+   },
+   {
+    "event": "Intel Extreme Masters Beijing 2026: Global Open Qualifier",
+    "tier": "b",
+    "start": "2026-08-24",
+    "results": [
+     "W QUAZAR 1-0",
+     "W Acend 2-0"
+    ],
+    "end": "2026-08-24"
+   }
+  ]
+ },
+ "100 Thieves": {
+  "since": "2026-10-01",
+  "tiers": [
+   "s",
+   "a"
+  ],
+  "maps": 17,
+  "players": [
+   {
+    "player": "poiii",
+    "maps": 17,
+    "rating": 1.2,
+    "adr": 77.6,
+    "kast": 77.7,
+    "hs_pct": 61.1,
+    "kd": 1.3,
+    "opening_diff": 7,
+    "opening_per_round": 0.217,
+    "clutches": 2
+   },
+   {
+    "player": "dev1ce",
+    "maps": 17,
+    "rating": 1.13,
+    "adr": 76.3,
+    "kast": 77.7,
+    "hs_pct": 32.3,
+    "kd": 1.27,
+    "opening_diff": 11,
+    "opening_per_round": 0.206,
+    "clutches": 4,
+    "low_hs": true
+   },
+   {
+    "player": "rain",
+    "maps": 17,
+    "rating": 1.0,
+    "adr": 74.5,
+    "kast": 71.5,
+    "hs_pct": 53.0,
+    "kd": 1.05,
+    "opening_diff": 4,
+    "opening_per_round": 0.18,
+    "clutches": 4
+   },
+   {
+    "player": "sirah",
+    "maps": 17,
+    "rating": 1.0,
+    "adr": 65.4,
+    "kast": 75.2,
+    "hs_pct": 51.1,
+    "kd": 1.08,
+    "opening_diff": 5,
+    "opening_per_round": 0.177,
+    "clutches": 2
+   },
+   {
+    "player": "Gizmy",
+    "maps": 17,
+    "rating": 0.92,
+    "adr": 75.7,
+    "kast": 74.1,
+    "hs_pct": 57.5,
+    "kd": 0.95,
+    "opening_diff": -5,
+    "opening_per_round": 0.217,
+    "clutches": 1
+   }
+  ],
+  "events": [
+   {
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "tier": "s",
+    "start": "2026-11-28",
+    "results": [
+     "W MIBR 1-0",
+     "L FUT 0-1",
+     "L Nemiga 0-1",
+     "W PVISION 2-0",
+     "W FlyQuest 2-1"
+    ],
+    "end": "2026-12-01"
+   },
+   {
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "tier": "s",
+    "start": "2026-11-24",
+    "results": [
+     "W Chinggis Warriors 1-0",
+     "L Imperial 0-1",
+     "L Eternal Fire 0-1",
+     "W 9z 2-1",
+     "W M80 2-1"
+    ],
+    "end": "2026-11-27"
+   },
+   {
+    "event": "PGL Cluj-Napoca 2027: Closed Qualifier",
+    "tier": "b",
+    "start": "2026-11-15",
+    "results": [
+     "W Eternal Fire 2-1",
+     "W PVISION 2-1",
+     "W fnatic 2-1"
+    ],
+    "end": "2026-11-17"
+   },
+   {
+    "event": "FiReSPORTS Last Chance 2026",
+    "tier": "b",
+    "start": "2026-10-29",
+    "results": [
+     "W Arena Pro 2-0",
+     "W Bounty Hunters 2-0",
+     "W Isurus 2-0",
+     "W BESTIA 2-0",
+     "W Wildcard 2-0"
+    ],
+    "end": "2026-11-01"
+   },
+   {
+    "event": "Stake Pulse Beat III",
+    "tier": "b",
+    "start": "2026-10-13",
+    "results": [
+     "W JiJieHao 2-0",
+     "W Liquid 2-1",
+     "W Sangal 2-0",
+     "L MIBR 0-2",
+     "L HEROIC 1-2"
+    ],
+    "end": "2026-10-17"
+   },
+   {
+    "event": "Journey Autumn 2026",
+    "tier": "b",
+    "start": "2026-10-02",
+    "results": [
+     "W Anteiku 1-0",
+     "W Lilmix 1-0",
+     "W Nordic Partners 1-0",
+     "W Eternal Fire 1-0",
+     "L SINNERS 0-1",
+     "W Voca 2-0",
+     "L JiJieHao 1-2"
+    ],
+    "end": "2026-10-03"
+   },
+   {
+    "event": "Stake Pulse Beat II",
+    "tier": "b",
+    "start": "2026-09-23",
+    "results": [
+     "W EAC 2-0",
+     "W Phantom 2-1",
+     "W BBL 2-0",
+     "W Astralis 2-1",
+     "L HEROIC 1-2"
+    ],
+    "end": "2026-09-26"
+   },
+   {
+    "event": "Thunderpick World Championship 2026: Global Qualifier",
+    "tier": "a",
+    "start": "2026-09-09",
+    "results": [
+     "L BBL 1-2",
+     "W Acend 2-0",
+     "W 3DMAX 2-0",
+     "L HOTU 0-2"
+    ],
+    "end": "2026-09-12"
+   },
+   {
+    "event": "Intel Extreme Masters Beijing 2026: Global Open Qualifier",
+    "tier": "b",
+    "start": "2026-08-24",
+    "results": [
+     "W INOX Division 1-0",
+     "L Eternal Fire 1-2"
+    ],
+    "end": "2026-08-24"
+   }
+  ]
+ },
+ "NAVI": {
+  "since": "2026-10-01",
+  "tiers": [
+   "s",
+   "a"
+  ],
+  "maps": 53,
+  "players": [
+   {
+    "player": "w0nderful",
+    "maps": 53,
+    "rating": 1.23,
+    "adr": 79.5,
+    "kast": 79.2,
+    "hs_pct": 37.1,
+    "kd": 1.41,
+    "opening_diff": 78,
+    "opening_per_round": 0.168,
+    "clutches": 15,
+    "low_hs": true
+   },
+   {
+    "player": "b1t",
+    "maps": 53,
+    "rating": 1.07,
+    "adr": 78.1,
+    "kast": 77.4,
+    "hs_pct": 61.1,
+    "kd": 1.16,
+    "opening_diff": 10,
+    "opening_per_round": 0.168,
+    "clutches": 15
+   },
+   {
+    "player": "makazze",
+    "maps": 53,
+    "rating": 1.0,
+    "adr": 80.1,
+    "kast": 72.8,
+    "hs_pct": 52.4,
+    "kd": 0.99,
+    "opening_diff": 10,
+    "opening_per_round": 0.296,
+    "clutches": 6
+   },
+   {
+    "player": "iM",
+    "maps": 53,
+    "rating": 0.98,
+    "adr": 72.5,
+    "kast": 72.5,
+    "hs_pct": 43.7,
+    "kd": 0.98,
+    "opening_diff": -16,
+    "opening_per_round": 0.225,
+    "clutches": 12
+   },
+   {
+    "player": "Aleksib",
+    "maps": 53,
+    "rating": 0.84,
+    "adr": 62.0,
+    "kast": 76.8,
+    "hs_pct": 45.2,
+    "kd": 0.85,
+    "opening_diff": -37,
+    "opening_per_round": 0.139,
+    "clutches": 21
+   }
+  ],
+  "events": [
+   {
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "tier": "s",
+    "start": "2026-11-28",
+    "results": [
+     "W PVISION 1-0",
+     "L Astralis 0-1",
+     "W Liquid 1-0",
+     "L NIP 1-2",
+     "W The MongolZ 2-1"
+    ],
+    "end": "2026-12-01"
+   },
+   {
+    "event": "Intel Extreme Masters Beijing 2026",
+    "tier": "s",
+    "start": "2026-11-02",
+    "results": [
+     "W Falcons 2-0",
+     "L FURIA 1-2",
+     "W B8 2-0",
+     "W Falcons 2-1",
+     "W PVISION 2-1",
+     "L The MongolZ 0-2",
+     "W BB Team 2-0"
+    ],
+    "end": "2026-11-08"
+   },
+   {
+    "event": "Circuito Retake Season 13",
+    "tier": "c",
+    "start": "2026-10-30",
+    "results": [
+     "W Toobisie 2-0"
+    ],
+    "end": "2026-10-30"
+   },
+   {
+    "event": "PGL Masters Bucharest 2026",
+    "tier": "s",
+    "start": "2026-10-24",
+    "results": [
+     "W G2 2-0",
+     "W FURIA 2-0",
+     "L BB Team 0-2",
+     "L Vitality 0-2",
+     "W Spirit 2-1",
+     "L Vitality 1-2"
+    ],
+    "end": "2026-10-29"
+   },
+   {
+    "event": "ESL Pro League Season 24",
+    "tier": "s",
+    "start": "2026-10-03",
+    "results": [
+     "W G2 2-0",
+     "L Vitality 1-2",
+     "W 9z 2-0",
+     "L Falcons 1-2",
+     "L PVISION 1-2"
+    ],
+    "end": "2026-10-07"
+   },
+   {
+    "event": "StarLadder StarSeries Fall 2026",
+    "tier": "s",
+    "start": "2026-09-17",
+    "results": [
+     "L Aurora 0-2",
+     "L MOUZ 1-2"
+    ],
+    "end": "2026-09-18"
+   },
+   {
+    "event": "BLAST Open Fall 2026",
+    "tier": "s",
+    "start": "2026-08-26",
+    "results": [
+     "L M80 1-2",
+     "W paiN 2-0",
+     "L G2 0-2"
+    ],
+    "end": "2026-08-30"
+   },
+   {
+    "event": "Esports World Cup 2026",
+    "tier": "s",
+    "start": "2026-08-15",
+    "results": [
+     "W The MongolZ 2-1",
+     "L Legacy 0-2"
+    ],
+    "end": "2026-08-20"
+   }
+  ]
+ }
+}

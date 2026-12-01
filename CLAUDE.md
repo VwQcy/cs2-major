@@ -23,6 +23,8 @@
 - 文件：`site/index.html`（页面和绘制脚本）、`site/js/dash.js`（小型运行时：`dash.loader/calc/data/draw`）、
   `site/js/site.js`（主题切换、数据集清单）、`site/css/site.css`、`site/data/`（`sources.json` 列出每个数据集
   对应哪个数据文件；数据文件本身是 JSON）、`site/img/`（从 `cs2-majors/*/icons/` 复制，不要手改）。
+- 网站数据 `site/data/singapore_2026.json` 由 `python3 cs2-majors/tools/site_data.py cs2-majors/<Major>` 从这届的 `data/`
+  生成（同时刷新 `info.json` 里 32 支战队的战绩），不要手改；新数据集要在 `site/data/sources.json` 登记、在页面脚本里加 loader。
 - 改完数据或图标后运行 `python3 cs2-majors/tools/build_site.py`：复制图标、生成 `site/data/data.js`、检查路径。
   然后用无头浏览器打开 `site/index.html` 截图检查（电脑宽度、手机宽度、浅色和深色），控制台不能有报错。
 - 仓库公开：不要提交密码、令牌、个人邮箱或其他私人信息。
@@ -34,7 +36,13 @@
   侧栏里每一项可以展开/收起（当前打开的那一项自动展开），带“全部展开 / 全部折叠 / 回到顶部”；正文每一部分点标题栏可以折叠。
 - “赛事信息”放：赛事概况（赛程、赛制、地图池、竞猜规则）、参赛战队、HLTV 世界排名、HLTV 年度 Top 20、
   近三个月地图胜率（不区分是不是 Major 的比赛，可按地图排序）、本届 Major 全部选手数据。
-- 每个阶段的总结里，地图胜率只算这一阶段的比赛；选手数据不放在阶段总结里，统一在“赛事信息”。
+- 每个阶段的总结里，地图胜率只算这一阶段的比赛；完整选手表不放在阶段总结里，统一在“赛事信息”。
+- 各阶段分清：阶段总结的速评、逐轮复盘、选手 Rating 只写这一阶段；战队背景（`data/team_profiles.json`：阵容和角色、打法、
+  Major 之前的近况）只写 Major 之前的事，阶段内的表现不要写进背景。
+- 每个阶段总结有：总览、我的竞猜 vs 结果、逐轮复盘（每一轮发生了什么、对下一轮配对的影响，`data/stage_rounds.json`）、
+  每场比分地图和本场最佳、这一阶段的地图胜负、战队速评（含背景和这一阶段每名选手的 Rating）、总结经验。
+- 下一阶段开赛前在这届 Major 下面加“StageN 竞猜”：我的作业（10 个选择、理由、风险、概率）、第一轮逐场分析、
+  逐轮推演（majors.im 分支截图）、概率表、战队背景。
 - 每届 Major 用自己的数据文件和带前缀的数据集（新加坡：`site/data/singapore_2026.json` → `sg_*`；
   赛事信息：`site/data/info.json` → `info_*`），不同 Major 的数据不放进同一个数据集。
 - 界面是 CS2 风格（深色 HUD 栏、CS2 橙色、#排名徽章、地图缩略图），浅色和深色主题都要能看。
@@ -47,10 +55,17 @@
    `cs2-majors/tools/majors_view.js` 用无头浏览器打开 majors.im 并截图（在未开打的对阵上点选胜者，后面几轮会自动重算）；
    `cs2-majors/tools/majors_im.py` 只负责读出赛事数据（Valve 排名、已出比分）作为推演起点。
    答复里写明推演了哪几轮、哪些关键分支。
-2. **用 bo3.gg 补数据**：`bo3_form.py` 拉各队近三个月的地图战绩，`major_data.py` 拉这届 Major 已打完的比赛和选手数据。
+2. **用 bo3.gg 补数据**：`bo3_form.py` 拉各队近三个月的地图战绩，`major_data.py` 拉这届 Major 已打完的比赛和选手数据，
+   `recent_players.py` 拉还没在本届出场的战队最近的选手 Rating 和赛事比分；第一轮赛前赔率从 bo3.gg 比赛接口的 `bet_updates` 读
+   （只用未开赛比赛的赔率：已结束比赛存的是临场赔率，已经知道结果）。
+   `swiss_model.py` 模拟整个阶段（地图战绩 65% + HLTV 积分 35%，第一轮向赔率靠拢一半），`pickem_opt.py` 找“至少对 5 个”
+   概率最高的组合；换权重（`W_RES`、`R1_PULL`）重跑，只把稳定的选择当结论。`majors_click.js` 在 majors.im 上设分支截图。
+   网页抓取（WebFetch）在这个环境里打不开任何外网页面，背景资料用网页搜索读。
 3. 按 `cs2-majors/lessons.md` 的思路判断：近况比排名重要、BO1 看地图、BO3 看整体、3-0 看路径、
    名气和新阵容打折、亚洲 Major 的亚太战队、0-3 找“战绩有水分”的战队。
 4. 输出完整 10 个选择（2 个 3-0、6 个 3-1/3-2、2 个 0-3），每个附一句理由和风险，并说明整体把握。
+5. 竞猜在这一阶段第一场开打时锁定：先算清开赛时间（bo3.gg 赛程，换成新加坡时间），先把作业发给用户，再更新网站。
+   第三阶段全部是 BO3。
 
 ## 用语
 
@@ -64,14 +79,16 @@
 ## 每个阶段结束后
 
 1. `python3 cs2-majors/tools/major_data.py cs2-majors/<Major>` 更新比赛、选手、这届的地图战绩；
-   `python3 cs2-majors/tools/bo3_form.py cs2-majors/<Major>` 更新近三个月地图战绩。
+   `python3 cs2-majors/tools/bo3_form.py cs2-majors/<Major>` 更新近三个月地图战绩；
+   `python3 cs2-majors/tools/match_players.py cs2-majors/<Major> N` 生成每场比赛的选手数据和本场最佳。
+   用户发来竞猜截图后写 `data/stageN_pickem.json`。
 2. 更新 HLTV 排名（见下），写 `data/hltv_ranks.json`；写 `data/stageN_notes.json`（每队一句话速评），再运行
    `python3 cs2-majors/tools/stage_data.py cs2-majors/<Major> N` 生成 `data/stageN_data.json`。
 3. 做“StageN 总结”，放进这届 Major 在赛事库（`site/`）里的那一项：结果、我的竞猜 vs 最终结果、逐轮形势、每场比分和地图、
    这一阶段的地图胜负、每队一句话速评、总结经验。全部出场选手数据（Rating 从高到低，KDA、ADR 等，不列 K、D、A 三项）
    和近三个月地图胜率更新到“赛事信息”。
    战队、地图、选手都配图标（`majors_view.js --logos` + `cs2_icons.py`；`player_photos.py`）。总结写思路，不死板复述。
-4. 运行 `build_site.py`，截图检查网站。更新 `lessons.md`、`cs2-majors/README.md`，
+4. 写 `data/stage_rounds.json` 里这一阶段的逐轮复盘，需要时补 `data/team_profiles.json`；运行 `site_data.py`、`build_site.py`，截图检查网站。更新 `lessons.md`、`cs2-majors/README.md`，
    每周一 HLTV 排名更新后刷新赛事信息（`info_data.py`，再更新 `site/data/info.json`）。
 
 ## 计分规则（容易出错）
@@ -104,4 +121,6 @@
 - `cs2-majors/info/`：HLTV 世界排名、HLTV 年度 Top 20、`data.json` 和图标（赛事信息页用）
 - `cs2-majors/2026-singapore/`：新加坡 Major（`major.json`、`data/`、`icons/`、`stage1-summary.md`）
 - `cs2-majors/tools/`：`majors_view.js`、`majors_im.py`、`major_data.py`、`bo3_form.py`、`stage_data.py`、
-  `player_photos.py`、`cs2_icons.py`、`info_data.py`、`build_site.py`（生成网站数据和图标）
+  `player_photos.py`、`cs2_icons.py`、`info_data.py`、`match_players.py`（每场选手数据）、`recent_players.py`（近期选手和赛事）、
+  `swiss_model.py`（瑞士轮模拟）、`pickem_opt.py`（竞猜组合）、`majors_click.js`（majors.im 分支截图）、
+  `site_data.py`（生成网站数据）、`build_site.py`（复制图标、生成 data.js）

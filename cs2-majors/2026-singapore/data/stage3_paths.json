@@ -1,0 +1,34 @@
+{
+ "note": "第三阶段逐轮推演（2026-12-02 开赛前）：第一轮 8 场逐一分析，第二、三轮用 majors.im 把关键分支一个个设出来看配对，第四、五轮看各队最可能的晋级/淘汰路径。全部 BO3。",
+ "r1": [
+  {"a": "Falcons", "b": "100 Thieves", "time": "12/2 12:00",
+   "text": "Falcons 是 6 月科隆 Major 冠军，但下半年没进过决赛，近三个月地图 24-22；m0NESY 10 月以来 1.16，NiKo 只有 1.00。100 Thieves 两个阶段都打满 5 轮，dev1ce（第二阶段 1.25）、poiii 状态好，大赛韧性强。市场 68% Falcons，是第一轮最可能爆冷的几场之一。"},
+  {"a": "BB Team", "b": "Nemiga", "time": "12/2 12:00",
+   "text": "第一轮最接近的一场（市场 57% BB Team）。10 月布加勒斯特 BB Team 2-0 赢过 Nemiga；Nemiga 的 Ancient 本届 3-0，BB Team 打强队不怵（IEM 北京淘汰 FURIA）。这一场的胜负决定第二轮 0-1 组怎么配对（见下面的分支）。"},
+  {"a": "MOUZ", "b": "FUT", "time": "12/2 14:30",
+   "text": "Valve 排名第一的 MOUZ 碰上最难的对手：FUT 8 月 EWC 2-0 赢过 MOUZ，第二阶段 3-0、四张图全胜，dem0n 1.27；MOUZ 11 月 BLAST Rivals 2-1 赢回来，五个人都稳。市场 63% MOUZ。MOUZ 3-0 的概率因此比 Vitality、FURIA 低，所以把 MOUZ 放在晋级槽位。"},
+  {"a": "Spirit", "b": "Astralis", "time": "12/2 14:30",
+   "text": "市场 79% Spirit，第一轮最大的热门。Astralis 10 月才换上指挥 siuhy，第二阶段靠关键回合 3-1，但团队火力不足（siuhy 0.75、phzy 0.89），碰 donk（10 月以来 1.22）这样的火力点吃亏。"},
+  {"a": "Vitality", "b": "G2", "time": "12/2 17:00",
+   "text": "市场 76% Vitality。G2 第二阶段 3-0，r1nkle、NertZ、HeavyGod 都在 1.16 以上，但这套阵容下半年在强队面前一直输；Vitality 有 ZywOo（1.21）和 ESL Pro League、StarSeries 两个冠军。"},
+  {"a": "Legacy", "b": "NAVI", "time": "12/2 17:00",
+   "text": "唯一一场 Valve 排名低的一方被看好：市场 70% NAVI。Legacy 10 月以来 15 场 3 胜 12 负、赛前换了人；NAVI 刚在第二阶段打完 5 轮，但 IEM 北京两次赢 Falcons。majors.im 默认 Legacy 赢（按 Valve 排名），实际推演要把 NAVI 设成胜者。"},
+  {"a": "FURIA", "b": "NIP", "time": "12/2 19:30",
+   "text": "市场 73% FURIA。FURIA 最近 4 个赛事 3 个冠军、HLTV 第 1；NIP 本届 7 场赢 6 场，stavn 1.21，正在势头上，但下半年碰强队很少赢（Thunderpick 0-2 Falcons、0-2 Aurora）。"},
+  {"a": "Aurora", "b": "The One", "time": "12/2 19:30",
+   "text": "市场 63% Aurora。10 月 ESL Pro League Aurora 2-0 赢过 The One；但 Aurora 11 月 4 日以后没打过正式比赛，IEM 北京早早出局，XANTARES 10 月以来只有 0.91。The One 有第二阶段四场比赛的手感。"}
+ ],
+ "r2": [
+  {"title": "主线：BB Team、NAVI 赢（其余按热门）",
+   "text": "1-0 组：MOUZ–NAVI、Vitality–Falcons、FURIA–BB Team、Aurora–Spirit。0-1 组：Legacy–100 Thieves、FUT–Nemiga、G2–Astralis、NIP–The One。MOUZ 第二轮碰 NAVI 不轻松，Vitality、FURIA 的第二轮对手相对好打，这是两者 3-0 概率最高的原因。0-3 槽位的 Legacy、Astralis 在这条线上分别碰 100 Thieves 和 G2，两个 0-3 可以同时成立。",
+   "img": "s3_branch_main.webp"},
+  {"title": "分支：Nemiga 赢 BB Team",
+   "text": "1-0 组变成 MOUZ–NAVI、Vitality–Nemiga、FURIA–Falcons、Aurora–Spirit；0-1 组 BB Team–100 Thieves、Legacy–Astralis、FUT–The One、G2–NIP。Legacy 和 Astralis 第二轮直接碰面，两个 0-3 最多只能对一个；BB Team 在 0-1 组排最高、碰最低的 100 Thieves，很容易回到 1-1。",
+   "img": "s3_branch_nemiga.webp"},
+  {"title": "分支：FUT 爆冷 MOUZ",
+   "text": "1-0 组：Vitality–NAVI、FURIA–FUT、Aurora–Falcons、Spirit–BB Team；MOUZ 掉进 0-1 组碰 100 Thieves。FURIA 第二轮要打状态正热的 FUT，3-0 难度上升；MOUZ 大概率 1-1 后走晋级路线，正好对应晋级槽位。",
+   "img": "s3_branch_fut.webp"}
+ ],
+ "r3": "2-0 组按 Buchholz 分、再按开赛排位配对，四支热门都 2-0 时多半是 MOUZ–Spirit、Vitality–FURIA：Vitality、FURIA 两个 3-0 最多只能中一个，但“至少中一个”的概率（53.5%）在所有组合里最高。0-2 组两两对决，总有两支能拿到第一场胜利，这是 0-3 只选两支、且要避开第二轮互碰的原因。",
+ "r45": "第四、五轮全是 BO3 的晋级/淘汰战。中游的 BB Team、Aurora、NAVI、FUT 最常走的路线是 1-1 → 2-1 或 1-2 → 3-1/3-2，所以放进晋级槽位；他们 3-0 的概率约 11%–14%，0-3 都不到 9%。Falcons、Nemiga 的晋级概率和 NAVI 只差 0-1 个百分点，是可以互换的备选。"
+}

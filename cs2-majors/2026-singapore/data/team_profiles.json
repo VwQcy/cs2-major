@@ -1,0 +1,265 @@
+{
+ "note": "战队背景：阵容和角色、打法、这届 Major 之前的近况。指挥只写公开报道能确认的；狙击手按本届（或近两个月 S/A 级比赛）队内爆头率最低的选手推断。近况来自 bo3.gg 的比赛记录；赛事冠军等背景经网页搜索核对（2026-12-02）。阶段内的表现另见各阶段的速评。",
+ "sources": [
+  "bo3.gg 比赛和选手数据",
+  "网页搜索：strafe.com、dotesports.com、esports.gg、fragster.com、insider-gaming.com、pley.gg 等的报道摘要"
+ ],
+ "teams": {
+  "MOUZ": {
+   "igl": "xertioN",
+   "awp": "torzsi",
+   "coach": "sycrone",
+   "roster": "xertioN（指挥）、torzsi（狙击手）、Spinx、xelex、PR",
+   "style": "4 月放走 Brollan 和 Jimpphat 以后改由 xertioN 指挥，补进青训的 xelex 和 PR。五个人 10 月以来 Rating 都在 0.99 以上，没有短板也没有单核，打法偏控图和交叉火力，torzsi 的狙是最稳的一环。",
+   "context": "11 月 IEM 北京 11 张图全胜夺冠（决赛 3-0 The MongolZ，xertioN MVP），BLAST Open、ESL Pro League S24 都打进决赛；BLAST Rivals 0-2 输给 Spirit，最近对 Vitality 三连胜。"
+  },
+  "Vitality": {
+   "igl": "apEX",
+   "awp": "ZywOo",
+   "coach": null,
+   "roster": "apEX（指挥）、ZywOo（狙击手）、ropz、flameZ、mezii",
+   "style": "ZywOo 是全队的上限（10 月以来 Rating 1.21），ropz 1.13 负责后半段和残局。apEX 的指挥节奏快，敢于在关键回合打强起和换点，个人数据最低（0.77）是常态。",
+   "context": "9 月 StarSeries（决赛 3-1 Aurora，ZywOo MVP）和 10 月 ESL Pro League S24（决赛 3-0 MOUZ）两连冠；之后布加勒斯特半决赛 0-2 Nemiga，BLAST Rivals 1-2 FURIA、0-2 MOUZ，最近一个月状态回落；对 MOUZ 已经连输三次。mezii 一度缺阵由 jL 顶替，现已回归。"
+  },
+  "FURIA": {
+   "igl": "FalleN",
+   "awp": "molodoy",
+   "coach": null,
+   "roster": "FalleN（指挥）、molodoy（狙击手）、KSCERATO、yuurih、YEKINDAR",
+   "style": "FalleN 指挥，狙击交给年轻的 molodoy（10 月以来 1.17）；YEKINDAR 负责第一时间的突破，KSCERATO 是最稳的步枪手。打法主动，T 方节奏快，Ancient、Dust2、Mirage 是常用图。",
+   "context": "HLTV 世界第 1。10 月以来拿下 Thunderpick 世界锦标赛（3-2 BB Team）、PGL 布加勒斯特（3-2 Nemiga，YEKINDAR MVP）、BLAST Rivals（决赛 3-0 Spirit，KSCERATO MVP），最近 4 个赛事 3 个冠军。6 月科隆 Major 决赛 0-3 输给 Falcons。据报道这是 FalleN 的最后一届 Major。IEM 北京八强 1-2 输给 BB Team。"
+  },
+  "Aurora": {
+   "igl": "kyxsan",
+   "awp": "woxic",
+   "coach": null,
+   "roster": "kyxsan（指挥）、woxic（狙击手）、XANTARES、Wicadia、Jimpphat",
+   "style": "土耳其火力核心（XANTARES、woxic、Wicadia）加上 7 月加入的指挥 kyxsan 和 Jimpphat。woxic 的狙击是开局的主要手段；XANTARES 10 月以来只有 0.91，过去的单核火力不在状态。",
+   "context": "9 月 StarSeries 亚军（1-3 Vitality）；布加勒斯特 2-0 Nemiga、2-1 Liquid 后 0-2 输给 MOUZ；IEM 北京 0-2 Liquid、0-2 BB Team 早早出局，11 月 4 日以后没有正式比赛。"
+  },
+  "Spirit": {
+   "igl": "magixx",
+   "awp": "sh1ro",
+   "coach": "hally",
+   "roster": "magixx（指挥）、sh1ro（狙击手）、donk、zont1x、tN1R",
+   "style": "围绕 donk（10 月以来 1.22）的火力体系：donk 拿开局和枪位，sh1ro 稳守，其他三人做功能。今年重组时让 magixx、zont1x 回归，给 donk 更多支援。",
+   "context": "8 月 EWC 冠军（决赛 3-1 FUT）、9 月 BLAST Open 冠军（3-1 MOUZ），11 月 BLAST Rivals 亚军（0-3 FURIA）。10 月起状态起伏：EPL 两次输 MOUZ，还 0-2 输给 The One 和 Aurora；科隆 Major 四强（1-2 Falcons）。"
+  },
+  "BB Team": {
+   "igl": "Boombl4",
+   "awp": "zorte",
+   "coach": null,
+   "roster": "Boombl4（指挥）、zorte（狙击手）、s1ren、Magnojez、d1Ledez",
+   "style": "Boombl4 的战术指挥，配合细、残局冷静，个人数据最低（0.82）。s1ren 曾因签证缺席科隆 Major，由 d1Ledez 顶上，现在两人都在阵中。",
+   "context": "Thunderpick 亚军（2-3 FURIA）、IEM 北京四强（八强 2-1 淘汰 FURIA），布加勒斯特赢过 Spirit、NAVI、Nemiga。打强队不怵，但也常输给中游战队（EPL 0-2 9z）。"
+  },
+  "Falcons": {
+   "igl": "karrigan",
+   "awp": "m0NESY",
+   "coach": null,
+   "roster": "karrigan（指挥）、m0NESY（狙击手）、NiKo、TeSeS、kyousuke",
+   "style": "6 月科隆 Major 冠军阵容（决赛 3-0 FURIA，m0NESY MVP，NiKo 拿到第一个 Major）。karrigan 的指挥偏慢节奏、靠中期调整；火力集中在 m0NESY（10 月以来 1.16）和 NiKo。",
+   "context": "下半年没有再进决赛：IEM 北京两次输给 NAVI，BLAST Rivals 0-2 Vitality、0-2 FURIA，Thunderpick 1-2 BB Team、1-2 Aurora。近三个月地图 24-22，NiKo 10 月以来只有 1.00。"
+  },
+  "Legacy": {
+   "igl": "arT",
+   "awp": "try",
+   "coach": null,
+   "roster": "arT（指挥）、try（狙击手）、latto、dumau、ksloks",
+   "style": "arT 的极端快攻体系，T 方喜欢一开局就冲点；狙击手 try 是唯一稳定输出（10 月以来 1.10）。ksloks 是 Major 前才补进来的新人，n1ssim 不在名单里。",
+   "context": "8 月 EWC 第三（淘汰 NAVI、FURIA），9 月 FISSURE Playground 3 冠军（3-0 G2）。10 月以来 15 场比赛 3 胜 12 负，IEM 北京、BLAST Rivals 4 连败，赛前还换了人。"
+  },
+  "FUT": {
+   "igl": "Krabeni",
+   "awp": "SunPayus",
+   "coach": null,
+   "roster": "Krabeni（指挥）、SunPayus（狙击手）、dem0n、dziugss、xfl0ud",
+   "style": "dziugss 说过“我们喜欢混乱”：节奏快、敢打对枪，dem0n 是火力核心。狙击手 SunPayus 原属 G2，xfl0ud 7 月从 HEROIC 加入。",
+   "context": "8 月 EWC 亚军（淘汰 MOUZ 2-0、FURIA 2-1），布加勒斯特 2-1 赢过 Vitality；BLAST Rivals 1-2 Spirit、1-2 MOUZ。"
+  },
+  "G2": {
+   "igl": "huNter-",
+   "awp": "r1nkle",
+   "coach": null,
+   "roster": "huNter-（指挥）、r1nkle（狙击手）、NertZ、HeavyGod、MATYS",
+   "style": "SunPayus 离队后由 r1nkle（从 NIP 替补位签下）接狙，huNter- 接过指挥。打法靠 NertZ、HeavyGod 的个人能力打第一枪，r1nkle 负责收尾。",
+   "context": "下半年很差：布加勒斯特、IEM 北京都小组出局，输过 PVISION、Aurora、DENDELE；只在 BLAST Rivals 2-1 赢过 MOUZ。"
+  },
+  "NIP": {
+   "igl": null,
+   "awp": "stavn",
+   "coach": null,
+   "roster": "stavn（狙击手）、xKacpersky、sjuush、Krimbo、adamb",
+   "style": "stavn 从步枪改打狙击，9 月起用 adamb。整体偏稳，靠交叉火力和补枪，Nuke 是最好的图（赛前 9-2）。今年换了很多人，指挥是谁公开资料没有确认。",
+   "context": "下半年主要打 Stake Ranked、Pulse Beat 等 A、B 级赛事，Thunderpick 0-2 Falcons、0-2 Aurora。"
+  },
+  "The One": {
+   "igl": "nafany",
+   "awp": "Artfr0st",
+   "coach": null,
+   "roster": "nafany（指挥）、Artfr0st（狙击手）、Ax1Le、fame、BELCHONOKK",
+   "style": "源自 nafany、Ax1Le 的 TDK 项目，8 月签入 1win。nafany 是老牌指挥，偶尔自己打出爆发（第一轮对 Eternal Fire 1.73）；Ax1Le、fame 负责火力。",
+   "context": "赢下 Moscow Cyber Games 拿到 Major 第二阶段直邀；ESL Pro League S24 2-0 Spirit、2-1 G2。比赛场次少，赛前三个月 21-21。"
+  },
+  "Astralis": {
+   "igl": "siuhy",
+   "awp": "phzy",
+   "coach": null,
+   "roster": "siuhy（指挥）、phzy（狙击手）、ryu、Staehr、Anlelele",
+   "style": "10 月刚换掉 HooXi、jabbi，由 10 月从 Liquid 来的 siuhy 指挥，Anlelele 也是新面孔。ryu 是火力点，狙击手 phzy。新阵容磨合才一个多月。",
+   "context": "下半年主要打 Stake Ranked、Pulse Beat，FISSURE Playground 3 小组出局。"
+  },
+  "Nemiga": {
+   "igl": null,
+   "awp": "khaN",
+   "coach": null,
+   "roster": "KaiR0N-、khaN（狙击手）、SYPH0、Xant3r、robo",
+   "style": "年轻的独联体阵容，Ancient 是招牌图（赛前 16-4）。打得最好时整队火力平均：布加勒斯特半决赛 robo 比 ZywOo 多 15 个击杀。",
+   "context": "10 月布加勒斯特亚军（2-0 Vitality、2-0 FUT、2-0 The MongolZ，决赛 2-3 FURIA）；其余大多是 CCT、NODWIN 等 B 级赛事，所以近三个月地图 71-28 有水分。"
+  },
+  "100 Thieves": {
+   "igl": null,
+   "awp": "dev1ce",
+   "coach": "gla1ve",
+   "roster": "dev1ce（狙击手）、rain、poiii、sirah、Gizmy",
+   "style": "dev1ce、rain 两位老将加上 poiii 的火力，教练是 gla1ve。打法稳，Dust2 是招牌（赛前 17-0）。两个阶段都打满 5 轮，大赛韧性强。",
+   "context": "今年重组，主要打 CCT、Stake Pulse Beat 等 B 级赛事，近三个月地图 54-26 有水分。"
+  },
+  "NAVI": {
+   "igl": "Aleksib",
+   "awp": "w0nderful",
+   "coach": "B1ad3",
+   "roster": "Aleksib（指挥）、w0nderful（狙击手）、iM、b1t、makazze",
+   "style": "四名核心从 2024 年初一起打到现在，体系成熟：w0nderful 的狙击（10 月以来 1.23）是开局支点，b1t、makazze 负责火力，Aleksib 偏重中后期调整。Ancient、Inferno 是强图。",
+   "context": "5 月 IEM 亚特兰大冠军，科隆 Major 9-16 名。IEM 北京四强（两次赢 Falcons，半决赛 0-2 The MongolZ）。"
+  },
+  "The MongolZ": {
+   "igl": "bLitz",
+   "awp": "910",
+   "coach": null,
+   "roster": "bLitz（指挥）、910（狙击手）、Techno4K、cobrazera、nin9",
+   "style": "bLitz 指挥的蒙古体系，节奏快、团队配合紧；夏天换人失败后在 10 月重组（cobrazera 回归、nin9 加入）。Techno4K 是火力点。",
+   "context": "10 月重组后 IEM 北京打进决赛（赢过 FURIA 和 NAVI，决赛 0-3 MOUZ）。"
+  },
+  "MIBR": {
+   "igl": null,
+   "awp": "nqz",
+   "coach": null,
+   "roster": "nqz（狙击手）、insani、LNZ、venomzera、tomaszin",
+   "style": "巴西阵容，nqz 的狙击是核心，insani 打第一枪。今年阵容一直在调整。",
+   "context": "Valve 排名第 19、HLTV 第 16，第二阶段直邀。"
+  },
+  "FlyQuest": {
+   "igl": null,
+   "awp": "aliStair",
+   "coach": null,
+   "roster": "aliStair（狙击手）、jks、nettik、INS、Vexite",
+   "style": "澳洲阵容，老将 jks 坐镇。Dust2 是招牌图（赛前 12-1）。",
+   "context": "赛前三个月 49-9，但 27 场全是 B、C 级赛事，S/A 级比赛一场没打。"
+  },
+  "PVISION": {
+   "igl": "Jame",
+   "awp": "Jame",
+   "coach": null,
+   "roster": "Jame（指挥兼狙击手）、FL1T、xiELO、zweih、HObbit",
+   "style": "Jame 指挥兼狙击，打法偏慢、重防守和残局，FL1T 是火力核心。Dust2 是短板（赛前 2-7）。",
+   "context": "HLTV 第 13，第一阶段排名最高的战队，但赛前三个月地图只赢 45%。"
+  },
+  "Liquid": {
+   "igl": "JT",
+   "awp": "Jorko",
+   "coach": null,
+   "roster": "JT（指挥）、Jorko（狙击手）、EliGE、NAF、malbsMd",
+   "style": "Jorko 7 月接替 ultimate 打狙，10 月 JT 接替 siuhy 指挥（siuhy 去了 Astralis）。北美老将 EliGE、NAF 是火力。Dust2 是短板（赛前 1-5）。",
+   "context": "新指挥上任才一个多月，HLTV 第 17。"
+  },
+  "Eternal Fire": {
+   "igl": null,
+   "awp": "regali",
+   "coach": null,
+   "roster": "regali（狙击手）、jottAAA、Kvem、MisteM、soulfly",
+   "style": "土耳其阵容，jottAAA 8 月从 Aurora 永久转会，是火力核心（两个阶段都在 1.14 以上）。Ancient 是强图（赛前 18-7）。",
+   "context": "HLTV 第 21；赛前三个月 68-43，Ancient 18-7。"
+  },
+  "Lynn Vision": {
+   "igl": null,
+   "awp": "z4kr",
+   "coach": null,
+   "roster": "Starry、z4kr（狙击手）、Westmelon、EmiliaQAQ、C4LLM3SU3",
+   "style": "中国战队，Starry 是火力核心，Dust2 是招牌图（赛前 10-3）。",
+   "context": "16 场赛前比赛 11 场是 C 级赛事。"
+  },
+  "Imperial": {
+   "igl": null,
+   "awp": "saadzin",
+   "coach": null,
+   "roster": "saadzin（狙击手）、decenty、noway、chelo、VINI",
+   "style": "巴西阵容，saadzin 是唯一的火力核心。Nuke 是强图（赛前 10-2）。",
+   "context": "赛前三个月 54-26 全是 B、C 级赛事。"
+  },
+  "HEROIC": {
+   "igl": "Chr1zN",
+   "awp": "MartinezSa",
+   "coach": "doto",
+   "roster": "Chr1zN（指挥）、MartinezSa（狙击手）、nilo、susp、Brollan",
+   "style": "7 月重建，补进 Brollan、MartinezSa 和教练 doto。Nuke 是最好的图（赛前 7-2）。",
+   "context": "7 月重建后的阵容，赛前三个月地图 54-29（65%），Mirage 5-6 是短板。"
+  },
+  "M80": {
+   "igl": null,
+   "awp": "slaxz",
+   "coach": null,
+   "roster": "JBa、Swisher、lake、slaxz（狙击手）、s1n",
+   "style": "北美阵容，JBa 是火力。",
+   "context": "赛前三个月地图 25-25（50%），Mirage 4-6。"
+  },
+  "Wildcard": {
+   "igl": null,
+   "awp": "fr3nd",
+   "coach": null,
+   "roster": "fr3nd（狙击手）、HexT、reck、cxzi、nEMANHA",
+   "style": "北美阵容，Nuke 是招牌（赛前 9-2）。",
+   "context": "赛前三个月地图 28-22，Mirage 5-7 是短板。"
+  },
+  "FaZe": {
+   "igl": null,
+   "awp": "JBOEN",
+   "coach": null,
+   "roster": "frozen、Twistzz、JBOEN（狙击手）、Neityu、jcobbb",
+   "style": "新阵容，frozen（1.15）个人状态在线，全队配合还没成型。",
+   "context": "赛前三个月地图 27-27（50%）。"
+  },
+  "9z": {
+   "igl": null,
+   "awp": "history",
+   "coach": null,
+   "roster": "HUASOPEEK、history（狙击手）、luchov、dgt、max",
+   "style": "南美阵容，赛前三个月地图只赢 30%。",
+   "context": "HLTV 第 18，但赛前三个月地图 12-28，而且全是 S 级赛事。"
+  },
+  "Chinggis Warriors": {
+   "igl": null,
+   "awp": "cool4st",
+   "coach": null,
+   "roster": "cool4st（狙击手）、sk0R、tikuak、ROUX、fury5k",
+   "style": "蒙古阵容，赛前 25 场全是 C 级赛事。",
+   "context": "HLTV 第 58，赛前 25 场比赛全是 C 级赛事。"
+  },
+  "DENDELE": {
+   "igl": null,
+   "awp": "maxxkor",
+   "coach": null,
+   "roster": "koala、doc、rdnzao、maxxkor（狙击手）、gafolo",
+   "style": "南美阵容，赛前战绩主要来自 B 级赛事。",
+   "context": "赛前 26 场比赛里 18 场是 B 级赛事。"
+  },
+  "GOSH": {
+   "igl": null,
+   "awp": "s1mple",
+   "coach": null,
+   "roster": "s1mple（狙击手）、Senzu、mzinho、Magisk、asap",
+   "style": "围绕 s1mple 组建的新阵容，7 月补进 mzinho 才凑齐五人。",
+   "context": "也称 BC.Game；赛前三个月地图 21-19（52%）。"
+  }
+ }
+}

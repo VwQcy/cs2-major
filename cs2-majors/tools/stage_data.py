@@ -49,13 +49,18 @@ def main():
             region.setdefault(name, REGION.get(r['region'], r['region']))
             if 'vrs_rank' in r:
                 rank[name] = r['vrs_rank']
-    stage_teams = [major['teams'][r['code']]['name'] for r in event['teams'][str(n - 1)]]
     order_rank = hltv['ranks'] if hltv else rank  # upsets and ordering follow HLTV when available
     pre = (lambda t: form['teams'].get(t, {}).get('pre', {'maps': {}, 'all': [0, 0]})) if form else None
     smooth = lambda wl: (wl[0] + 1) / (wl[0] + wl[1] + 2)
     alias = {t['name']: t.get('alias') for t in major['teams'].values()}
 
     ms = sorted((m for m in load('matches.json') if m['stage'] == stage), key=lambda m: (m['start'], m['id']))
+    # majors.im lists only the teams invited to this stage; the previous stage's qualifiers join from the matches
+    stage_teams = [major['teams'][r['code']]['name'] for r in event['teams'][str(n - 1)]]
+    for m in ms:
+        for t in (m['team_a'], m['team_b']):
+            if t not in stage_teams:
+                stage_teams.append(t)
     rec = {t: [0, 0] for t in stage_teams}
     matches, maps = [], []
     for m in ms:

@@ -1,0 +1,37 @@
+{
+ "note": "逐轮复盘：每一轮发生了什么、为什么、对下一轮的配对有什么影响。比分、地图来自 bo3.gg；本场最佳 = 胜方 Rating 最高的选手（HLTV 经典 Rating 1.0，按 bo3.gg 逐图数据计算）。",
+ "1": [
+  {"round": 1, "title": "第一轮：4 场爆冷，赛前地图更好的一方 8 场赢 7 场",
+   "text": "8 场 BO1 里 HLTV 排名靠后的战队赢了 4 场：Imperial 在 Mirage 13-6 HEROIC（saadzin 18-5），Lynn Vision 在 Inferno 13-11 9z，Wildcard 在赛前 9-2 的 Nuke 13-9 FaZe，FlyQuest 把 Eternal Fire 拖进赛前 12-1 的 Dust2 13-7。这一轮赛前在这张图上战绩更好的一方 8 场赢了 7 场，唯一的例外是 Liquid 在 Nuke 13-1 打穿 GOSH。",
+   "next": "按 Valve 排名配对，1-0 组排名最高的 NIP 碰最低的 Lynn Vision，PVISION 碰上同样 1-0 的 FlyQuest，也就落到了自己赛前 2-7 的 Dust2。"},
+  {"round": 2, "title": "第二轮：1-0 组两场爆冷，PVISION 输在 Dust2",
+   "text": "1-0 组：NIP 13-10 Lynn Vision（xKacpersky 23-13），Imperial 在赛前 10-2 的 Nuke 13-11 赢 100 Thieves，FlyQuest 在 Dust2 13-9 赢 PVISION，Liquid 13-8 Wildcard。0-1 组：HEROIC 13-3 Chinggis Warriors（nilo 2.02），FaZe 13-3 GOSH（Twistzz 2.06），M80 13-8 9z，Eternal Fire 13-8 DENDELE。",
+   "next": "2-0 组的 NIP、FlyQuest 都有自己最好的图可选；0-2 组是 9z、DENDELE、GOSH、Chinggis Warriors 四支状态最差的战队互相淘汰。"},
+  {"round": 3, "title": "第三轮：NIP、FlyQuest 3-0，DENDELE、GOSH 0-3",
+   "text": "2-0 组 BO3：NIP 2-0 Liquid（Inferno 13-3、Ancient 13-8，stavn 1.52），FlyQuest 2-0 Imperial（Dust2 13-11、Cache 13-9）。1-1 组 BO1：Eternal Fire 13-6 100 Thieves（jottAAA 1.52），Lynn Vision 又在 Dust2 13-8 Wildcard，M80 13-10 HEROIC，PVISION 13-10 FaZe。0-2 组：9z 2-0 DENDELE，Chinggis Warriors 2-1 GOSH，GOSH 的 s1mple 0-3 出局。",
+   "next": "2-1 组：Eternal Fire、PVISION、Liquid 实力明显高于对手；1-2 组的 FaZe、9z 都是“名气大、状态差”的战队。"},
+  {"round": 4, "title": "第四轮：2-1 组全部按排名走，1-2 组名气大的输",
+   "text": "Eternal Fire 先丢 Dust2（6-13）再赢 Anubis 13-3、Cache 13-4 拿下 M80，PVISION 2-0 Lynn Vision，Liquid 2-0 Imperial（Cache 16-13 加时），三支 3-1 晋级。1-2 组：HEROIC 2-1 FaZe（FaZe 输的两张图都只拿 3 个回合），100 Thieves 先丢 Nuke 5-13 后连赢两张图翻盘 9z，Wildcard 在 Nuke 19-16 双加时淘汰 Chinggis Warriors。",
+   "next": "2-2 组：Lynn Vision–HEROIC、Imperial–Wildcard、100 Thieves–M80，三场都是 BO3 决胜。"},
+  {"round": 5, "title": "第五轮：2-2 组三场都是 HLTV 排名低的赢",
+   "text": "Lynn Vision 2-0 HEROIC（Nuke 13-11、又一张 Dust2 13-6），Imperial 2-1 Wildcard（决胜图 Cache 13-8），100 Thieves 2-1 M80（决胜图 Mirage 13-5，poiii 1.42）。三支 3-2 晋级的战队赛前三个月地图胜率都在 66% 以上。",
+   "next": "第一阶段 33 场爆冷 16 场：在都是二三线战队的阶段，近况（赛前地图胜率）比排名更能说明问题。"}
+ ],
+ "2": [
+  {"round": 1, "title": "第一轮：直邀战队对第一阶段晋级队 6-2",
+   "text": "第一轮 8 场全是直邀战队碰第一阶段晋级的战队，直邀方赢了 6 场：FUT 13-10 FlyQuest（dem0n 1.45），The MongolZ 13-9 Lynn Vision，Astralis 13-9 Imperial，G2 13-8 Liquid（NertZ 1.38），The One 13-10 Eternal Fire（nafany 28-13），NAVI 13-10 PVISION。只有 NIP 在 Mirage 13-7 赢 Nemiga、100 Thieves 在 Cache 13-11 赢 MIBR。",
+   "next": "1-0 组按 Valve 排名配对：G2–NIP、FUT–100 Thieves、The One–The MongolZ、NAVI–Astralis。"},
+  {"round": 2, "title": "第二轮：0-1 组 3 张图打进加时",
+   "text": "1-0 组：G2 13-10 NIP（r1nkle 24-10），FUT 13-8 100 Thieves，The One 在 Mirage 13-10 爆冷 The MongolZ，Astralis 在 NAVI 的强图 Ancient 13-11 爆冷（ryu 1.41）。0-1 组三张加时：Liquid 19-17 Eternal Fire、MIBR 16-14 Imperial、FlyQuest 16-14 PVISION；Nemiga 13-1 Lynn Vision。",
+   "next": "2-0 组是 FUT、G2、The One、Astralis 四支直邀战队；赛前状态最好的 Nemiga 掉进 1-1 组，排名高的 NAVI、The MongolZ 也都 1-1。"},
+  {"round": 3, "title": "第三轮：FUT、G2 3-0，Lynn Vision、Imperial 0-3",
+   "text": "2-0 组 BO3：G2 2-0 The One（Dust2 13-6、Inferno 13-9，NertZ 38-23），FUT 2-0 Astralis（Dust2 13-11、Mirage 13-9）。1-1 组 BO1：NAVI 13-2 Liquid（b1t 20-5），The MongolZ 13-8 FlyQuest（Techno4K 1.73），NIP 13-10 MIBR，Nemiga 13-11 100 Thieves（dev1ce 32-15 输了）。0-2 组：Eternal Fire 2-0 Lynn Vision（13-3、13-2），PVISION 2-1 Imperial。",
+   "next": "2-1 组：The One–Nemiga、Astralis–The MongolZ、NIP–NAVI，都是 BO3。1-2 组 Liquid、Eternal Fire、PVISION 三支第一阶段 3-1 晋级的战队都站在淘汰边缘。"},
+  {"round": 4, "title": "第四轮：2-1 组三场全部爆冷",
+   "text": "HLTV 排名低的一方全赢：The One 先丢 Ancient 后 Cache 13-8、Dust2 13-6 翻盘 Nemiga（fame 55-37），Astralis 在决胜图 Cache 13-9 赢 The MongolZ，NIP 第一张图 Inferno 2-13 被打穿后 Mirage 13-11、Ancient 13-9 翻盘 NAVI（stavn 1.34）。1-2 组：MIBR 2-0 Liquid，FlyQuest 2-1 Eternal Fire（决胜图 Anubis 13-11），100 Thieves 2-0 PVISION（Dust2 16-14 加时）。",
+   "next": "2-2 组：Nemiga–MIBR、100 Thieves–FlyQuest、The MongolZ–NAVI。"},
+  {"round": 5, "title": "第五轮：NAVI 双加时救回赛点",
+   "text": "Nemiga 2-0 MIBR（Ancient 16-14 加时），100 Thieves 2-1 FlyQuest（决胜图 Ancient 13-1），NAVI 先丢 Cache 6-13，Nuke 双加时 19-17 扳平，Inferno 13-9 淘汰 The MongolZ。",
+   "next": "第二阶段爆冷 11 场，比第一阶段少 5 场；直邀战队 8 支里 6 支晋级，第一阶段上来的只有 NIP、100 Thieves。赛前地图胜率靠 B、C 级赛事堆出来的 FlyQuest、Imperial、Lynn Vision 全部出局。"}
+ ]
+}

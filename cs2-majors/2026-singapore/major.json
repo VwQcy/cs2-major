@@ -4,6 +4,7 @@
  "folder": "2026-singapore",
  "majors_im": "/2026/singapore",
  "dashboard": "https://vwqcy.github.io/cs2-major/#sg-overview",
+ "site_file": "singapore_2026.json",
  "stages": [
   {"name": "第一阶段", "dates": "2026-11-24 ~ 11-27", "bo3_slug": "pgl-major-singapore-2026-stage-1"},
   {"name": "第二阶段", "dates": "2026-11-28 ~ 12-01", "bo3_slug": "pgl-major-singapore-2026-stage-2"},

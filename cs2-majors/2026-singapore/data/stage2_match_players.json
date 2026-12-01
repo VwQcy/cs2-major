@@ -1,0 +1,3038 @@
+{
+ "134399": {
+  "mvp": {
+   "player": "dem0n",
+   "team": "FUT",
+   "rating": 1.45,
+   "k": 23,
+   "d": 15,
+   "adr": 99.0
+  },
+  "players": [
+   {
+    "player": "dem0n",
+    "team": "FUT",
+    "rating": 1.45,
+    "k": 23,
+    "d": 15,
+    "adr": 99.0
+   },
+   {
+    "player": "nettik",
+    "team": "FlyQuest",
+    "rating": 1.29,
+    "k": 21,
+    "d": 16,
+    "adr": 93.4
+   },
+   {
+    "player": "dziugss",
+    "team": "FUT",
+    "rating": 1.15,
+    "k": 15,
+    "d": 11,
+    "adr": 53.5
+   },
+   {
+    "player": "Vexite",
+    "team": "FlyQuest",
+    "rating": 1.13,
+    "k": 17,
+    "d": 17,
+    "adr": 83.0
+   },
+   {
+    "player": "aliStair",
+    "team": "FlyQuest",
+    "rating": 1.02,
+    "k": 17,
+    "d": 16,
+    "adr": 72.2
+   },
+   {
+    "player": "SunPayus",
+    "team": "FUT",
+    "rating": 0.92,
+    "k": 15,
+    "d": 14,
+    "adr": 74.3
+   },
+   {
+    "player": "xfl0ud",
+    "team": "FUT",
+    "rating": 0.89,
+    "k": 15,
+    "d": 16,
+    "adr": 79.0
+   },
+   {
+    "player": "Krabeni",
+    "team": "FUT",
+    "rating": 0.83,
+    "k": 15,
+    "d": 17,
+    "adr": 77.5
+   },
+   {
+    "player": "jks",
+    "team": "FlyQuest",
+    "rating": 0.59,
+    "k": 8,
+    "d": 16,
+    "adr": 48.9
+   },
+   {
+    "player": "INS",
+    "team": "FlyQuest",
+    "rating": 0.49,
+    "k": 9,
+    "d": 19,
+    "adr": 48.7
+   }
+  ]
+ },
+ "134400": {
+  "mvp": {
+   "player": "adamb",
+   "team": "NIP",
+   "rating": 1.27,
+   "k": 16,
+   "d": 11,
+   "adr": 76.6
+  },
+  "players": [
+   {
+    "player": "adamb",
+    "team": "NIP",
+    "rating": 1.27,
+    "k": 16,
+    "d": 11,
+    "adr": 76.6
+   },
+   {
+    "player": "KaiR0N-",
+    "team": "Nemiga",
+    "rating": 1.19,
+    "k": 16,
+    "d": 15,
+    "adr": 85.2
+   },
+   {
+    "player": "Krimbo",
+    "team": "NIP",
+    "rating": 1.17,
+    "k": 14,
+    "d": 12,
+    "adr": 68.3
+   },
+   {
+    "player": "sjuush",
+    "team": "NIP",
+    "rating": 1.13,
+    "k": 16,
+    "d": 13,
+    "adr": 80.0
+   },
+   {
+    "player": "stavn",
+    "team": "NIP",
+    "rating": 1.09,
+    "k": 12,
+    "d": 7,
+    "adr": 71.8
+   },
+   {
+    "player": "xKacpersky",
+    "team": "NIP",
+    "rating": 1.03,
+    "k": 14,
+    "d": 12,
+    "adr": 76.2
+   },
+   {
+    "player": "khaN",
+    "team": "Nemiga",
+    "rating": 0.99,
+    "k": 11,
+    "d": 12,
+    "adr": 61.1
+   },
+   {
+    "player": "SYPH0",
+    "team": "Nemiga",
+    "rating": 0.76,
+    "k": 11,
+    "d": 14,
+    "adr": 54.2
+   },
+   {
+    "player": "robo",
+    "team": "Nemiga",
+    "rating": 0.6,
+    "k": 10,
+    "d": 17,
+    "adr": 59.5
+   },
+   {
+    "player": "Xant3r",
+    "team": "Nemiga",
+    "rating": 0.57,
+    "k": 7,
+    "d": 14,
+    "adr": 56.3
+   }
+  ]
+ },
+ "134401": {
+  "mvp": {
+   "player": "Nertz",
+   "team": "G2",
+   "rating": 1.38,
+   "k": 19,
+   "d": 12,
+   "adr": 89.9
+  },
+  "players": [
+   {
+    "player": "Nertz",
+    "team": "G2",
+    "rating": 1.38,
+    "k": 19,
+    "d": 12,
+    "adr": 89.9
+   },
+   {
+    "player": "EliGE",
+    "team": "Liquid",
+    "rating": 1.37,
+    "k": 22,
+    "d": 16,
+    "adr": 106.6
+   },
+   {
+    "player": "MATYS",
+    "team": "G2",
+    "rating": 1.26,
+    "k": 17,
+    "d": 13,
+    "adr": 74.8
+   },
+   {
+    "player": "r1nkle",
+    "team": "G2",
+    "rating": 1.1,
+    "k": 14,
+    "d": 12,
+    "adr": 79.3
+   },
+   {
+    "player": "JT",
+    "team": "Liquid",
+    "rating": 1.07,
+    "k": 13,
+    "d": 14,
+    "adr": 74.2
+   },
+   {
+    "player": "malbsMd",
+    "team": "Liquid",
+    "rating": 0.97,
+    "k": 14,
+    "d": 14,
+    "adr": 75.3
+   },
+   {
+    "player": "huNter-",
+    "team": "G2",
+    "rating": 0.85,
+    "k": 13,
+    "d": 16,
+    "adr": 70.6
+   },
+   {
+    "player": "NAF",
+    "team": "Liquid",
+    "rating": 0.83,
+    "k": 13,
+    "d": 15,
+    "adr": 53.2
+   },
+   {
+    "player": "HeavyGod",
+    "team": "G2",
+    "rating": 0.79,
+    "k": 12,
+    "d": 15,
+    "adr": 75.5
+   },
+   {
+    "player": "Jorko",
+    "team": "Liquid",
+    "rating": 0.46,
+    "k": 6,
+    "d": 16,
+    "adr": 50.1
+   }
+  ]
+ },
+ "134402": {
+  "mvp": {
+   "player": "nafany",
+   "team": "The One",
+   "rating": 1.73,
+   "k": 28,
+   "d": 13,
+   "adr": 114.2
+  },
+  "players": [
+   {
+    "player": "nafany",
+    "team": "The One",
+    "rating": 1.73,
+    "k": 28,
+    "d": 13,
+    "adr": 114.2
+   },
+   {
+    "player": "jottAAA",
+    "team": "Eternal Fire",
+    "rating": 1.39,
+    "k": 25,
+    "d": 18,
+    "adr": 108.6
+   },
+   {
+    "player": "Artfr0st",
+    "team": "The One",
+    "rating": 1.35,
+    "k": 20,
+    "d": 11,
+    "adr": 89.0
+   },
+   {
+    "player": "MisteM",
+    "team": "Eternal Fire",
+    "rating": 1.18,
+    "k": 19,
+    "d": 15,
+    "adr": 76.1
+   },
+   {
+    "player": "Ax1Le",
+    "team": "The One",
+    "rating": 1.02,
+    "k": 13,
+    "d": 14,
+    "adr": 73.9
+   },
+   {
+    "player": "soulfly",
+    "team": "Eternal Fire",
+    "rating": 0.81,
+    "k": 13,
+    "d": 15,
+    "adr": 77.6
+   },
+   {
+    "player": "BELCHONOKK",
+    "team": "The One",
+    "rating": 0.71,
+    "k": 11,
+    "d": 17,
+    "adr": 55.1
+   },
+   {
+    "player": "regali",
+    "team": "Eternal Fire",
+    "rating": 0.64,
+    "k": 8,
+    "d": 14,
+    "adr": 39.0
+   },
+   {
+    "player": "fame",
+    "team": "The One",
+    "rating": 0.58,
+    "k": 9,
+    "d": 18,
+    "adr": 51.3
+   },
+   {
+    "player": "Kvem",
+    "team": "Eternal Fire",
+    "rating": 0.46,
+    "k": 8,
+    "d": 19,
+    "adr": 52.3
+   }
+  ]
+ },
+ "134403": {
+  "mvp": {
+   "player": "ryu",
+   "team": "Astralis",
+   "rating": 1.24,
+   "k": 17,
+   "d": 11,
+   "adr": 74.8
+  },
+  "players": [
+   {
+    "player": "saadzin",
+    "team": "Imperial",
+    "rating": 1.42,
+    "k": 20,
+    "d": 10,
+    "adr": 74.9
+   },
+   {
+    "player": "ryu",
+    "team": "Astralis",
+    "rating": 1.24,
+    "k": 17,
+    "d": 11,
+    "adr": 74.8
+   },
+   {
+    "player": "Staehr",
+    "team": "Astralis",
+    "rating": 1.19,
+    "k": 18,
+    "d": 14,
+    "adr": 93.3
+   },
+   {
+    "player": "noway",
+    "team": "Imperial",
+    "rating": 0.94,
+    "k": 16,
+    "d": 16,
+    "adr": 72.2
+   },
+   {
+    "player": "decenty",
+    "team": "Imperial",
+    "rating": 0.91,
+    "k": 11,
+    "d": 13,
+    "adr": 47.2
+   },
+   {
+    "player": "phzy",
+    "team": "Astralis",
+    "rating": 0.91,
+    "k": 11,
+    "d": 11,
+    "adr": 53.4
+   },
+   {
+    "player": "siuhy",
+    "team": "Astralis",
+    "rating": 0.9,
+    "k": 13,
+    "d": 14,
+    "adr": 74.1
+   },
+   {
+    "player": "Anlelele",
+    "team": "Astralis",
+    "rating": 0.87,
+    "k": 13,
+    "d": 16,
+    "adr": 68.7
+   },
+   {
+    "player": "VINI",
+    "team": "Imperial",
+    "rating": 0.87,
+    "k": 13,
+    "d": 16,
+    "adr": 80.4
+   },
+   {
+    "player": "chelo",
+    "team": "Imperial",
+    "rating": 0.38,
+    "k": 5,
+    "d": 17,
+    "adr": 40.9
+   }
+  ]
+ },
+ "134404": {
+  "mvp": {
+   "player": "makazze",
+   "team": "NAVI",
+   "rating": 1.43,
+   "k": 23,
+   "d": 14,
+   "adr": 104.7
+  },
+  "players": [
+   {
+    "player": "makazze",
+    "team": "NAVI",
+    "rating": 1.43,
+    "k": 23,
+    "d": 14,
+    "adr": 104.7
+   },
+   {
+    "player": "HObbit",
+    "team": "PVISION",
+    "rating": 1.34,
+    "k": 22,
+    "d": 17,
+    "adr": 104.8
+   },
+   {
+    "player": "FL1T",
+    "team": "PVISION",
+    "rating": 1.16,
+    "k": 20,
+    "d": 18,
+    "adr": 95.2
+   },
+   {
+    "player": "Aleksib",
+    "team": "NAVI",
+    "rating": 1.03,
+    "k": 17,
+    "d": 15,
+    "adr": 82.0
+   },
+   {
+    "player": "b1t",
+    "team": "NAVI",
+    "rating": 0.99,
+    "k": 17,
+    "d": 16,
+    "adr": 81.7
+   },
+   {
+    "player": "Jame",
+    "team": "PVISION",
+    "rating": 0.93,
+    "k": 13,
+    "d": 13,
+    "adr": 60.3
+   },
+   {
+    "player": "w0nderful",
+    "team": "NAVI",
+    "rating": 0.93,
+    "k": 13,
+    "d": 13,
+    "adr": 59.5
+   },
+   {
+    "player": "iM",
+    "team": "NAVI",
+    "rating": 0.75,
+    "k": 13,
+    "d": 18,
+    "adr": 60.0
+   },
+   {
+    "player": "zweih",
+    "team": "PVISION",
+    "rating": 0.71,
+    "k": 11,
+    "d": 17,
+    "adr": 55.0
+   },
+   {
+    "player": "xiELO",
+    "team": "PVISION",
+    "rating": 0.54,
+    "k": 10,
+    "d": 18,
+    "adr": 54.6
+   }
+  ]
+ },
+ "134405": {
+  "mvp": {
+   "player": "cobrazera",
+   "team": "The MongolZ",
+   "rating": 1.19,
+   "k": 18,
+   "d": 14,
+   "adr": 99.2
+  },
+  "players": [
+   {
+    "player": "Starry",
+    "team": "Lynn Vision",
+    "rating": 1.57,
+    "k": 22,
+    "d": 13,
+    "adr": 103.3
+   },
+   {
+    "player": "cobrazera",
+    "team": "The MongolZ",
+    "rating": 1.19,
+    "k": 18,
+    "d": 14,
+    "adr": 99.2
+   },
+   {
+    "player": "bLitz",
+    "team": "The MongolZ",
+    "rating": 1.18,
+    "k": 19,
+    "d": 16,
+    "adr": 91.5
+   },
+   {
+    "player": "nin9",
+    "team": "The MongolZ",
+    "rating": 1.17,
+    "k": 14,
+    "d": 12,
+    "adr": 62.7
+   },
+   {
+    "player": "Techno4K",
+    "team": "The MongolZ",
+    "rating": 0.92,
+    "k": 12,
+    "d": 13,
+    "adr": 71.2
+   },
+   {
+    "player": "910",
+    "team": "The MongolZ",
+    "rating": 0.91,
+    "k": 12,
+    "d": 12,
+    "adr": 53.9
+   },
+   {
+    "player": "z4kr",
+    "team": "Lynn Vision",
+    "rating": 0.88,
+    "k": 13,
+    "d": 13,
+    "adr": 57.0
+   },
+   {
+    "player": "C4LLM3SU3",
+    "team": "Lynn Vision",
+    "rating": 0.85,
+    "k": 13,
+    "d": 16,
+    "adr": 72.3
+   },
+   {
+    "player": "EmiliaQAQ",
+    "team": "Lynn Vision",
+    "rating": 0.67,
+    "k": 11,
+    "d": 18,
+    "adr": 59.9
+   },
+   {
+    "player": "Westmelon",
+    "team": "Lynn Vision",
+    "rating": 0.48,
+    "k": 6,
+    "d": 16,
+    "adr": 46.1
+   }
+  ]
+ },
+ "134406": {
+  "mvp": {
+   "player": "sirah",
+   "team": "100 Thieves",
+   "rating": 1.23,
+   "k": 21,
+   "d": 15,
+   "adr": 71.4
+  },
+  "players": [
+   {
+    "player": "insani",
+    "team": "MIBR",
+    "rating": 1.24,
+    "k": 21,
+    "d": 17,
+    "adr": 93.8
+   },
+   {
+    "player": "sirah",
+    "team": "100 Thieves",
+    "rating": 1.23,
+    "k": 21,
+    "d": 15,
+    "adr": 71.4
+   },
+   {
+    "player": "poiii",
+    "team": "100 Thieves",
+    "rating": 1.15,
+    "k": 18,
+    "d": 15,
+    "adr": 81.9
+   },
+   {
+    "player": "dev1ce",
+    "team": "100 Thieves",
+    "rating": 0.97,
+    "k": 15,
+    "d": 15,
+    "adr": 69.7
+   },
+   {
+    "player": "venomzera",
+    "team": "MIBR",
+    "rating": 0.95,
+    "k": 16,
+    "d": 16,
+    "adr": 78.1
+   },
+   {
+    "player": "nqz",
+    "team": "MIBR",
+    "rating": 0.86,
+    "k": 12,
+    "d": 14,
+    "adr": 62.8
+   },
+   {
+    "player": "rain",
+    "team": "100 Thieves",
+    "rating": 0.84,
+    "k": 12,
+    "d": 13,
+    "adr": 54.0
+   },
+   {
+    "player": "tomaszin",
+    "team": "MIBR",
+    "rating": 0.8,
+    "k": 13,
+    "d": 16,
+    "adr": 54.3
+   },
+   {
+    "player": "LNZ",
+    "team": "MIBR",
+    "rating": 0.68,
+    "k": 10,
+    "d": 15,
+    "adr": 55.8
+   },
+   {
+    "player": "Gizmy",
+    "team": "100 Thieves",
+    "rating": 0.63,
+    "k": 9,
+    "d": 16,
+    "adr": 63.8
+   }
+  ]
+ },
+ "134407": {
+  "mvp": {
+   "player": "SYPH0",
+   "team": "Nemiga",
+   "rating": 1.81,
+   "k": 17,
+   "d": 6,
+   "adr": 114.3
+  },
+  "players": [
+   {
+    "player": "SYPH0",
+    "team": "Nemiga",
+    "rating": 1.81,
+    "k": 17,
+    "d": 6,
+    "adr": 114.3
+   },
+   {
+    "player": "KaiR0N-",
+    "team": "Nemiga",
+    "rating": 1.75,
+    "k": 15,
+    "d": 5,
+    "adr": 110.4
+   },
+   {
+    "player": "robo",
+    "team": "Nemiga",
+    "rating": 1.65,
+    "k": 14,
+    "d": 5,
+    "adr": 100.2
+   },
+   {
+    "player": "Xant3r",
+    "team": "Nemiga",
+    "rating": 1.39,
+    "k": 11,
+    "d": 5,
+    "adr": 87.8
+   },
+   {
+    "player": "khaN",
+    "team": "Nemiga",
+    "rating": 1.13,
+    "k": 8,
+    "d": 5,
+    "adr": 75.5
+   },
+   {
+    "player": "Starry",
+    "team": "Lynn Vision",
+    "rating": 0.58,
+    "k": 7,
+    "d": 12,
+    "adr": 84.9
+   },
+   {
+    "player": "EmiliaQAQ",
+    "team": "Lynn Vision",
+    "rating": 0.56,
+    "k": 7,
+    "d": 13,
+    "adr": 41.1
+   },
+   {
+    "player": "C4LLM3SU3",
+    "team": "Lynn Vision",
+    "rating": 0.52,
+    "k": 7,
+    "d": 13,
+    "adr": 57.9
+   },
+   {
+    "player": "Westmelon",
+    "team": "Lynn Vision",
+    "rating": 0.42,
+    "k": 4,
+    "d": 13,
+    "adr": 35.4
+   },
+   {
+    "player": "z4kr",
+    "team": "Lynn Vision",
+    "rating": 0.06,
+    "k": 1,
+    "d": 14,
+    "adr": 23.7
+   }
+  ]
+ },
+ "134408": {
+  "mvp": {
+   "player": "r1nkle",
+   "team": "G2",
+   "rating": 1.64,
+   "k": 24,
+   "d": 10,
+   "adr": 82.7
+  },
+  "players": [
+   {
+    "player": "r1nkle",
+    "team": "G2",
+    "rating": 1.64,
+    "k": 24,
+    "d": 10,
+    "adr": 82.7
+   },
+   {
+    "player": "HeavyGod",
+    "team": "G2",
+    "rating": 1.48,
+    "k": 25,
+    "d": 16,
+    "adr": 119.1
+   },
+   {
+    "player": "stavn",
+    "team": "NIP",
+    "rating": 1.22,
+    "k": 20,
+    "d": 14,
+    "adr": 89.6
+   },
+   {
+    "player": "xKacpersky",
+    "team": "NIP",
+    "rating": 1.16,
+    "k": 20,
+    "d": 18,
+    "adr": 101.6
+   },
+   {
+    "player": "sjuush",
+    "team": "NIP",
+    "rating": 1.0,
+    "k": 16,
+    "d": 17,
+    "adr": 69.3
+   },
+   {
+    "player": "adamb",
+    "team": "NIP",
+    "rating": 0.82,
+    "k": 15,
+    "d": 18,
+    "adr": 77.7
+   },
+   {
+    "player": "Nertz",
+    "team": "G2",
+    "rating": 0.8,
+    "k": 15,
+    "d": 18,
+    "adr": 74.7
+   },
+   {
+    "player": "MATYS",
+    "team": "G2",
+    "rating": 0.64,
+    "k": 11,
+    "d": 17,
+    "adr": 52.8
+   },
+   {
+    "player": "huNter-",
+    "team": "G2",
+    "rating": 0.52,
+    "k": 8,
+    "d": 18,
+    "adr": 61.8
+   },
+   {
+    "player": "Krimbo",
+    "team": "NIP",
+    "rating": 0.5,
+    "k": 7,
+    "d": 16,
+    "adr": 31.8
+   }
+  ]
+ },
+ "134409": {
+  "mvp": {
+   "player": "Jorko",
+   "team": "Liquid",
+   "rating": 1.24,
+   "k": 32,
+   "d": 24,
+   "adr": 85.9
+  },
+  "players": [
+   {
+    "player": "Jorko",
+    "team": "Liquid",
+    "rating": 1.24,
+    "k": 32,
+    "d": 24,
+    "adr": 85.9
+   },
+   {
+    "player": "NAF",
+    "team": "Liquid",
+    "rating": 1.17,
+    "k": 27,
+    "d": 22,
+    "adr": 92.6
+   },
+   {
+    "player": "malbsMd",
+    "team": "Liquid",
+    "rating": 1.02,
+    "k": 26,
+    "d": 29,
+    "adr": 80.2
+   },
+   {
+    "player": "MisteM",
+    "team": "Eternal Fire",
+    "rating": 0.99,
+    "k": 26,
+    "d": 27,
+    "adr": 79.5
+   },
+   {
+    "player": "jottAAA",
+    "team": "Eternal Fire",
+    "rating": 0.97,
+    "k": 28,
+    "d": 29,
+    "adr": 84.9
+   },
+   {
+    "player": "JT",
+    "team": "Liquid",
+    "rating": 0.97,
+    "k": 24,
+    "d": 24,
+    "adr": 77.2
+   },
+   {
+    "player": "soulfly",
+    "team": "Eternal Fire",
+    "rating": 0.92,
+    "k": 23,
+    "d": 26,
+    "adr": 77.3
+   },
+   {
+    "player": "Kvem",
+    "team": "Eternal Fire",
+    "rating": 0.89,
+    "k": 24,
+    "d": 24,
+    "adr": 78.3
+   },
+   {
+    "player": "EliGE",
+    "team": "Liquid",
+    "rating": 0.87,
+    "k": 23,
+    "d": 27,
+    "adr": 62.2
+   },
+   {
+    "player": "regali",
+    "team": "Eternal Fire",
+    "rating": 0.84,
+    "k": 24,
+    "d": 27,
+    "adr": 69.4
+   }
+  ]
+ },
+ "134410": {
+  "mvp": {
+   "player": "Ax1Le",
+   "team": "The One",
+   "rating": 1.32,
+   "k": 21,
+   "d": 15,
+   "adr": 101.7
+  },
+  "players": [
+   {
+    "player": "Ax1Le",
+    "team": "The One",
+    "rating": 1.32,
+    "k": 21,
+    "d": 15,
+    "adr": 101.7
+   },
+   {
+    "player": "cobrazera",
+    "team": "The MongolZ",
+    "rating": 1.27,
+    "k": 21,
+    "d": 15,
+    "adr": 107.3
+   },
+   {
+    "player": "BELCHONOKK",
+    "team": "The One",
+    "rating": 1.2,
+    "k": 17,
+    "d": 18,
+    "adr": 95.7
+   },
+   {
+    "player": "fame",
+    "team": "The One",
+    "rating": 1.09,
+    "k": 18,
+    "d": 15,
+    "adr": 79.3
+   },
+   {
+    "player": "Techno4K",
+    "team": "The MongolZ",
+    "rating": 1.03,
+    "k": 16,
+    "d": 16,
+    "adr": 53.4
+   },
+   {
+    "player": "Artfr0st",
+    "team": "The One",
+    "rating": 0.99,
+    "k": 15,
+    "d": 14,
+    "adr": 57.7
+   },
+   {
+    "player": "910",
+    "team": "The MongolZ",
+    "rating": 0.96,
+    "k": 17,
+    "d": 17,
+    "adr": 88.4
+   },
+   {
+    "player": "nafany",
+    "team": "The One",
+    "rating": 0.81,
+    "k": 14,
+    "d": 16,
+    "adr": 60.3
+   },
+   {
+    "player": "bLitz",
+    "team": "The MongolZ",
+    "rating": 0.68,
+    "k": 12,
+    "d": 19,
+    "adr": 56.8
+   },
+   {
+    "player": "nin9",
+    "team": "The MongolZ",
+    "rating": 0.67,
+    "k": 11,
+    "d": 19,
+    "adr": 66.7
+   }
+  ]
+ },
+ "134411": {
+  "mvp": {
+   "player": "nqz",
+   "team": "MIBR",
+   "rating": 1.35,
+   "k": 27,
+   "d": 16,
+   "adr": 97.1
+  },
+  "players": [
+   {
+    "player": "saadzin",
+    "team": "Imperial",
+    "rating": 1.49,
+    "k": 28,
+    "d": 16,
+    "adr": 81.6
+   },
+   {
+    "player": "nqz",
+    "team": "MIBR",
+    "rating": 1.35,
+    "k": 27,
+    "d": 16,
+    "adr": 97.1
+   },
+   {
+    "player": "tomaszin",
+    "team": "MIBR",
+    "rating": 1.13,
+    "k": 23,
+    "d": 20,
+    "adr": 71.8
+   },
+   {
+    "player": "VINI",
+    "team": "Imperial",
+    "rating": 0.95,
+    "k": 19,
+    "d": 21,
+    "adr": 91.5
+   },
+   {
+    "player": "LNZ",
+    "team": "MIBR",
+    "rating": 0.89,
+    "k": 16,
+    "d": 18,
+    "adr": 55.6
+   },
+   {
+    "player": "chelo",
+    "team": "Imperial",
+    "rating": 0.83,
+    "k": 20,
+    "d": 22,
+    "adr": 65.9
+   },
+   {
+    "player": "insani",
+    "team": "MIBR",
+    "rating": 0.8,
+    "k": 19,
+    "d": 23,
+    "adr": 82.1
+   },
+   {
+    "player": "noway",
+    "team": "Imperial",
+    "rating": 0.8,
+    "k": 16,
+    "d": 20,
+    "adr": 43.7
+   },
+   {
+    "player": "venomzera",
+    "team": "MIBR",
+    "rating": 0.74,
+    "k": 15,
+    "d": 21,
+    "adr": 61.3
+   },
+   {
+    "player": "decenty",
+    "team": "Imperial",
+    "rating": 0.7,
+    "k": 15,
+    "d": 21,
+    "adr": 63.9
+   }
+  ]
+ },
+ "134412": {
+  "mvp": {
+   "player": "dem0n",
+   "team": "FUT",
+   "rating": 1.33,
+   "k": 20,
+   "d": 13,
+   "adr": 101.7
+  },
+  "players": [
+   {
+    "player": "dem0n",
+    "team": "FUT",
+    "rating": 1.33,
+    "k": 20,
+    "d": 13,
+    "adr": 101.7
+   },
+   {
+    "player": "Gizmy",
+    "team": "100 Thieves",
+    "rating": 1.16,
+    "k": 17,
+    "d": 15,
+    "adr": 84.1
+   },
+   {
+    "player": "Krabeni",
+    "team": "FUT",
+    "rating": 1.16,
+    "k": 16,
+    "d": 11,
+    "adr": 80.6
+   },
+   {
+    "player": "SunPayus",
+    "team": "FUT",
+    "rating": 1.06,
+    "k": 12,
+    "d": 11,
+    "adr": 58.4
+   },
+   {
+    "player": "dziugss",
+    "team": "FUT",
+    "rating": 1.01,
+    "k": 15,
+    "d": 14,
+    "adr": 96.8
+   },
+   {
+    "player": "dev1ce",
+    "team": "100 Thieves",
+    "rating": 0.95,
+    "k": 15,
+    "d": 17,
+    "adr": 84.8
+   },
+   {
+    "player": "xfl0ud",
+    "team": "FUT",
+    "rating": 0.83,
+    "k": 12,
+    "d": 14,
+    "adr": 66.2
+   },
+   {
+    "player": "rain",
+    "team": "100 Thieves",
+    "rating": 0.73,
+    "k": 11,
+    "d": 15,
+    "adr": 80.0
+   },
+   {
+    "player": "poiii",
+    "team": "100 Thieves",
+    "rating": 0.69,
+    "k": 10,
+    "d": 15,
+    "adr": 46.5
+   },
+   {
+    "player": "sirah",
+    "team": "100 Thieves",
+    "rating": 0.54,
+    "k": 7,
+    "d": 15,
+    "adr": 45.5
+   }
+  ]
+ },
+ "134413": {
+  "mvp": {
+   "player": "Vexite",
+   "team": "FlyQuest",
+   "rating": 1.05,
+   "k": 22,
+   "d": 19,
+   "adr": 80.6
+  },
+  "players": [
+   {
+    "player": "FL1T",
+    "team": "PVISION",
+    "rating": 1.13,
+    "k": 24,
+    "d": 21,
+    "adr": 103.4
+   },
+   {
+    "player": "xiELO",
+    "team": "PVISION",
+    "rating": 1.08,
+    "k": 21,
+    "d": 19,
+    "adr": 63.2
+   },
+   {
+    "player": "Jame",
+    "team": "PVISION",
+    "rating": 1.05,
+    "k": 19,
+    "d": 18,
+    "adr": 58.1
+   },
+   {
+    "player": "Vexite",
+    "team": "FlyQuest",
+    "rating": 1.05,
+    "k": 22,
+    "d": 19,
+    "adr": 80.6
+   },
+   {
+    "player": "INS",
+    "team": "FlyQuest",
+    "rating": 1.05,
+    "k": 22,
+    "d": 19,
+    "adr": 93.8
+   },
+   {
+    "player": "zweih",
+    "team": "PVISION",
+    "rating": 1.03,
+    "k": 18,
+    "d": 15,
+    "adr": 69.5
+   },
+   {
+    "player": "nettik",
+    "team": "FlyQuest",
+    "rating": 0.94,
+    "k": 18,
+    "d": 21,
+    "adr": 62.8
+   },
+   {
+    "player": "aliStair",
+    "team": "FlyQuest",
+    "rating": 0.93,
+    "k": 19,
+    "d": 18,
+    "adr": 67.5
+   },
+   {
+    "player": "jks",
+    "team": "FlyQuest",
+    "rating": 0.7,
+    "k": 11,
+    "d": 17,
+    "adr": 38.6
+   },
+   {
+    "player": "HObbit",
+    "team": "PVISION",
+    "rating": 0.67,
+    "k": 12,
+    "d": 19,
+    "adr": 52.9
+   }
+  ]
+ },
+ "134414": {
+  "mvp": {
+   "player": "ryu",
+   "team": "Astralis",
+   "rating": 1.41,
+   "k": 22,
+   "d": 15,
+   "adr": 88.8
+  },
+  "players": [
+   {
+    "player": "ryu",
+    "team": "Astralis",
+    "rating": 1.41,
+    "k": 22,
+    "d": 15,
+    "adr": 88.8
+   },
+   {
+    "player": "b1t",
+    "team": "NAVI",
+    "rating": 1.12,
+    "k": 21,
+    "d": 19,
+    "adr": 90.4
+   },
+   {
+    "player": "w0nderful",
+    "team": "NAVI",
+    "rating": 1.08,
+    "k": 17,
+    "d": 14,
+    "adr": 62.2
+   },
+   {
+    "player": "Anlelele",
+    "team": "Astralis",
+    "rating": 1.04,
+    "k": 18,
+    "d": 16,
+    "adr": 82.4
+   },
+   {
+    "player": "Aleksib",
+    "team": "NAVI",
+    "rating": 0.99,
+    "k": 14,
+    "d": 12,
+    "adr": 66.4
+   },
+   {
+    "player": "Staehr",
+    "team": "Astralis",
+    "rating": 0.98,
+    "k": 16,
+    "d": 15,
+    "adr": 90.4
+   },
+   {
+    "player": "siuhy",
+    "team": "Astralis",
+    "rating": 0.86,
+    "k": 12,
+    "d": 14,
+    "adr": 56.3
+   },
+   {
+    "player": "phzy",
+    "team": "Astralis",
+    "rating": 0.77,
+    "k": 11,
+    "d": 14,
+    "adr": 52.1
+   },
+   {
+    "player": "iM",
+    "team": "NAVI",
+    "rating": 0.7,
+    "k": 10,
+    "d": 15,
+    "adr": 49.8
+   },
+   {
+    "player": "makazze",
+    "team": "NAVI",
+    "rating": 0.57,
+    "k": 10,
+    "d": 19,
+    "adr": 59.0
+   }
+  ]
+ },
+ "134415": {
+  "mvp": {
+   "player": "adamb",
+   "team": "NIP",
+   "rating": 1.61,
+   "k": 23,
+   "d": 14,
+   "adr": 103.9
+  },
+  "players": [
+   {
+    "player": "adamb",
+    "team": "NIP",
+    "rating": 1.61,
+    "k": 23,
+    "d": 14,
+    "adr": 103.9
+   },
+   {
+    "player": "venomzera",
+    "team": "MIBR",
+    "rating": 1.26,
+    "k": 22,
+    "d": 17,
+    "adr": 113.9
+   },
+   {
+    "player": "stavn",
+    "team": "NIP",
+    "rating": 1.1,
+    "k": 14,
+    "d": 10,
+    "adr": 65.2
+   },
+   {
+    "player": "Krimbo",
+    "team": "NIP",
+    "rating": 1.09,
+    "k": 16,
+    "d": 10,
+    "adr": 65.3
+   },
+   {
+    "player": "nqz",
+    "team": "MIBR",
+    "rating": 1.08,
+    "k": 15,
+    "d": 15,
+    "adr": 61.3
+   },
+   {
+    "player": "sjuush",
+    "team": "NIP",
+    "rating": 0.92,
+    "k": 15,
+    "d": 16,
+    "adr": 78.8
+   },
+   {
+    "player": "LNZ",
+    "team": "MIBR",
+    "rating": 0.91,
+    "k": 14,
+    "d": 16,
+    "adr": 85.3
+   },
+   {
+    "player": "xKacpersky",
+    "team": "NIP",
+    "rating": 0.79,
+    "k": 15,
+    "d": 19,
+    "adr": 80.0
+   },
+   {
+    "player": "tomaszin",
+    "team": "MIBR",
+    "rating": 0.49,
+    "k": 8,
+    "d": 18,
+    "adr": 57.2
+   },
+   {
+    "player": "insani",
+    "team": "MIBR",
+    "rating": 0.46,
+    "k": 8,
+    "d": 19,
+    "adr": 47.3
+   }
+  ]
+ },
+ "134416": {
+  "mvp": {
+   "player": "KaiR0N-",
+   "team": "Nemiga",
+   "rating": 1.1,
+   "k": 20,
+   "d": 17,
+   "adr": 88.8
+  },
+  "players": [
+   {
+    "player": "dev1ce",
+    "team": "100 Thieves",
+    "rating": 1.88,
+    "k": 32,
+    "d": 15,
+    "adr": 131.2
+   },
+   {
+    "player": "KaiR0N-",
+    "team": "Nemiga",
+    "rating": 1.1,
+    "k": 20,
+    "d": 17,
+    "adr": 88.8
+   },
+   {
+    "player": "Xant3r",
+    "team": "Nemiga",
+    "rating": 1.05,
+    "k": 17,
+    "d": 17,
+    "adr": 75.2
+   },
+   {
+    "player": "poiii",
+    "team": "100 Thieves",
+    "rating": 1.0,
+    "k": 16,
+    "d": 13,
+    "adr": 62.4
+   },
+   {
+    "player": "khaN",
+    "team": "Nemiga",
+    "rating": 0.98,
+    "k": 14,
+    "d": 16,
+    "adr": 46.5
+   },
+   {
+    "player": "Gizmy",
+    "team": "100 Thieves",
+    "rating": 0.86,
+    "k": 17,
+    "d": 19,
+    "adr": 91.1
+   },
+   {
+    "player": "SYPH0",
+    "team": "Nemiga",
+    "rating": 0.84,
+    "k": 15,
+    "d": 19,
+    "adr": 70.0
+   },
+   {
+    "player": "sirah",
+    "team": "100 Thieves",
+    "rating": 0.74,
+    "k": 12,
+    "d": 16,
+    "adr": 48.5
+   },
+   {
+    "player": "robo",
+    "team": "Nemiga",
+    "rating": 0.73,
+    "k": 11,
+    "d": 16,
+    "adr": 64.4
+   },
+   {
+    "player": "rain",
+    "team": "100 Thieves",
+    "rating": 0.64,
+    "k": 8,
+    "d": 14,
+    "adr": 49.8
+   }
+  ]
+ },
+ "134417": {
+  "mvp": {
+   "player": "Techno4K",
+   "team": "The MongolZ",
+   "rating": 1.73,
+   "k": 23,
+   "d": 10,
+   "adr": 91.1
+  },
+  "players": [
+   {
+    "player": "Techno4K",
+    "team": "The MongolZ",
+    "rating": 1.73,
+    "k": 23,
+    "d": 10,
+    "adr": 91.1
+   },
+   {
+    "player": "910",
+    "team": "The MongolZ",
+    "rating": 1.43,
+    "k": 19,
+    "d": 13,
+    "adr": 89.6
+   },
+   {
+    "player": "nettik",
+    "team": "FlyQuest",
+    "rating": 1.01,
+    "k": 16,
+    "d": 15,
+    "adr": 93.5
+   },
+   {
+    "player": "bLitz",
+    "team": "The MongolZ",
+    "rating": 0.98,
+    "k": 13,
+    "d": 12,
+    "adr": 86.6
+   },
+   {
+    "player": "nin9",
+    "team": "The MongolZ",
+    "rating": 0.97,
+    "k": 11,
+    "d": 11,
+    "adr": 67.6
+   },
+   {
+    "player": "jks",
+    "team": "FlyQuest",
+    "rating": 0.91,
+    "k": 13,
+    "d": 16,
+    "adr": 74.0
+   },
+   {
+    "player": "cobrazera",
+    "team": "The MongolZ",
+    "rating": 0.85,
+    "k": 13,
+    "d": 14,
+    "adr": 74.2
+   },
+   {
+    "player": "INS",
+    "team": "FlyQuest",
+    "rating": 0.73,
+    "k": 12,
+    "d": 18,
+    "adr": 64.5
+   },
+   {
+    "player": "aliStair",
+    "team": "FlyQuest",
+    "rating": 0.61,
+    "k": 10,
+    "d": 17,
+    "adr": 43.0
+   },
+   {
+    "player": "Vexite",
+    "team": "FlyQuest",
+    "rating": 0.58,
+    "k": 8,
+    "d": 15,
+    "adr": 57.3
+   }
+  ]
+ },
+ "134418": {
+  "mvp": {
+   "player": "b1t",
+   "team": "NAVI",
+   "rating": 2.2,
+   "k": 20,
+   "d": 5,
+   "adr": 135.3
+  },
+  "players": [
+   {
+    "player": "b1t",
+    "team": "NAVI",
+    "rating": 2.2,
+    "k": 20,
+    "d": 5,
+    "adr": 135.3
+   },
+   {
+    "player": "iM",
+    "team": "NAVI",
+    "rating": 1.72,
+    "k": 15,
+    "d": 8,
+    "adr": 109.1
+   },
+   {
+    "player": "makazze",
+    "team": "NAVI",
+    "rating": 1.42,
+    "k": 14,
+    "d": 9,
+    "adr": 79.9
+   },
+   {
+    "player": "w0nderful",
+    "team": "NAVI",
+    "rating": 1.31,
+    "k": 12,
+    "d": 6,
+    "adr": 89.3
+   },
+   {
+    "player": "Aleksib",
+    "team": "NAVI",
+    "rating": 0.97,
+    "k": 8,
+    "d": 6,
+    "adr": 54.0
+   },
+   {
+    "player": "malbsMd",
+    "team": "Liquid",
+    "rating": 0.78,
+    "k": 11,
+    "d": 14,
+    "adr": 88.4
+   },
+   {
+    "player": "NAF",
+    "team": "Liquid",
+    "rating": 0.59,
+    "k": 9,
+    "d": 14,
+    "adr": 63.1
+   },
+   {
+    "player": "JT",
+    "team": "Liquid",
+    "rating": 0.47,
+    "k": 6,
+    "d": 14,
+    "adr": 57.2
+   },
+   {
+    "player": "Jorko",
+    "team": "Liquid",
+    "rating": 0.39,
+    "k": 3,
+    "d": 13,
+    "adr": 38.8
+   },
+   {
+    "player": "EliGE",
+    "team": "Liquid",
+    "rating": 0.32,
+    "k": 4,
+    "d": 14,
+    "adr": 41.8
+   }
+  ]
+ },
+ "134419": {
+  "mvp": {
+   "player": "jottAAA",
+   "team": "Eternal Fire",
+   "rating": 1.51,
+   "k": 27,
+   "d": 9,
+   "adr": 83.3
+  },
+  "players": [
+   {
+    "player": "jottAAA",
+    "team": "Eternal Fire",
+    "rating": 1.51,
+    "k": 27,
+    "d": 9,
+    "adr": 83.3
+   },
+   {
+    "player": "MisteM",
+    "team": "Eternal Fire",
+    "rating": 1.49,
+    "k": 27,
+    "d": 14,
+    "adr": 87.6
+   },
+   {
+    "player": "Kvem",
+    "team": "Eternal Fire",
+    "rating": 1.42,
+    "k": 30,
+    "d": 17,
+    "adr": 115.7
+   },
+   {
+    "player": "soulfly",
+    "team": "Eternal Fire",
+    "rating": 1.33,
+    "k": 23,
+    "d": 14,
+    "adr": 71.2
+   },
+   {
+    "player": "regali",
+    "team": "Eternal Fire",
+    "rating": 1.21,
+    "k": 19,
+    "d": 8,
+    "adr": 67.2
+   },
+   {
+    "player": "Starry",
+    "team": "Lynn Vision",
+    "rating": 0.81,
+    "k": 16,
+    "d": 23,
+    "adr": 61.5
+   },
+   {
+    "player": "z4kr",
+    "team": "Lynn Vision",
+    "rating": 0.7,
+    "k": 15,
+    "d": 24,
+    "adr": 63.9
+   },
+   {
+    "player": "Westmelon",
+    "team": "Lynn Vision",
+    "rating": 0.45,
+    "k": 13,
+    "d": 28,
+    "adr": 52.9
+   },
+   {
+    "player": "C4LLM3SU3",
+    "team": "Lynn Vision",
+    "rating": 0.45,
+    "k": 11,
+    "d": 26,
+    "adr": 45.6
+   },
+   {
+    "player": "EmiliaQAQ",
+    "team": "Lynn Vision",
+    "rating": 0.35,
+    "k": 7,
+    "d": 25,
+    "adr": 32.7
+   }
+  ]
+ },
+ "134420": {
+  "mvp": {
+   "player": "Nertz",
+   "team": "G2",
+   "rating": 1.37,
+   "k": 38,
+   "d": 23,
+   "adr": 100.7
+  },
+  "players": [
+   {
+    "player": "Nertz",
+    "team": "G2",
+    "rating": 1.37,
+    "k": 38,
+    "d": 23,
+    "adr": 100.7
+   },
+   {
+    "player": "r1nkle",
+    "team": "G2",
+    "rating": 1.19,
+    "k": 28,
+    "d": 18,
+    "adr": 70.9
+   },
+   {
+    "player": "HeavyGod",
+    "team": "G2",
+    "rating": 1.16,
+    "k": 30,
+    "d": 25,
+    "adr": 70.4
+   },
+   {
+    "player": "MATYS",
+    "team": "G2",
+    "rating": 1.09,
+    "k": 32,
+    "d": 26,
+    "adr": 87.4
+   },
+   {
+    "player": "Artfr0st",
+    "team": "The One",
+    "rating": 1.05,
+    "k": 30,
+    "d": 26,
+    "adr": 73.8
+   },
+   {
+    "player": "fame",
+    "team": "The One",
+    "rating": 1.01,
+    "k": 30,
+    "d": 30,
+    "adr": 74.0
+   },
+   {
+    "player": "Ax1Le",
+    "team": "The One",
+    "rating": 0.81,
+    "k": 24,
+    "d": 30,
+    "adr": 75.1
+   },
+   {
+    "player": "huNter-",
+    "team": "G2",
+    "rating": 0.76,
+    "k": 22,
+    "d": 31,
+    "adr": 67.1
+   },
+   {
+    "player": "BELCHONOKK",
+    "team": "The One",
+    "rating": 0.6,
+    "k": 16,
+    "d": 32,
+    "adr": 54.1
+   },
+   {
+    "player": "nafany",
+    "team": "The One",
+    "rating": 0.58,
+    "k": 20,
+    "d": 35,
+    "adr": 65.7
+   }
+  ]
+ },
+ "134421": {
+  "mvp": {
+   "player": "FL1T",
+   "team": "PVISION",
+   "rating": 1.21,
+   "k": 51,
+   "d": 37,
+   "adr": 83.0
+  },
+  "players": [
+   {
+    "player": "saadzin",
+    "team": "Imperial",
+    "rating": 1.23,
+    "k": 46,
+    "d": 33,
+    "adr": 73.2
+   },
+   {
+    "player": "FL1T",
+    "team": "PVISION",
+    "rating": 1.21,
+    "k": 51,
+    "d": 37,
+    "adr": 83.0
+   },
+   {
+    "player": "zweih",
+    "team": "PVISION",
+    "rating": 1.05,
+    "k": 44,
+    "d": 40,
+    "adr": 77.4
+   },
+   {
+    "player": "decenty",
+    "team": "Imperial",
+    "rating": 1.01,
+    "k": 41,
+    "d": 39,
+    "adr": 74.7
+   },
+   {
+    "player": "Jame",
+    "team": "PVISION",
+    "rating": 0.98,
+    "k": 39,
+    "d": 35,
+    "adr": 59.4
+   },
+   {
+    "player": "HObbit",
+    "team": "PVISION",
+    "rating": 0.93,
+    "k": 38,
+    "d": 37,
+    "adr": 67.0
+   },
+   {
+    "player": "VINI",
+    "team": "Imperial",
+    "rating": 0.91,
+    "k": 38,
+    "d": 46,
+    "adr": 70.1
+   },
+   {
+    "player": "noway",
+    "team": "Imperial",
+    "rating": 0.9,
+    "k": 35,
+    "d": 44,
+    "adr": 56.5
+   },
+   {
+    "player": "xiELO",
+    "team": "PVISION",
+    "rating": 0.83,
+    "k": 36,
+    "d": 42,
+    "adr": 71.6
+   },
+   {
+    "player": "chelo",
+    "team": "Imperial",
+    "rating": 0.67,
+    "k": 30,
+    "d": 48,
+    "adr": 59.6
+   }
+  ]
+ },
+ "134422": {
+  "mvp": {
+   "player": "SunPayus",
+   "team": "FUT",
+   "rating": 1.26,
+   "k": 35,
+   "d": 21,
+   "adr": 70.6
+  },
+  "players": [
+   {
+    "player": "SunPayus",
+    "team": "FUT",
+    "rating": 1.26,
+    "k": 35,
+    "d": 21,
+    "adr": 70.6
+   },
+   {
+    "player": "dem0n",
+    "team": "FUT",
+    "rating": 1.16,
+    "k": 36,
+    "d": 31,
+    "adr": 90.5
+   },
+   {
+    "player": "Anlelele",
+    "team": "Astralis",
+    "rating": 0.99,
+    "k": 32,
+    "d": 30,
+    "adr": 76.7
+   },
+   {
+    "player": "Krabeni",
+    "team": "FUT",
+    "rating": 0.99,
+    "k": 32,
+    "d": 31,
+    "adr": 85.9
+   },
+   {
+    "player": "xfl0ud",
+    "team": "FUT",
+    "rating": 0.98,
+    "k": 31,
+    "d": 27,
+    "adr": 58.8
+   },
+   {
+    "player": "dziugss",
+    "team": "FUT",
+    "rating": 0.93,
+    "k": 32,
+    "d": 33,
+    "adr": 81.8
+   },
+   {
+    "player": "Staehr",
+    "team": "Astralis",
+    "rating": 0.88,
+    "k": 32,
+    "d": 35,
+    "adr": 77.0
+   },
+   {
+    "player": "siuhy",
+    "team": "Astralis",
+    "rating": 0.86,
+    "k": 29,
+    "d": 36,
+    "adr": 78.7
+   },
+   {
+    "player": "ryu",
+    "team": "Astralis",
+    "rating": 0.82,
+    "k": 29,
+    "d": 35,
+    "adr": 64.5
+   },
+   {
+    "player": "phzy",
+    "team": "Astralis",
+    "rating": 0.69,
+    "k": 19,
+    "d": 30,
+    "adr": 58.9
+   }
+  ]
+ },
+ "134423": {
+  "mvp": {
+   "player": "insani",
+   "team": "MIBR",
+   "rating": 1.2,
+   "k": 35,
+   "d": 27,
+   "adr": 91.1
+  },
+  "players": [
+   {
+    "player": "Jorko",
+    "team": "Liquid",
+    "rating": 1.23,
+    "k": 35,
+    "d": 31,
+    "adr": 87.1
+   },
+   {
+    "player": "insani",
+    "team": "MIBR",
+    "rating": 1.2,
+    "k": 35,
+    "d": 27,
+    "adr": 91.1
+   },
+   {
+    "player": "LNZ",
+    "team": "MIBR",
+    "rating": 1.18,
+    "k": 33,
+    "d": 26,
+    "adr": 89.2
+   },
+   {
+    "player": "nqz",
+    "team": "MIBR",
+    "rating": 1.16,
+    "k": 32,
+    "d": 23,
+    "adr": 74.8
+   },
+   {
+    "player": "tomaszin",
+    "team": "MIBR",
+    "rating": 1.09,
+    "k": 31,
+    "d": 26,
+    "adr": 80.0
+   },
+   {
+    "player": "EliGE",
+    "team": "Liquid",
+    "rating": 1.01,
+    "k": 27,
+    "d": 30,
+    "adr": 74.7
+   },
+   {
+    "player": "NAF",
+    "team": "Liquid",
+    "rating": 0.95,
+    "k": 27,
+    "d": 28,
+    "adr": 73.6
+   },
+   {
+    "player": "malbsMd",
+    "team": "Liquid",
+    "rating": 0.79,
+    "k": 25,
+    "d": 31,
+    "adr": 63.1
+   },
+   {
+    "player": "venomzera",
+    "team": "MIBR",
+    "rating": 0.74,
+    "k": 19,
+    "d": 27,
+    "adr": 58.0
+   },
+   {
+    "player": "JT",
+    "team": "Liquid",
+    "rating": 0.52,
+    "k": 15,
+    "d": 32,
+    "adr": 44.6
+   }
+  ]
+ },
+ "134424": {
+  "mvp": {
+   "player": "fame",
+   "team": "The One",
+   "rating": 1.42,
+   "k": 55,
+   "d": 37,
+   "adr": 79.1
+  },
+  "players": [
+   {
+    "player": "fame",
+    "team": "The One",
+    "rating": 1.42,
+    "k": 55,
+    "d": 37,
+    "adr": 79.1
+   },
+   {
+    "player": "Ax1Le",
+    "team": "The One",
+    "rating": 1.04,
+    "k": 43,
+    "d": 38,
+    "adr": 75.7
+   },
+   {
+    "player": "khaN",
+    "team": "Nemiga",
+    "rating": 1.02,
+    "k": 45,
+    "d": 41,
+    "adr": 76.5
+   },
+   {
+    "player": "Artfr0st",
+    "team": "The One",
+    "rating": 1.01,
+    "k": 41,
+    "d": 35,
+    "adr": 70.9
+   },
+   {
+    "player": "Xant3r",
+    "team": "Nemiga",
+    "rating": 0.94,
+    "k": 43,
+    "d": 45,
+    "adr": 81.5
+   },
+   {
+    "player": "BELCHONOKK",
+    "team": "The One",
+    "rating": 0.89,
+    "k": 38,
+    "d": 40,
+    "adr": 75.7
+   },
+   {
+    "player": "robo",
+    "team": "Nemiga",
+    "rating": 0.85,
+    "k": 40,
+    "d": 48,
+    "adr": 80.4
+   },
+   {
+    "player": "nafany",
+    "team": "The One",
+    "rating": 0.85,
+    "k": 43,
+    "d": 49,
+    "adr": 90.4
+   },
+   {
+    "player": "KaiR0N-",
+    "team": "Nemiga",
+    "rating": 0.82,
+    "k": 38,
+    "d": 44,
+    "adr": 73.4
+   },
+   {
+    "player": "SYPH0",
+    "team": "Nemiga",
+    "rating": 0.78,
+    "k": 32,
+    "d": 44,
+    "adr": 57.5
+   }
+  ]
+ },
+ "134425": {
+  "mvp": {
+   "player": "Vexite",
+   "team": "FlyQuest",
+   "rating": 1.13,
+   "k": 49,
+   "d": 48,
+   "adr": 82.2
+  },
+  "players": [
+   {
+    "player": "regali",
+    "team": "Eternal Fire",
+    "rating": 1.2,
+    "k": 56,
+    "d": 42,
+    "adr": 85.3
+   },
+   {
+    "player": "Vexite",
+    "team": "FlyQuest",
+    "rating": 1.13,
+    "k": 49,
+    "d": 48,
+    "adr": 82.2
+   },
+   {
+    "player": "nettik",
+    "team": "FlyQuest",
+    "rating": 1.12,
+    "k": 52,
+    "d": 47,
+    "adr": 91.4
+   },
+   {
+    "player": "MisteM",
+    "team": "Eternal Fire",
+    "rating": 1.01,
+    "k": 46,
+    "d": 43,
+    "adr": 67.3
+   },
+   {
+    "player": "jks",
+    "team": "FlyQuest",
+    "rating": 0.99,
+    "k": 45,
+    "d": 44,
+    "adr": 76.8
+   },
+   {
+    "player": "INS",
+    "team": "FlyQuest",
+    "rating": 0.98,
+    "k": 42,
+    "d": 42,
+    "adr": 62.3
+   },
+   {
+    "player": "jottAAA",
+    "team": "Eternal Fire",
+    "rating": 0.97,
+    "k": 47,
+    "d": 45,
+    "adr": 78.7
+   },
+   {
+    "player": "Kvem",
+    "team": "Eternal Fire",
+    "rating": 0.85,
+    "k": 36,
+    "d": 43,
+    "adr": 74.7
+   },
+   {
+    "player": "soulfly",
+    "team": "Eternal Fire",
+    "rating": 0.8,
+    "k": 39,
+    "d": 49,
+    "adr": 69.1
+   },
+   {
+    "player": "aliStair",
+    "team": "FlyQuest",
+    "rating": 0.77,
+    "k": 33,
+    "d": 44,
+    "adr": 49.0
+   }
+  ]
+ },
+ "134426": {
+  "mvp": {
+   "player": "ryu",
+   "team": "Astralis",
+   "rating": 1.08,
+   "k": 47,
+   "d": 41,
+   "adr": 87.0
+  },
+  "players": [
+   {
+    "player": "Techno4K",
+    "team": "The MongolZ",
+    "rating": 1.37,
+    "k": 60,
+    "d": 41,
+    "adr": 86.1
+   },
+   {
+    "player": "cobrazera",
+    "team": "The MongolZ",
+    "rating": 1.2,
+    "k": 49,
+    "d": 36,
+    "adr": 81.2
+   },
+   {
+    "player": "ryu",
+    "team": "Astralis",
+    "rating": 1.08,
+    "k": 47,
+    "d": 41,
+    "adr": 87.0
+   },
+   {
+    "player": "phzy",
+    "team": "Astralis",
+    "rating": 1.07,
+    "k": 49,
+    "d": 45,
+    "adr": 84.4
+   },
+   {
+    "player": "910",
+    "team": "The MongolZ",
+    "rating": 1.07,
+    "k": 46,
+    "d": 38,
+    "adr": 71.7
+   },
+   {
+    "player": "Anlelele",
+    "team": "Astralis",
+    "rating": 0.92,
+    "k": 38,
+    "d": 39,
+    "adr": 60.3
+   },
+   {
+    "player": "bLitz",
+    "team": "The MongolZ",
+    "rating": 0.92,
+    "k": 38,
+    "d": 38,
+    "adr": 78.9
+   },
+   {
+    "player": "Staehr",
+    "team": "Astralis",
+    "rating": 0.81,
+    "k": 36,
+    "d": 47,
+    "adr": 69.5
+   },
+   {
+    "player": "siuhy",
+    "team": "Astralis",
+    "rating": 0.59,
+    "k": 27,
+    "d": 49,
+    "adr": 49.5
+   },
+   {
+    "player": "nin9",
+    "team": "The MongolZ",
+    "rating": 0.58,
+    "k": 25,
+    "d": 46,
+    "adr": 54.7
+   }
+  ]
+ },
+ "134427": {
+  "mvp": {
+   "player": "stavn",
+   "team": "NIP",
+   "rating": 1.34,
+   "k": 56,
+   "d": 40,
+   "adr": 94.9
+  },
+  "players": [
+   {
+    "player": "stavn",
+    "team": "NIP",
+    "rating": 1.34,
+    "k": 56,
+    "d": 40,
+    "adr": 94.9
+   },
+   {
+    "player": "makazze",
+    "team": "NAVI",
+    "rating": 1.21,
+    "k": 49,
+    "d": 36,
+    "adr": 98.3
+   },
+   {
+    "player": "w0nderful",
+    "team": "NAVI",
+    "rating": 1.19,
+    "k": 49,
+    "d": 38,
+    "adr": 76.6
+   },
+   {
+    "player": "iM",
+    "team": "NAVI",
+    "rating": 1.03,
+    "k": 42,
+    "d": 39,
+    "adr": 80.0
+   },
+   {
+    "player": "b1t",
+    "team": "NAVI",
+    "rating": 0.95,
+    "k": 40,
+    "d": 39,
+    "adr": 74.2
+   },
+   {
+    "player": "adamb",
+    "team": "NIP",
+    "rating": 0.84,
+    "k": 36,
+    "d": 43,
+    "adr": 67.4
+   },
+   {
+    "player": "sjuush",
+    "team": "NIP",
+    "rating": 0.84,
+    "k": 36,
+    "d": 42,
+    "adr": 68.4
+   },
+   {
+    "player": "xKacpersky",
+    "team": "NIP",
+    "rating": 0.82,
+    "k": 36,
+    "d": 47,
+    "adr": 69.4
+   },
+   {
+    "player": "Aleksib",
+    "team": "NAVI",
+    "rating": 0.73,
+    "k": 26,
+    "d": 37,
+    "adr": 53.2
+   },
+   {
+    "player": "Krimbo",
+    "team": "NIP",
+    "rating": 0.67,
+    "k": 23,
+    "d": 37,
+    "adr": 55.1
+   }
+  ]
+ },
+ "134428": {
+  "mvp": {
+   "player": "poiii",
+   "team": "100 Thieves",
+   "rating": 1.43,
+   "k": 48,
+   "d": 31,
+   "adr": 86.3
+  },
+  "players": [
+   {
+    "player": "poiii",
+    "team": "100 Thieves",
+    "rating": 1.43,
+    "k": 48,
+    "d": 31,
+    "adr": 86.3
+   },
+   {
+    "player": "dev1ce",
+    "team": "100 Thieves",
+    "rating": 1.18,
+    "k": 37,
+    "d": 26,
+    "adr": 69.0
+   },
+   {
+    "player": "xiELO",
+    "team": "PVISION",
+    "rating": 1.11,
+    "k": 35,
+    "d": 37,
+    "adr": 67.2
+   },
+   {
+    "player": "Jame",
+    "team": "PVISION",
+    "rating": 1.08,
+    "k": 38,
+    "d": 33,
+    "adr": 76.5
+   },
+   {
+    "player": "sirah",
+    "team": "100 Thieves",
+    "rating": 0.93,
+    "k": 33,
+    "d": 32,
+    "adr": 73.7
+   },
+   {
+    "player": "rain",
+    "team": "100 Thieves",
+    "rating": 0.88,
+    "k": 33,
+    "d": 38,
+    "adr": 79.8
+   },
+   {
+    "player": "zweih",
+    "team": "PVISION",
+    "rating": 0.87,
+    "k": 31,
+    "d": 35,
+    "adr": 63.3
+   },
+   {
+    "player": "FL1T",
+    "team": "PVISION",
+    "rating": 0.85,
+    "k": 30,
+    "d": 36,
+    "adr": 66.8
+   },
+   {
+    "player": "HObbit",
+    "team": "PVISION",
+    "rating": 0.81,
+    "k": 30,
+    "d": 37,
+    "adr": 70.8
+   },
+   {
+    "player": "Gizmy",
+    "team": "100 Thieves",
+    "rating": 0.69,
+    "k": 25,
+    "d": 38,
+    "adr": 62.6
+   }
+  ]
+ },
+ "134429": {
+  "mvp": {
+   "player": "KaiR0N-",
+   "team": "Nemiga",
+   "rating": 1.27,
+   "k": 42,
+   "d": 35,
+   "adr": 74.0
+  },
+  "players": [
+   {
+    "player": "KaiR0N-",
+    "team": "Nemiga",
+    "rating": 1.27,
+    "k": 42,
+    "d": 35,
+    "adr": 74.0
+   },
+   {
+    "player": "nqz",
+    "team": "MIBR",
+    "rating": 1.25,
+    "k": 39,
+    "d": 27,
+    "adr": 65.1
+   },
+   {
+    "player": "khaN",
+    "team": "Nemiga",
+    "rating": 1.21,
+    "k": 42,
+    "d": 28,
+    "adr": 82.6
+   },
+   {
+    "player": "insani",
+    "team": "MIBR",
+    "rating": 1.16,
+    "k": 40,
+    "d": 37,
+    "adr": 97.3
+   },
+   {
+    "player": "SYPH0",
+    "team": "Nemiga",
+    "rating": 1.11,
+    "k": 40,
+    "d": 33,
+    "adr": 84.8
+   },
+   {
+    "player": "LNZ",
+    "team": "MIBR",
+    "rating": 0.88,
+    "k": 31,
+    "d": 38,
+    "adr": 84.3
+   },
+   {
+    "player": "venomzera",
+    "team": "MIBR",
+    "rating": 0.86,
+    "k": 31,
+    "d": 39,
+    "adr": 66.1
+   },
+   {
+    "player": "Xant3r",
+    "team": "Nemiga",
+    "rating": 0.85,
+    "k": 29,
+    "d": 35,
+    "adr": 72.8
+   },
+   {
+    "player": "tomaszin",
+    "team": "MIBR",
+    "rating": 0.74,
+    "k": 26,
+    "d": 36,
+    "adr": 66.1
+   },
+   {
+    "player": "robo",
+    "team": "Nemiga",
+    "rating": 0.67,
+    "k": 23,
+    "d": 37,
+    "adr": 65.6
+   }
+  ]
+ },
+ "134430": {
+  "mvp": {
+   "player": "w0nderful",
+   "team": "NAVI",
+   "rating": 1.08,
+   "k": 55,
+   "d": 49,
+   "adr": 66.5
+  },
+  "players": [
+   {
+    "player": "910",
+    "team": "The MongolZ",
+    "rating": 1.18,
+    "k": 59,
+    "d": 45,
+    "adr": 70.6
+   },
+   {
+    "player": "w0nderful",
+    "team": "NAVI",
+    "rating": 1.08,
+    "k": 55,
+    "d": 49,
+    "adr": 66.5
+   },
+   {
+    "player": "iM",
+    "team": "NAVI",
+    "rating": 1.05,
+    "k": 52,
+    "d": 49,
+    "adr": 73.9
+   },
+   {
+    "player": "b1t",
+    "team": "NAVI",
+    "rating": 1.04,
+    "k": 60,
+    "d": 53,
+    "adr": 83.2
+   },
+   {
+    "player": "cobrazera",
+    "team": "The MongolZ",
+    "rating": 1.03,
+    "k": 56,
+    "d": 56,
+    "adr": 78.9
+   },
+   {
+    "player": "Techno4K",
+    "team": "The MongolZ",
+    "rating": 1.01,
+    "k": 52,
+    "d": 51,
+    "adr": 72.7
+   },
+   {
+    "player": "makazze",
+    "team": "NAVI",
+    "rating": 1.01,
+    "k": 57,
+    "d": 59,
+    "adr": 94.4
+   },
+   {
+    "player": "bLitz",
+    "team": "The MongolZ",
+    "rating": 0.91,
+    "k": 51,
+    "d": 53,
+    "adr": 83.6
+   },
+   {
+    "player": "Aleksib",
+    "team": "NAVI",
+    "rating": 0.74,
+    "k": 36,
+    "d": 49,
+    "adr": 55.4
+   },
+   {
+    "player": "nin9",
+    "team": "The MongolZ",
+    "rating": 0.72,
+    "k": 41,
+    "d": 59,
+    "adr": 61.3
+   }
+  ]
+ },
+ "134431": {
+  "mvp": {
+   "player": "rain",
+   "team": "100 Thieves",
+   "rating": 1.36,
+   "k": 46,
+   "d": 28,
+   "adr": 91.6
+  },
+  "players": [
+   {
+    "player": "rain",
+    "team": "100 Thieves",
+    "rating": 1.36,
+    "k": 46,
+    "d": 28,
+    "adr": 91.6
+   },
+   {
+    "player": "sirah",
+    "team": "100 Thieves",
+    "rating": 1.33,
+    "k": 43,
+    "d": 24,
+    "adr": 74.9
+   },
+   {
+    "player": "dev1ce",
+    "team": "100 Thieves",
+    "rating": 1.29,
+    "k": 40,
+    "d": 23,
+    "adr": 73.0
+   },
+   {
+    "player": "poiii",
+    "team": "100 Thieves",
+    "rating": 1.11,
+    "k": 36,
+    "d": 30,
+    "adr": 71.5
+   },
+   {
+    "player": "Gizmy",
+    "team": "100 Thieves",
+    "rating": 1.02,
+    "k": 36,
+    "d": 29,
+    "adr": 84.3
+   },
+   {
+    "player": "Vexite",
+    "team": "FlyQuest",
+    "rating": 0.91,
+    "k": 34,
+    "d": 41,
+    "adr": 69.1
+   },
+   {
+    "player": "jks",
+    "team": "FlyQuest",
+    "rating": 0.83,
+    "k": 32,
+    "d": 36,
+    "adr": 55.5
+   },
+   {
+    "player": "INS",
+    "team": "FlyQuest",
+    "rating": 0.68,
+    "k": 22,
+    "d": 39,
+    "adr": 55.2
+   },
+   {
+    "player": "nettik",
+    "team": "FlyQuest",
+    "rating": 0.64,
+    "k": 25,
+    "d": 43,
+    "adr": 57.3
+   },
+   {
+    "player": "aliStair",
+    "team": "FlyQuest",
+    "rating": 0.53,
+    "k": 20,
+    "d": 43,
+    "adr": 49.8
+   }
+  ]
+ }
+}

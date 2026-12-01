@@ -7,9 +7,9 @@
   },
   "info_teams": {
     "title": "赛事信息 · 当前 Major 的 32 支战队",
-    "description": "新加坡 Major 32 支战队的出场阶段、HLTV 排名和积分、Valve 排名、地区和目前战绩。",
+    "description": "新加坡 Major 32 支战队的出场阶段、HLTV 排名和积分、Valve 排名、地区和第一、二阶段战绩。",
     "file": "info.json",
-    "updated": "2026-11-29T05:14:36Z"
+    "updated": "2026-12-02T00:40:00Z"
   },
   "info_top": {
     "title": "赛事信息 · HLTV 年度 Top 20 选手",
@@ -21,42 +21,126 @@
     "title": "新加坡 Major · 第一阶段逐图结果",
     "description": "第一阶段 53 张图的胜负和回合比分，双方赛前三个月在这张图上的战绩，以及战绩更好的一方。",
     "file": "singapore_2026.json",
-    "updated": "2026-11-29T23:21:25Z"
+    "updated": "2026-12-02T00:40:00Z"
   },
   "sg_matches": {
     "title": "新加坡 Major · 第一阶段比赛",
     "description": "第一阶段 33 场比赛的轮次、战绩分组、赛制、比分和地图，双方 HLTV 排名，以及是否爆冷（HLTV 排名靠后的战队获胜）。",
     "file": "singapore_2026.json",
-    "updated": "2026-11-29T23:21:25Z"
+    "updated": "2026-12-02T00:40:00Z"
   },
   "sg_pickem": {
     "title": "新加坡 Major · 第一阶段我的竞猜",
     "description": "第一阶段开赛前在游戏里提交的 10 个竞猜（2 个 3-0、6 个晋级、2 个 0-3），对照最终战绩标出对错，每个附一句原因。",
     "file": "singapore_2026.json",
-    "updated": "2026-11-29T23:21:25Z"
+    "updated": "2026-12-02T00:40:00Z"
   },
   "sg_players": {
     "title": "赛事信息 · 本届 Major 全部选手",
-    "description": "新加坡 Major 120 名出场选手（截至第二阶段第 2 轮）的地图数、Rating、KDA、K/D、ADR、KAST、爆头率和首杀差，只用这届 Major 的比赛；Rating 按 HLTV 经典 1.0 公式用 bo3.gg 逐图数据算出。",
+    "description": "新加坡 Major 120 名出场选手（第一、二阶段全部比赛）的地图数、Rating、KDA、K/D、ADR、KAST、爆头率和首杀差，只用这届 Major 的比赛；Rating 按 HLTV 经典 1.0 公式用 bo3.gg 逐图数据算出。",
     "file": "singapore_2026.json",
-    "updated": "2026-11-29T23:21:25Z"
+    "updated": "2026-12-02T00:40:00Z"
   },
   "sg_s1maps": {
     "title": "新加坡 Major · 第一阶段地图胜负",
     "description": "第一阶段 16 支战队在 53 张图中每张图上的胜-负（只算第一阶段），附 Stage1 战绩、回合差和 HLTV 排名。",
     "file": "singapore_2026.json",
-    "updated": "2026-11-29T23:21:25Z"
+    "updated": "2026-12-02T00:40:00Z"
   },
   "sg_team_maps": {
     "title": "赛事信息 · 近三个月地图胜率",
-    "description": "本届 Major 32 支战队 8 月 31 日到 11 月 29 日全部正式比赛在 7 张图上的胜负，不区分是不是 Major 的比赛，来自 bo3.gg，附 HLTV 排名和场次。",
+    "description": "本届 Major 32 支战队近三个月（到 12 月 1 日）全部正式比赛在 7 张图上的胜负，不区分是不是 Major 的比赛，来自 bo3.gg，附 HLTV 排名和场次。",
     "file": "singapore_2026.json",
-    "updated": "2026-11-29T23:21:25Z"
+    "updated": "2026-12-02T00:40:00Z"
   },
   "sg_teams": {
     "title": "新加坡 Major · 第一阶段战队",
     "description": "第一阶段 16 支战队：HLTV 世界排名（11 月 23 日）、Valve 排名、Stage1 战绩、赛前三个月地图战绩与最强/最弱图、这届打过的地图、本阶段最佳选手、第二阶段目前战绩和一句话速评。",
     "file": "singapore_2026.json",
-    "updated": "2026-11-29T23:21:25Z"
+    "updated": "2026-12-02T00:40:00Z"
+  },
+  "sg_s2_pickem": {
+    "title": "新加坡 Major · 第二阶段我的竞猜",
+    "description": "第二阶段开赛前在游戏里提交的 10 个竞猜，对照最终战绩标出对错，每个附一句原因。",
+    "file": "singapore_2026.json",
+    "updated": "2026-12-02T00:40:00Z"
+  },
+  "sg_s2_teams": {
+    "title": "新加坡 Major · 第二阶段战队",
+    "description": "第二阶段 16 支战队：HLTV 排名、Valve 排名、战绩、赛前三个月地图战绩、这一阶段打过的地图、最佳选手和速评。",
+    "file": "singapore_2026.json",
+    "updated": "2026-12-02T00:40:00Z"
+  },
+  "sg_s2_matches": {
+    "title": "新加坡 Major · 第二阶段比赛",
+    "description": "第二阶段 33 场比赛的轮次、战绩分组、赛制、比分、地图、是否爆冷和本场最佳选手。",
+    "file": "singapore_2026.json",
+    "updated": "2026-12-02T00:40:00Z"
+  },
+  "sg_s2_maps": {
+    "title": "新加坡 Major · 第二阶段逐图结果",
+    "description": "第二阶段 53 张图的胜负和回合比分，以及双方赛前三个月在这张图上的战绩。",
+    "file": "singapore_2026.json",
+    "updated": "2026-12-02T00:40:00Z"
+  },
+  "sg_s2_stage_maps": {
+    "title": "新加坡 Major · 第二阶段地图胜负",
+    "description": "第二阶段 16 支战队在每张图上的胜-负（只算第二阶段），附战绩和回合差。",
+    "file": "singapore_2026.json",
+    "updated": "2026-12-02T00:40:00Z"
+  },
+  "sg_rounds": {
+    "title": "新加坡 Major · 逐轮复盘",
+    "description": "第一、二阶段每一轮发生了什么、对下一轮配对的影响（分析文字）。",
+    "file": "singapore_2026.json",
+    "updated": "2026-12-02T00:40:00Z"
+  },
+  "sg_profiles": {
+    "title": "新加坡 Major · 战队背景",
+    "description": "32 支战队的阵容和角色、打法、Major 之前的近况；指挥按公开报道，狙击手按队内爆头率推断。",
+    "file": "singapore_2026.json",
+    "updated": "2026-12-02T00:40:00Z"
+  },
+  "sg_stage_players": {
+    "title": "新加坡 Major · 分阶段选手数据",
+    "description": "每名选手在每个阶段的地图数、Rating、ADR、KAST、爆头率和首杀差（只用这届 Major 的比赛）。",
+    "file": "singapore_2026.json",
+    "updated": "2026-12-02T00:40:00Z"
+  },
+  "sg_s3_r1": {
+    "title": "新加坡 Major · 第三阶段第一轮",
+    "description": "第三阶段第一轮 8 场：开赛时间、模型胜率、赛前赔率（去掉抽水）、可能的三张图和分析。",
+    "file": "singapore_2026.json",
+    "updated": "2026-12-02T00:40:00Z"
+  },
+  "sg_s3_model": {
+    "title": "新加坡 Major · 第三阶段概率",
+    "description": "15 万次模拟里 16 支战队打出 3-0 到 0-3 各个战绩的概率。",
+    "file": "singapore_2026.json",
+    "updated": "2026-12-02T00:40:00Z"
+  },
+  "sg_s3_picks": {
+    "title": "新加坡 Major · 第三阶段我的竞猜",
+    "description": "第三阶段开赛前的 10 个竞猜，每个附理由、风险和模型概率。",
+    "file": "singapore_2026.json",
+    "updated": "2026-12-02T00:40:00Z"
+  },
+  "sg_s3_pick_meta": {
+    "title": "新加坡 Major · 第三阶段竞猜把握",
+    "description": "整套竞猜至少猜对 5 个的概率、平均猜对数和可替换的备选。",
+    "file": "singapore_2026.json",
+    "updated": "2026-12-02T00:40:00Z"
+  },
+  "sg_s3_paths": {
+    "title": "新加坡 Major · 第三阶段逐轮推演",
+    "description": "第二轮的关键分支（majors.im 截图）和第三到五轮的路径分析。",
+    "file": "singapore_2026.json",
+    "updated": "2026-12-02T00:40:00Z"
+  },
+  "sg_s3_teams": {
+    "title": "新加坡 Major · 第三阶段战队背景",
+    "description": "第三阶段 16 支战队：近三个月地图、8 月中以来的赛事和比分、10 月以来的选手 Rating、模型概率。",
+    "file": "singapore_2026.json",
+    "updated": "2026-12-02T00:40:00Z"
   }
 }

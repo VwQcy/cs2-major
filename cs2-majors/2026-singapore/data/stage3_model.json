@@ -1,0 +1,1934 @@
+{
+ "date": "2026-12-01",
+ "sims": 150000,
+ "seeds": [
+  "MOUZ",
+  "Vitality",
+  "FURIA",
+  "Aurora",
+  "Spirit",
+  "BB Team",
+  "Falcons",
+  "Legacy",
+  "FUT",
+  "G2",
+  "NIP",
+  "The One",
+  "Astralis",
+  "Nemiga",
+  "100 Thieves",
+  "NAVI"
+ ],
+ "table": [
+  {
+   "team": "MOUZ",
+   "seed": 1,
+   "strength": 0.507,
+   "3-0": 0.2784,
+   "3-1": 0.3249,
+   "3-2": 0.2161,
+   "2-3": 0.096,
+   "1-3": 0.0598,
+   "0-3": 0.0248,
+   "adv": 0.541,
+   "qualify": 0.8194,
+   "results": 0.59,
+   "ranking": 0.371,
+   "n_maps_w": 39.2,
+   "hltv_points": 845,
+   "r1_shift": -0.006
+  },
+  {
+   "team": "Vitality",
+   "seed": 2,
+   "strength": 0.39,
+   "3-0": 0.2991,
+   "3-1": 0.2953,
+   "3-2": 0.2036,
+   "2-3": 0.1145,
+   "1-3": 0.064,
+   "0-3": 0.0235,
+   "adv": 0.4989,
+   "qualify": 0.798,
+   "results": 0.4,
+   "ranking": 0.295,
+   "n_maps_w": 31.3,
+   "hltv_points": 671,
+   "r1_shift": 0.027
+  },
+  {
+   "team": "FURIA",
+   "seed": 3,
+   "strength": 0.373,
+   "3-0": 0.2896,
+   "3-1": 0.2954,
+   "3-2": 0.2073,
+   "2-3": 0.1156,
+   "1-3": 0.0668,
+   "0-3": 0.0252,
+   "adv": 0.5027,
+   "qualify": 0.7924,
+   "results": 0.329,
+   "ranking": 0.422,
+   "n_maps_w": 51.6,
+   "hltv_points": 985,
+   "r1_shift": 0.011
+  },
+  {
+   "team": "Spirit",
+   "seed": 5,
+   "strength": 0.321,
+   "3-0": 0.2579,
+   "3-1": 0.2901,
+   "3-2": 0.2118,
+   "2-3": 0.1322,
+   "1-3": 0.0791,
+   "0-3": 0.0289,
+   "adv": 0.5019,
+   "qualify": 0.7598,
+   "results": 0.195,
+   "ranking": 0.318,
+   "n_maps_w": 30.9,
+   "hltv_points": 720,
+   "r1_shift": 0.083
+  },
+  {
+   "team": "FUT",
+   "seed": 9,
+   "strength": 0.192,
+   "3-0": 0.1099,
+   "3-1": 0.2497,
+   "3-2": 0.2484,
+   "2-3": 0.1734,
+   "1-3": 0.1408,
+   "0-3": 0.0779,
+   "adv": 0.4981,
+   "qualify": 0.6079,
+   "results": 0.322,
+   "ranking": -0.067,
+   "n_maps_w": 18.8,
+   "hltv_points": 224,
+   "r1_shift": 0.006
+  },
+  {
+   "team": "Aurora",
+   "seed": 4,
+   "strength": 0.047,
+   "3-0": 0.1424,
+   "3-1": 0.2182,
+   "3-2": 0.2132,
+   "2-3": 0.2056,
+   "1-3": 0.1541,
+   "0-3": 0.0665,
+   "adv": 0.4314,
+   "qualify": 0.5738,
+   "results": -0.03,
+   "ranking": 0.153,
+   "n_maps_w": 31.4,
+   "hltv_points": 437,
+   "r1_shift": 0.013
+  },
+  {
+   "team": "Falcons",
+   "seed": 7,
+   "strength": 0.014,
+   "3-0": 0.1225,
+   "3-1": 0.2097,
+   "3-2": 0.2121,
+   "2-3": 0.2176,
+   "1-3": 0.1678,
+   "0-3": 0.0704,
+   "adv": 0.4218,
+   "qualify": 0.5443,
+   "results": -0.192,
+   "ranking": 0.168,
+   "n_maps_w": 28.3,
+   "hltv_points": 457,
+   "r1_shift": 0.08
+  },
+  {
+   "team": "BB Team",
+   "seed": 6,
+   "strength": 0.053,
+   "3-0": 0.1064,
+   "3-1": 0.211,
+   "3-2": 0.2236,
+   "2-3": 0.2069,
+   "1-3": 0.1695,
+   "0-3": 0.0826,
+   "adv": 0.4346,
+   "qualify": 0.541,
+   "results": -0.131,
+   "ranking": 0.108,
+   "n_maps_w": 31.2,
+   "hltv_points": 381,
+   "r1_shift": 0.1
+  },
+  {
+   "team": "NAVI",
+   "seed": 16,
+   "strength": 0.043,
+   "3-0": 0.1123,
+   "3-1": 0.1965,
+   "3-2": 0.2213,
+   "2-3": 0.206,
+   "1-3": 0.1823,
+   "0-3": 0.0816,
+   "adv": 0.4178,
+   "qualify": 0.5301,
+   "results": -0.004,
+   "ranking": 0.072,
+   "n_maps_w": 38.7,
+   "hltv_points": 342,
+   "r1_shift": 0.02
+  },
+  {
+   "team": "Nemiga",
+   "seed": 14,
+   "strength": 0.046,
+   "3-0": 0.0886,
+   "3-1": 0.1859,
+   "3-2": 0.2262,
+   "2-3": 0.2062,
+   "1-3": 0.1875,
+   "0-3": 0.1057,
+   "adv": 0.4121,
+   "qualify": 0.5007,
+   "results": 0.219,
+   "ranking": 0.011,
+   "n_maps_w": 35.9,
+   "hltv_points": 284,
+   "r1_shift": -0.1
+  },
+  {
+   "team": "The One",
+   "seed": 12,
+   "strength": -0.268,
+   "3-0": 0.042,
+   "3-1": 0.1047,
+   "3-2": 0.1541,
+   "2-3": 0.2329,
+   "1-3": 0.2735,
+   "0-3": 0.1928,
+   "adv": 0.2588,
+   "qualify": 0.3008,
+   "results": -0.284,
+   "ranking": -0.2,
+   "n_maps_w": 19.6,
+   "hltv_points": 150,
+   "r1_shift": -0.013
+  },
+  {
+   "team": "NIP",
+   "seed": 11,
+   "strength": -0.263,
+   "3-0": 0.0369,
+   "3-1": 0.102,
+   "3-2": 0.1523,
+   "2-3": 0.2239,
+   "1-3": 0.2739,
+   "0-3": 0.211,
+   "adv": 0.2543,
+   "qualify": 0.2912,
+   "results": -0.162,
+   "ranking": -0.42,
+   "n_maps_w": 34.5,
+   "hltv_points": 77,
+   "r1_shift": -0.011
+  },
+  {
+   "team": "G2",
+   "seed": 10,
+   "strength": -0.284,
+   "3-0": 0.0347,
+   "3-1": 0.0959,
+   "3-2": 0.1474,
+   "2-3": 0.2217,
+   "1-3": 0.2781,
+   "0-3": 0.2222,
+   "adv": 0.2434,
+   "qualify": 0.278,
+   "results": -0.355,
+   "ranking": -0.076,
+   "n_maps_w": 32.5,
+   "hltv_points": 218,
+   "r1_shift": -0.027
+  },
+  {
+   "team": "100 Thieves",
+   "seed": 15,
+   "strength": -0.324,
+   "3-0": 0.0321,
+   "3-1": 0.0813,
+   "3-2": 0.1362,
+   "2-3": 0.2183,
+   "1-3": 0.2888,
+   "0-3": 0.2433,
+   "adv": 0.2175,
+   "qualify": 0.2497,
+   "results": -0.069,
+   "ranking": -0.569,
+   "n_maps_w": 37.3,
+   "hltv_points": 49,
+   "r1_shift": -0.08
+  },
+  {
+   "team": "Astralis",
+   "seed": 13,
+   "strength": -0.357,
+   "3-0": 0.0263,
+   "3-1": 0.0771,
+   "3-2": 0.126,
+   "2-3": 0.2117,
+   "1-3": 0.2937,
+   "0-3": 0.2651,
+   "adv": 0.2032,
+   "qualify": 0.2295,
+   "results": -0.216,
+   "ranking": -0.383,
+   "n_maps_w": 27.8,
+   "hltv_points": 86,
+   "r1_shift": -0.083
+  },
+  {
+   "team": "Legacy",
+   "seed": 8,
+   "strength": -0.49,
+   "3-0": 0.0211,
+   "3-1": 0.062,
+   "3-2": 0.1005,
+   "2-3": 0.2176,
+   "1-3": 0.3203,
+   "0-3": 0.2786,
+   "adv": 0.1625,
+   "qualify": 0.1835,
+   "results": -0.613,
+   "ranking": -0.204,
+   "n_maps_w": 27.8,
+   "hltv_points": 148,
+   "r1_shift": -0.02
+  }
+ ],
+ "h2h": {
+  "MOUZ": {
+   "Vitality": 0.5402,
+   "FURIA": 0.5542,
+   "Aurora": 0.6648,
+   "Spirit": 0.5573,
+   "BB Team": 0.6747,
+   "Falcons": 0.6741,
+   "Legacy": 0.8295,
+   "FUT": 0.6322,
+   "G2": 0.7708,
+   "NIP": 0.7785,
+   "The One": 0.7809,
+   "Astralis": 0.7844,
+   "Nemiga": 0.6656,
+   "100 Thieves": 0.7889,
+   "NAVI": 0.652
+  },
+  "Vitality": {
+   "MOUZ": 0.4598,
+   "FURIA": 0.4979,
+   "Aurora": 0.6168,
+   "Spirit": 0.5333,
+   "BB Team": 0.6255,
+   "Falcons": 0.6374,
+   "Legacy": 0.8018,
+   "FUT": 0.5775,
+   "G2": 0.7408,
+   "NIP": 0.7248,
+   "The One": 0.7294,
+   "Astralis": 0.7555,
+   "Nemiga": 0.6292,
+   "100 Thieves": 0.7496,
+   "NAVI": 0.6344
+  },
+  "FURIA": {
+   "MOUZ": 0.4458,
+   "Vitality": 0.5021,
+   "Aurora": 0.6164,
+   "Spirit": 0.5244,
+   "BB Team": 0.6024,
+   "Falcons": 0.6379,
+   "Legacy": 0.7948,
+   "FUT": 0.5705,
+   "G2": 0.7419,
+   "NIP": 0.723,
+   "The One": 0.7312,
+   "Astralis": 0.7587,
+   "Nemiga": 0.652,
+   "100 Thieves": 0.7404,
+   "NAVI": 0.6262
+  },
+  "Aurora": {
+   "MOUZ": 0.3352,
+   "Vitality": 0.3832,
+   "FURIA": 0.3836,
+   "Spirit": 0.3968,
+   "BB Team": 0.4932,
+   "Falcons": 0.5215,
+   "Legacy": 0.6984,
+   "FUT": 0.443,
+   "G2": 0.6235,
+   "NIP": 0.6103,
+   "The One": 0.6186,
+   "Astralis": 0.6524,
+   "Nemiga": 0.5013,
+   "100 Thieves": 0.6318,
+   "NAVI": 0.5077
+  },
+  "Spirit": {
+   "MOUZ": 0.4427,
+   "Vitality": 0.4667,
+   "FURIA": 0.4756,
+   "Aurora": 0.6032,
+   "BB Team": 0.6066,
+   "Falcons": 0.6121,
+   "Legacy": 0.7749,
+   "FUT": 0.5509,
+   "G2": 0.7032,
+   "NIP": 0.7078,
+   "The One": 0.7158,
+   "Astralis": 0.7382,
+   "Nemiga": 0.6045,
+   "100 Thieves": 0.7225,
+   "NAVI": 0.6008
+  },
+  "BB Team": {
+   "MOUZ": 0.3253,
+   "Vitality": 0.3745,
+   "FURIA": 0.3976,
+   "Aurora": 0.5068,
+   "Spirit": 0.3934,
+   "Falcons": 0.5237,
+   "Legacy": 0.6945,
+   "FUT": 0.4341,
+   "G2": 0.6157,
+   "NIP": 0.6174,
+   "The One": 0.6168,
+   "Astralis": 0.6529,
+   "Nemiga": 0.4957,
+   "100 Thieves": 0.6467,
+   "NAVI": 0.4988
+  },
+  "Falcons": {
+   "MOUZ": 0.3259,
+   "Vitality": 0.3626,
+   "FURIA": 0.3621,
+   "Aurora": 0.4785,
+   "Spirit": 0.3879,
+   "BB Team": 0.4763,
+   "Legacy": 0.6858,
+   "FUT": 0.4366,
+   "G2": 0.6053,
+   "NIP": 0.6023,
+   "The One": 0.6036,
+   "Astralis": 0.6409,
+   "Nemiga": 0.4916,
+   "100 Thieves": 0.624,
+   "NAVI": 0.4825
+  },
+  "Legacy": {
+   "MOUZ": 0.1705,
+   "Vitality": 0.1982,
+   "FURIA": 0.2052,
+   "Aurora": 0.3016,
+   "Spirit": 0.2251,
+   "BB Team": 0.3055,
+   "Falcons": 0.3142,
+   "FUT": 0.2541,
+   "G2": 0.4222,
+   "NIP": 0.405,
+   "The One": 0.4123,
+   "Astralis": 0.447,
+   "Nemiga": 0.317,
+   "100 Thieves": 0.4384,
+   "NAVI": 0.3125
+  },
+  "FUT": {
+   "MOUZ": 0.3678,
+   "Vitality": 0.4225,
+   "FURIA": 0.4295,
+   "Aurora": 0.557,
+   "Spirit": 0.4491,
+   "BB Team": 0.5659,
+   "Falcons": 0.5634,
+   "Legacy": 0.7459,
+   "G2": 0.6751,
+   "NIP": 0.6618,
+   "The One": 0.6676,
+   "Astralis": 0.7023,
+   "Nemiga": 0.5665,
+   "100 Thieves": 0.6873,
+   "NAVI": 0.5466
+  },
+  "G2": {
+   "MOUZ": 0.2292,
+   "Vitality": 0.2592,
+   "FURIA": 0.2581,
+   "Aurora": 0.3765,
+   "Spirit": 0.2968,
+   "BB Team": 0.3843,
+   "Falcons": 0.3947,
+   "Legacy": 0.5778,
+   "FUT": 0.3249,
+   "NIP": 0.5068,
+   "The One": 0.4914,
+   "Astralis": 0.5162,
+   "Nemiga": 0.3776,
+   "100 Thieves": 0.5131,
+   "NAVI": 0.3848
+  },
+  "NIP": {
+   "MOUZ": 0.2215,
+   "Vitality": 0.2752,
+   "FURIA": 0.277,
+   "Aurora": 0.3897,
+   "Spirit": 0.2922,
+   "BB Team": 0.3826,
+   "Falcons": 0.3977,
+   "Legacy": 0.595,
+   "FUT": 0.3382,
+   "G2": 0.4932,
+   "The One": 0.5103,
+   "Astralis": 0.545,
+   "Nemiga": 0.3681,
+   "100 Thieves": 0.5159,
+   "NAVI": 0.3685
+  },
+  "The One": {
+   "MOUZ": 0.2191,
+   "Vitality": 0.2706,
+   "FURIA": 0.2688,
+   "Aurora": 0.3814,
+   "Spirit": 0.2842,
+   "BB Team": 0.3832,
+   "Falcons": 0.3964,
+   "Legacy": 0.5877,
+   "FUT": 0.3324,
+   "G2": 0.5086,
+   "NIP": 0.4897,
+   "Astralis": 0.5321,
+   "Nemiga": 0.4,
+   "100 Thieves": 0.515,
+   "NAVI": 0.3825
+  },
+  "Astralis": {
+   "MOUZ": 0.2156,
+   "Vitality": 0.2445,
+   "FURIA": 0.2413,
+   "Aurora": 0.3476,
+   "Spirit": 0.2618,
+   "BB Team": 0.3471,
+   "Falcons": 0.3591,
+   "Legacy": 0.553,
+   "FUT": 0.2977,
+   "G2": 0.4838,
+   "NIP": 0.455,
+   "The One": 0.4679,
+   "Nemiga": 0.3574,
+   "100 Thieves": 0.4931,
+   "NAVI": 0.3502
+  },
+  "Nemiga": {
+   "MOUZ": 0.3344,
+   "Vitality": 0.3708,
+   "FURIA": 0.348,
+   "Aurora": 0.4987,
+   "Spirit": 0.3955,
+   "BB Team": 0.5043,
+   "Falcons": 0.5084,
+   "Legacy": 0.683,
+   "FUT": 0.4335,
+   "G2": 0.6224,
+   "NIP": 0.6319,
+   "The One": 0.6,
+   "Astralis": 0.6426,
+   "100 Thieves": 0.6459,
+   "NAVI": 0.4963
+  },
+  "100 Thieves": {
+   "MOUZ": 0.2111,
+   "Vitality": 0.2504,
+   "FURIA": 0.2596,
+   "Aurora": 0.3682,
+   "Spirit": 0.2775,
+   "BB Team": 0.3533,
+   "Falcons": 0.376,
+   "Legacy": 0.5616,
+   "FUT": 0.3127,
+   "G2": 0.4869,
+   "NIP": 0.4841,
+   "The One": 0.485,
+   "Astralis": 0.5069,
+   "Nemiga": 0.3541,
+   "NAVI": 0.3642
+  },
+  "NAVI": {
+   "MOUZ": 0.348,
+   "Vitality": 0.3656,
+   "FURIA": 0.3738,
+   "Aurora": 0.4923,
+   "Spirit": 0.3992,
+   "BB Team": 0.5012,
+   "Falcons": 0.5175,
+   "Legacy": 0.6875,
+   "FUT": 0.4534,
+   "G2": 0.6152,
+   "NIP": 0.6315,
+   "The One": 0.6175,
+   "Astralis": 0.6498,
+   "Nemiga": 0.5037,
+   "100 Thieves": 0.6358
+  }
+ },
+ "veto": {
+  "MOUZ|Vitality": [
+   "Mirage",
+   "Inferno",
+   "Ancient"
+  ],
+  "MOUZ|FURIA": [
+   "Nuke",
+   "Cache",
+   "Anubis"
+  ],
+  "MOUZ|Aurora": [
+   "Inferno",
+   "Cache",
+   "Dust2"
+  ],
+  "MOUZ|Spirit": [
+   "Dust2",
+   "Cache",
+   "Inferno"
+  ],
+  "MOUZ|BB Team": [
+   "Dust2",
+   "Ancient",
+   "Nuke"
+  ],
+  "MOUZ|Falcons": [
+   "Nuke",
+   "Cache",
+   "Anubis"
+  ],
+  "MOUZ|Legacy": [
+   "Inferno",
+   "Ancient",
+   "Dust2"
+  ],
+  "MOUZ|FUT": [
+   "Nuke",
+   "Dust2",
+   "Anubis"
+  ],
+  "MOUZ|G2": [
+   "Mirage",
+   "Inferno",
+   "Cache"
+  ],
+  "MOUZ|NIP": [
+   "Dust2",
+   "Anubis",
+   "Cache"
+  ],
+  "MOUZ|The One": [
+   "Nuke",
+   "Dust2",
+   "Inferno"
+  ],
+  "MOUZ|Astralis": [
+   "Nuke",
+   "Ancient",
+   "Dust2"
+  ],
+  "MOUZ|Nemiga": [
+   "Nuke",
+   "Cache",
+   "Dust2"
+  ],
+  "MOUZ|100 Thieves": [
+   "Mirage",
+   "Cache",
+   "Anubis"
+  ],
+  "MOUZ|NAVI": [
+   "Nuke",
+   "Inferno",
+   "Cache"
+  ],
+  "Vitality|MOUZ": [
+   "Inferno",
+   "Mirage",
+   "Ancient"
+  ],
+  "Vitality|FURIA": [
+   "Mirage",
+   "Nuke",
+   "Anubis"
+  ],
+  "Vitality|Aurora": [
+   "Dust2",
+   "Nuke",
+   "Cache"
+  ],
+  "Vitality|Spirit": [
+   "Inferno",
+   "Anubis",
+   "Cache"
+  ],
+  "Vitality|BB Team": [
+   "Inferno",
+   "Anubis",
+   "Cache"
+  ],
+  "Vitality|Falcons": [
+   "Mirage",
+   "Anubis",
+   "Cache"
+  ],
+  "Vitality|Legacy": [
+   "Dust2",
+   "Cache",
+   "Mirage"
+  ],
+  "Vitality|FUT": [
+   "Dust2",
+   "Anubis",
+   "Mirage"
+  ],
+  "Vitality|G2": [
+   "Cache",
+   "Anubis",
+   "Inferno"
+  ],
+  "Vitality|NIP": [
+   "Inferno",
+   "Ancient",
+   "Mirage"
+  ],
+  "Vitality|The One": [
+   "Ancient",
+   "Nuke",
+   "Anubis"
+  ],
+  "Vitality|Astralis": [
+   "Dust2",
+   "Cache",
+   "Anubis"
+  ],
+  "Vitality|Nemiga": [
+   "Inferno",
+   "Nuke",
+   "Cache"
+  ],
+  "Vitality|100 Thieves": [
+   "Inferno",
+   "Cache",
+   "Ancient"
+  ],
+  "Vitality|NAVI": [
+   "Dust2",
+   "Anubis",
+   "Inferno"
+  ],
+  "FURIA|MOUZ": [
+   "Cache",
+   "Nuke",
+   "Anubis"
+  ],
+  "FURIA|Vitality": [
+   "Nuke",
+   "Mirage",
+   "Anubis"
+  ],
+  "FURIA|Aurora": [
+   "Dust2",
+   "Ancient",
+   "Mirage"
+  ],
+  "FURIA|Spirit": [
+   "Inferno",
+   "Nuke",
+   "Cache"
+  ],
+  "FURIA|BB Team": [
+   "Inferno",
+   "Nuke",
+   "Mirage"
+  ],
+  "FURIA|Falcons": [
+   "Inferno",
+   "Anubis",
+   "Mirage"
+  ],
+  "FURIA|Legacy": [
+   "Inferno",
+   "Nuke",
+   "Cache"
+  ],
+  "FURIA|FUT": [
+   "Inferno",
+   "Cache",
+   "Mirage"
+  ],
+  "FURIA|G2": [
+   "Dust2",
+   "Mirage",
+   "Inferno"
+  ],
+  "FURIA|NIP": [
+   "Cache",
+   "Nuke",
+   "Anubis"
+  ],
+  "FURIA|The One": [
+   "Inferno",
+   "Ancient",
+   "Nuke"
+  ],
+  "FURIA|Astralis": [
+   "Mirage",
+   "Cache",
+   "Anubis"
+  ],
+  "FURIA|Nemiga": [
+   "Mirage",
+   "Nuke",
+   "Inferno"
+  ],
+  "FURIA|100 Thieves": [
+   "Inferno",
+   "Dust2",
+   "Anubis"
+  ],
+  "FURIA|NAVI": [
+   "Mirage",
+   "Anubis",
+   "Inferno"
+  ],
+  "Aurora|MOUZ": [
+   "Cache",
+   "Inferno",
+   "Dust2"
+  ],
+  "Aurora|Vitality": [
+   "Nuke",
+   "Dust2",
+   "Cache"
+  ],
+  "Aurora|FURIA": [
+   "Ancient",
+   "Dust2",
+   "Mirage"
+  ],
+  "Aurora|Spirit": [
+   "Dust2",
+   "Ancient",
+   "Cache"
+  ],
+  "Aurora|BB Team": [
+   "Anubis",
+   "Nuke",
+   "Cache"
+  ],
+  "Aurora|Falcons": [
+   "Nuke",
+   "Ancient",
+   "Dust2"
+  ],
+  "Aurora|Legacy": [
+   "Dust2",
+   "Inferno",
+   "Nuke"
+  ],
+  "Aurora|FUT": [
+   "Anubis",
+   "Inferno",
+   "Mirage"
+  ],
+  "Aurora|G2": [
+   "Anubis",
+   "Ancient",
+   "Dust2"
+  ],
+  "Aurora|NIP": [
+   "Cache",
+   "Mirage",
+   "Nuke"
+  ],
+  "Aurora|The One": [
+   "Ancient",
+   "Inferno",
+   "Dust2"
+  ],
+  "Aurora|Astralis": [
+   "Mirage",
+   "Cache",
+   "Dust2"
+  ],
+  "Aurora|Nemiga": [
+   "Anubis",
+   "Inferno",
+   "Cache"
+  ],
+  "Aurora|100 Thieves": [
+   "Anubis",
+   "Cache",
+   "Ancient"
+  ],
+  "Aurora|NAVI": [
+   "Dust2",
+   "Ancient",
+   "Cache"
+  ],
+  "Spirit|MOUZ": [
+   "Cache",
+   "Dust2",
+   "Inferno"
+  ],
+  "Spirit|Vitality": [
+   "Anubis",
+   "Inferno",
+   "Cache"
+  ],
+  "Spirit|FURIA": [
+   "Nuke",
+   "Inferno",
+   "Cache"
+  ],
+  "Spirit|Aurora": [
+   "Ancient",
+   "Dust2",
+   "Cache"
+  ],
+  "Spirit|BB Team": [
+   "Ancient",
+   "Nuke",
+   "Cache"
+  ],
+  "Spirit|Falcons": [
+   "Ancient",
+   "Inferno",
+   "Mirage"
+  ],
+  "Spirit|Legacy": [
+   "Inferno",
+   "Mirage",
+   "Dust2"
+  ],
+  "Spirit|FUT": [
+   "Ancient",
+   "Dust2",
+   "Anubis"
+  ],
+  "Spirit|G2": [
+   "Cache",
+   "Mirage",
+   "Ancient"
+  ],
+  "Spirit|NIP": [
+   "Inferno",
+   "Ancient",
+   "Nuke"
+  ],
+  "Spirit|The One": [
+   "Nuke",
+   "Mirage",
+   "Inferno"
+  ],
+  "Spirit|Astralis": [
+   "Anubis",
+   "Dust2",
+   "Ancient"
+  ],
+  "Spirit|Nemiga": [
+   "Nuke",
+   "Dust2",
+   "Anubis"
+  ],
+  "Spirit|100 Thieves": [
+   "Inferno",
+   "Cache",
+   "Ancient"
+  ],
+  "Spirit|NAVI": [
+   "Nuke",
+   "Anubis",
+   "Ancient"
+  ],
+  "BB Team|MOUZ": [
+   "Ancient",
+   "Dust2",
+   "Nuke"
+  ],
+  "BB Team|Vitality": [
+   "Anubis",
+   "Inferno",
+   "Cache"
+  ],
+  "BB Team|FURIA": [
+   "Nuke",
+   "Inferno",
+   "Mirage"
+  ],
+  "BB Team|Aurora": [
+   "Nuke",
+   "Anubis",
+   "Cache"
+  ],
+  "BB Team|Spirit": [
+   "Nuke",
+   "Ancient",
+   "Cache"
+  ],
+  "BB Team|Falcons": [
+   "Mirage",
+   "Ancient",
+   "Cache"
+  ],
+  "BB Team|Legacy": [
+   "Inferno",
+   "Cache",
+   "Ancient"
+  ],
+  "BB Team|FUT": [
+   "Mirage",
+   "Cache",
+   "Anubis"
+  ],
+  "BB Team|G2": [
+   "Cache",
+   "Ancient",
+   "Mirage"
+  ],
+  "BB Team|NIP": [
+   "Inferno",
+   "Dust2",
+   "Anubis"
+  ],
+  "BB Team|The One": [
+   "Anubis",
+   "Cache",
+   "Inferno"
+  ],
+  "BB Team|Astralis": [
+   "Mirage",
+   "Cache",
+   "Inferno"
+  ],
+  "BB Team|Nemiga": [
+   "Nuke",
+   "Dust2",
+   "Anubis"
+  ],
+  "BB Team|100 Thieves": [
+   "Mirage",
+   "Cache",
+   "Inferno"
+  ],
+  "BB Team|NAVI": [
+   "Nuke",
+   "Inferno",
+   "Anubis"
+  ],
+  "Falcons|MOUZ": [
+   "Cache",
+   "Nuke",
+   "Anubis"
+  ],
+  "Falcons|Vitality": [
+   "Anubis",
+   "Mirage",
+   "Cache"
+  ],
+  "Falcons|FURIA": [
+   "Anubis",
+   "Inferno",
+   "Mirage"
+  ],
+  "Falcons|Aurora": [
+   "Ancient",
+   "Nuke",
+   "Dust2"
+  ],
+  "Falcons|Spirit": [
+   "Inferno",
+   "Ancient",
+   "Mirage"
+  ],
+  "Falcons|BB Team": [
+   "Ancient",
+   "Mirage",
+   "Cache"
+  ],
+  "Falcons|Legacy": [
+   "Ancient",
+   "Mirage",
+   "Anubis"
+  ],
+  "Falcons|FUT": [
+   "Nuke",
+   "Dust2",
+   "Anubis"
+  ],
+  "Falcons|G2": [
+   "Cache",
+   "Mirage",
+   "Dust2"
+  ],
+  "Falcons|NIP": [
+   "Dust2",
+   "Nuke",
+   "Anubis"
+  ],
+  "Falcons|The One": [
+   "Inferno",
+   "Mirage",
+   "Nuke"
+  ],
+  "Falcons|Astralis": [
+   "Mirage",
+   "Ancient",
+   "Inferno"
+  ],
+  "Falcons|Nemiga": [
+   "Cache",
+   "Nuke",
+   "Inferno"
+  ],
+  "Falcons|100 Thieves": [
+   "Inferno",
+   "Cache",
+   "Mirage"
+  ],
+  "Falcons|NAVI": [
+   "Dust2",
+   "Inferno",
+   "Ancient"
+  ],
+  "Legacy|MOUZ": [
+   "Ancient",
+   "Inferno",
+   "Dust2"
+  ],
+  "Legacy|Vitality": [
+   "Cache",
+   "Dust2",
+   "Mirage"
+  ],
+  "Legacy|FURIA": [
+   "Nuke",
+   "Inferno",
+   "Cache"
+  ],
+  "Legacy|Aurora": [
+   "Inferno",
+   "Dust2",
+   "Nuke"
+  ],
+  "Legacy|Spirit": [
+   "Mirage",
+   "Inferno",
+   "Dust2"
+  ],
+  "Legacy|BB Team": [
+   "Cache",
+   "Inferno",
+   "Ancient"
+  ],
+  "Legacy|Falcons": [
+   "Mirage",
+   "Ancient",
+   "Anubis"
+  ],
+  "Legacy|FUT": [
+   "Mirage",
+   "Inferno",
+   "Anubis"
+  ],
+  "Legacy|G2": [
+   "Cache",
+   "Ancient",
+   "Mirage"
+  ],
+  "Legacy|NIP": [
+   "Dust2",
+   "Mirage",
+   "Anubis"
+  ],
+  "Legacy|The One": [
+   "Ancient",
+   "Cache",
+   "Inferno"
+  ],
+  "Legacy|Astralis": [
+   "Nuke",
+   "Ancient",
+   "Cache"
+  ],
+  "Legacy|Nemiga": [
+   "Cache",
+   "Inferno",
+   "Anubis"
+  ],
+  "Legacy|100 Thieves": [
+   "Mirage",
+   "Ancient",
+   "Cache"
+  ],
+  "Legacy|NAVI": [
+   "Cache",
+   "Ancient",
+   "Nuke"
+  ],
+  "FUT|MOUZ": [
+   "Dust2",
+   "Nuke",
+   "Anubis"
+  ],
+  "FUT|Vitality": [
+   "Anubis",
+   "Dust2",
+   "Mirage"
+  ],
+  "FUT|FURIA": [
+   "Cache",
+   "Inferno",
+   "Mirage"
+  ],
+  "FUT|Aurora": [
+   "Inferno",
+   "Anubis",
+   "Mirage"
+  ],
+  "FUT|Spirit": [
+   "Dust2",
+   "Ancient",
+   "Anubis"
+  ],
+  "FUT|BB Team": [
+   "Cache",
+   "Mirage",
+   "Anubis"
+  ],
+  "FUT|Falcons": [
+   "Dust2",
+   "Nuke",
+   "Anubis"
+  ],
+  "FUT|Legacy": [
+   "Inferno",
+   "Mirage",
+   "Anubis"
+  ],
+  "FUT|G2": [
+   "Nuke",
+   "Inferno",
+   "Dust2"
+  ],
+  "FUT|NIP": [
+   "Dust2",
+   "Ancient",
+   "Anubis"
+  ],
+  "FUT|The One": [
+   "Inferno",
+   "Nuke",
+   "Dust2"
+  ],
+  "FUT|Astralis": [
+   "Mirage",
+   "Nuke",
+   "Dust2"
+  ],
+  "FUT|Nemiga": [
+   "Mirage",
+   "Nuke",
+   "Dust2"
+  ],
+  "FUT|100 Thieves": [
+   "Cache",
+   "Ancient",
+   "Mirage"
+  ],
+  "FUT|NAVI": [
+   "Mirage",
+   "Ancient",
+   "Anubis"
+  ],
+  "G2|MOUZ": [
+   "Inferno",
+   "Mirage",
+   "Cache"
+  ],
+  "G2|Vitality": [
+   "Anubis",
+   "Cache",
+   "Inferno"
+  ],
+  "G2|FURIA": [
+   "Mirage",
+   "Dust2",
+   "Inferno"
+  ],
+  "G2|Aurora": [
+   "Ancient",
+   "Anubis",
+   "Dust2"
+  ],
+  "G2|Spirit": [
+   "Mirage",
+   "Cache",
+   "Ancient"
+  ],
+  "G2|BB Team": [
+   "Ancient",
+   "Cache",
+   "Mirage"
+  ],
+  "G2|Falcons": [
+   "Mirage",
+   "Cache",
+   "Dust2"
+  ],
+  "G2|Legacy": [
+   "Ancient",
+   "Cache",
+   "Mirage"
+  ],
+  "G2|FUT": [
+   "Inferno",
+   "Nuke",
+   "Dust2"
+  ],
+  "G2|NIP": [
+   "Dust2",
+   "Mirage",
+   "Ancient"
+  ],
+  "G2|The One": [
+   "Inferno",
+   "Nuke",
+   "Dust2"
+  ],
+  "G2|Astralis": [
+   "Inferno",
+   "Cache",
+   "Anubis"
+  ],
+  "G2|Nemiga": [
+   "Inferno",
+   "Ancient",
+   "Anubis"
+  ],
+  "G2|100 Thieves": [
+   "Mirage",
+   "Cache",
+   "Nuke"
+  ],
+  "G2|NAVI": [
+   "Dust2",
+   "Anubis",
+   "Inferno"
+  ],
+  "NIP|MOUZ": [
+   "Anubis",
+   "Dust2",
+   "Cache"
+  ],
+  "NIP|Vitality": [
+   "Ancient",
+   "Inferno",
+   "Mirage"
+  ],
+  "NIP|FURIA": [
+   "Nuke",
+   "Cache",
+   "Anubis"
+  ],
+  "NIP|Aurora": [
+   "Mirage",
+   "Cache",
+   "Nuke"
+  ],
+  "NIP|Spirit": [
+   "Ancient",
+   "Inferno",
+   "Nuke"
+  ],
+  "NIP|BB Team": [
+   "Dust2",
+   "Inferno",
+   "Anubis"
+  ],
+  "NIP|Falcons": [
+   "Nuke",
+   "Dust2",
+   "Anubis"
+  ],
+  "NIP|Legacy": [
+   "Mirage",
+   "Dust2",
+   "Anubis"
+  ],
+  "NIP|FUT": [
+   "Ancient",
+   "Dust2",
+   "Anubis"
+  ],
+  "NIP|G2": [
+   "Mirage",
+   "Dust2",
+   "Ancient"
+  ],
+  "NIP|The One": [
+   "Nuke",
+   "Dust2",
+   "Mirage"
+  ],
+  "NIP|Astralis": [
+   "Nuke",
+   "Dust2",
+   "Anubis"
+  ],
+  "NIP|Nemiga": [
+   "Nuke",
+   "Cache",
+   "Inferno"
+  ],
+  "NIP|100 Thieves": [
+   "Mirage",
+   "Cache",
+   "Anubis"
+  ],
+  "NIP|NAVI": [
+   "Nuke",
+   "Cache",
+   "Anubis"
+  ],
+  "The One|MOUZ": [
+   "Dust2",
+   "Nuke",
+   "Inferno"
+  ],
+  "The One|Vitality": [
+   "Nuke",
+   "Ancient",
+   "Anubis"
+  ],
+  "The One|FURIA": [
+   "Ancient",
+   "Inferno",
+   "Nuke"
+  ],
+  "The One|Aurora": [
+   "Inferno",
+   "Ancient",
+   "Dust2"
+  ],
+  "The One|Spirit": [
+   "Mirage",
+   "Nuke",
+   "Inferno"
+  ],
+  "The One|BB Team": [
+   "Cache",
+   "Anubis",
+   "Inferno"
+  ],
+  "The One|Falcons": [
+   "Mirage",
+   "Inferno",
+   "Nuke"
+  ],
+  "The One|Legacy": [
+   "Cache",
+   "Ancient",
+   "Inferno"
+  ],
+  "The One|FUT": [
+   "Nuke",
+   "Inferno",
+   "Dust2"
+  ],
+  "The One|G2": [
+   "Nuke",
+   "Inferno",
+   "Dust2"
+  ],
+  "The One|NIP": [
+   "Dust2",
+   "Nuke",
+   "Mirage"
+  ],
+  "The One|Astralis": [
+   "Cache",
+   "Inferno",
+   "Nuke"
+  ],
+  "The One|Nemiga": [
+   "Cache",
+   "Inferno",
+   "Nuke"
+  ],
+  "The One|100 Thieves": [
+   "Mirage",
+   "Ancient",
+   "Inferno"
+  ],
+  "The One|NAVI": [
+   "Mirage",
+   "Inferno",
+   "Nuke"
+  ],
+  "Astralis|MOUZ": [
+   "Ancient",
+   "Nuke",
+   "Dust2"
+  ],
+  "Astralis|Vitality": [
+   "Cache",
+   "Dust2",
+   "Anubis"
+  ],
+  "Astralis|FURIA": [
+   "Cache",
+   "Mirage",
+   "Anubis"
+  ],
+  "Astralis|Aurora": [
+   "Cache",
+   "Mirage",
+   "Dust2"
+  ],
+  "Astralis|Spirit": [
+   "Dust2",
+   "Anubis",
+   "Ancient"
+  ],
+  "Astralis|BB Team": [
+   "Cache",
+   "Mirage",
+   "Inferno"
+  ],
+  "Astralis|Falcons": [
+   "Ancient",
+   "Mirage",
+   "Inferno"
+  ],
+  "Astralis|Legacy": [
+   "Ancient",
+   "Nuke",
+   "Cache"
+  ],
+  "Astralis|FUT": [
+   "Nuke",
+   "Mirage",
+   "Dust2"
+  ],
+  "Astralis|G2": [
+   "Cache",
+   "Inferno",
+   "Anubis"
+  ],
+  "Astralis|NIP": [
+   "Dust2",
+   "Nuke",
+   "Anubis"
+  ],
+  "Astralis|The One": [
+   "Inferno",
+   "Cache",
+   "Nuke"
+  ],
+  "Astralis|Nemiga": [
+   "Mirage",
+   "Nuke",
+   "Dust2"
+  ],
+  "Astralis|100 Thieves": [
+   "Inferno",
+   "Mirage",
+   "Cache"
+  ],
+  "Astralis|NAVI": [
+   "Dust2",
+   "Nuke",
+   "Ancient"
+  ],
+  "Nemiga|MOUZ": [
+   "Cache",
+   "Nuke",
+   "Dust2"
+  ],
+  "Nemiga|Vitality": [
+   "Nuke",
+   "Inferno",
+   "Cache"
+  ],
+  "Nemiga|FURIA": [
+   "Nuke",
+   "Mirage",
+   "Inferno"
+  ],
+  "Nemiga|Aurora": [
+   "Inferno",
+   "Anubis",
+   "Cache"
+  ],
+  "Nemiga|Spirit": [
+   "Dust2",
+   "Nuke",
+   "Anubis"
+  ],
+  "Nemiga|BB Team": [
+   "Dust2",
+   "Nuke",
+   "Anubis"
+  ],
+  "Nemiga|Falcons": [
+   "Nuke",
+   "Cache",
+   "Inferno"
+  ],
+  "Nemiga|Legacy": [
+   "Inferno",
+   "Cache",
+   "Anubis"
+  ],
+  "Nemiga|FUT": [
+   "Nuke",
+   "Mirage",
+   "Dust2"
+  ],
+  "Nemiga|G2": [
+   "Ancient",
+   "Inferno",
+   "Anubis"
+  ],
+  "Nemiga|NIP": [
+   "Cache",
+   "Nuke",
+   "Inferno"
+  ],
+  "Nemiga|The One": [
+   "Inferno",
+   "Cache",
+   "Nuke"
+  ],
+  "Nemiga|Astralis": [
+   "Nuke",
+   "Mirage",
+   "Dust2"
+  ],
+  "Nemiga|100 Thieves": [
+   "Ancient",
+   "Cache",
+   "Anubis"
+  ],
+  "Nemiga|NAVI": [
+   "Dust2",
+   "Inferno",
+   "Nuke"
+  ],
+  "100 Thieves|MOUZ": [
+   "Cache",
+   "Mirage",
+   "Anubis"
+  ],
+  "100 Thieves|Vitality": [
+   "Cache",
+   "Inferno",
+   "Ancient"
+  ],
+  "100 Thieves|FURIA": [
+   "Dust2",
+   "Inferno",
+   "Anubis"
+  ],
+  "100 Thieves|Aurora": [
+   "Cache",
+   "Anubis",
+   "Ancient"
+  ],
+  "100 Thieves|Spirit": [
+   "Cache",
+   "Inferno",
+   "Ancient"
+  ],
+  "100 Thieves|BB Team": [
+   "Cache",
+   "Mirage",
+   "Inferno"
+  ],
+  "100 Thieves|Falcons": [
+   "Cache",
+   "Inferno",
+   "Mirage"
+  ],
+  "100 Thieves|Legacy": [
+   "Ancient",
+   "Mirage",
+   "Cache"
+  ],
+  "100 Thieves|FUT": [
+   "Ancient",
+   "Cache",
+   "Mirage"
+  ],
+  "100 Thieves|G2": [
+   "Cache",
+   "Mirage",
+   "Nuke"
+  ],
+  "100 Thieves|NIP": [
+   "Cache",
+   "Mirage",
+   "Anubis"
+  ],
+  "100 Thieves|The One": [
+   "Ancient",
+   "Mirage",
+   "Inferno"
+  ],
+  "100 Thieves|Astralis": [
+   "Mirage",
+   "Inferno",
+   "Cache"
+  ],
+  "100 Thieves|Nemiga": [
+   "Cache",
+   "Ancient",
+   "Anubis"
+  ],
+  "100 Thieves|NAVI": [
+   "Cache",
+   "Inferno",
+   "Ancient"
+  ],
+  "NAVI|MOUZ": [
+   "Inferno",
+   "Nuke",
+   "Cache"
+  ],
+  "NAVI|Vitality": [
+   "Anubis",
+   "Dust2",
+   "Inferno"
+  ],
+  "NAVI|FURIA": [
+   "Anubis",
+   "Mirage",
+   "Inferno"
+  ],
+  "NAVI|Aurora": [
+   "Ancient",
+   "Dust2",
+   "Cache"
+  ],
+  "NAVI|Spirit": [
+   "Anubis",
+   "Nuke",
+   "Ancient"
+  ],
+  "NAVI|BB Team": [
+   "Inferno",
+   "Nuke",
+   "Anubis"
+  ],
+  "NAVI|Falcons": [
+   "Inferno",
+   "Dust2",
+   "Ancient"
+  ],
+  "NAVI|Legacy": [
+   "Ancient",
+   "Cache",
+   "Nuke"
+  ],
+  "NAVI|FUT": [
+   "Ancient",
+   "Mirage",
+   "Anubis"
+  ],
+  "NAVI|G2": [
+   "Anubis",
+   "Dust2",
+   "Inferno"
+  ],
+  "NAVI|NIP": [
+   "Cache",
+   "Nuke",
+   "Anubis"
+  ],
+  "NAVI|The One": [
+   "Inferno",
+   "Mirage",
+   "Nuke"
+  ],
+  "NAVI|Astralis": [
+   "Nuke",
+   "Dust2",
+   "Ancient"
+  ],
+  "NAVI|Nemiga": [
+   "Inferno",
+   "Dust2",
+   "Nuke"
+  ],
+  "NAVI|100 Thieves": [
+   "Inferno",
+   "Cache",
+   "Ancient"
+  ]
+ },
+ "maps": {
+  "MOUZ": {
+   "Ancient": -0.119,
+   "Anubis": 0.0,
+   "Cache": -0.146,
+   "Dust2": 0.011,
+   "Inferno": -0.006,
+   "Mirage": 0.334,
+   "Nuke": 0.15
+  },
+  "Vitality": {
+   "Ancient": 0.0,
+   "Anubis": -0.086,
+   "Cache": 0.015,
+   "Dust2": 0.153,
+   "Inferno": 0.15,
+   "Mirage": 0.085,
+   "Nuke": -0.121
+  },
+  "FURIA": {
+   "Ancient": -0.245,
+   "Anubis": -0.073,
+   "Cache": 0.073,
+   "Dust2": 0.266,
+   "Inferno": 0.143,
+   "Mirage": 0.048,
+   "Nuke": -0.027
+  },
+  "Aurora": {
+   "Ancient": -0.023,
+   "Anubis": 0.169,
+   "Cache": -0.018,
+   "Dust2": 0.072,
+   "Inferno": -0.183,
+   "Mirage": 0.045,
+   "Nuke": 0.069
+  },
+  "Spirit": {
+   "Ancient": 0.09,
+   "Anubis": 0.012,
+   "Cache": 0.007,
+   "Dust2": -0.049,
+   "Inferno": 0.0,
+   "Mirage": -0.039,
+   "Nuke": 0.143
+  },
+  "BB Team": {
+   "Ancient": -0.022,
+   "Anubis": 0.057,
+   "Cache": 0.009,
+   "Dust2": -0.221,
+   "Inferno": 0.0,
+   "Mirage": 0.1,
+   "Nuke": 0.192
+  },
+  "Falcons": {
+   "Ancient": 0.031,
+   "Anubis": 0.034,
+   "Cache": 0.0,
+   "Dust2": 0.014,
+   "Inferno": 0.047,
+   "Mirage": -0.019,
+   "Nuke": -0.0
+  },
+  "Legacy": {
+   "Ancient": -0.06,
+   "Anubis": 0.0,
+   "Cache": 0.138,
+   "Dust2": -0.066,
+   "Inferno": -0.097,
+   "Mirage": 0.065,
+   "Nuke": 0.062
+  },
+  "FUT": {
+   "Ancient": -0.077,
+   "Anubis": 0.041,
+   "Cache": 0.223,
+   "Dust2": 0.066,
+   "Inferno": 0.0,
+   "Mirage": 0.014,
+   "Nuke": -0.084
+  },
+  "G2": {
+   "Ancient": 0.173,
+   "Anubis": -0.024,
+   "Cache": -0.127,
+   "Dust2": 0.053,
+   "Inferno": 0.169,
+   "Mirage": 0.109,
+   "Nuke": -0.272
+  },
+  "NIP": {
+   "Ancient": 0.153,
+   "Anubis": 0.024,
+   "Cache": -0.206,
+   "Dust2": -0.122,
+   "Inferno": -0.074,
+   "Mirage": 0.187,
+   "Nuke": 0.149
+  },
+  "The One": {
+   "Ancient": -0.127,
+   "Anubis": -0.075,
+   "Cache": 0.22,
+   "Dust2": 0.042,
+   "Inferno": -0.07,
+   "Mirage": 0.103,
+   "Nuke": 0.0
+  },
+  "Astralis": {
+   "Ancient": 0.057,
+   "Anubis": -0.056,
+   "Cache": 0.114,
+   "Dust2": 0.03,
+   "Inferno": 0.05,
+   "Mirage": -0.089,
+   "Nuke": -0.004
+  },
+  "Nemiga": {
+   "Ancient": 0.309,
+   "Anubis": -0.001,
+   "Cache": -0.057,
+   "Dust2": 0.026,
+   "Inferno": 0.018,
+   "Mirage": -0.186,
+   "Nuke": 0.057
+  },
+  "100 Thieves": {
+   "Ancient": 0.054,
+   "Anubis": -0.026,
+   "Cache": 0.131,
+   "Dust2": 0.423,
+   "Inferno": -0.055,
+   "Mirage": -0.045,
+   "Nuke": -0.36
+  },
+  "NAVI": {
+   "Ancient": 0.086,
+   "Anubis": 0.095,
+   "Cache": -0.054,
+   "Dust2": -0.051,
+   "Inferno": 0.11,
+   "Mirage": -0.132,
+   "Nuke": 0.08
+  }
+ }
+}

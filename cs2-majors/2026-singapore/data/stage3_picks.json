@@ -1,0 +1,20 @@
+{
+ "stage": "第三阶段",
+ "made": "2026-12-02 07:25 SGT, before round 1 (all matches BO3)",
+ "model": "swiss_model.py: map results (bo3.gg, 120 days) 65% + HLTV points (11/23) 35%, round-1 pairs pulled halfway to the market; 150,000 simulated stages",
+ "p_at_least_5": 0.345,
+ "expected_correct": 3.96,
+ "picks": [
+  {"slot": "3-0", "team": "Vitality", "p": 0.299, "why": "ESL Pro League S24 和 StarSeries 冠军；第一轮对 G2 市场 76%，第二轮大概率碰 Falcons 或 Nemiga", "risk": "最近三次输给 MOUZ；两队都 2-0 时第三轮很可能直接碰 FURIA"},
+  {"slot": "3-0", "team": "FURIA", "p": 0.290, "why": "HLTV 第 1，最近 4 个赛事拿了 3 个冠军（Thunderpick、布加勒斯特、BLAST Rivals，决赛 3-0 Spirit）；第一轮对 NIP 市场 73%", "risk": "IEM 北京输给 The MongolZ 和 BB Team；NIP 本届 6-1，状态正热"},
+  {"slot": "晋级", "team": "MOUZ", "p": 0.541, "why": "IEM 北京 11-0 张图夺冠，三个月地图 45-22 全场最好；晋级概率 82% 全场最高", "risk": "第一轮碰 FUT（EWC 曾 0-2 输给 FUT），打出 3-0 的概率 28% 会让这个槽位落空"},
+  {"slot": "晋级", "team": "Spirit", "p": 0.502, "why": "EWC、BLAST Open 冠军，BLAST Rivals 亚军；第一轮对 Astralis 市场 79%", "risk": "第二轮大概率碰 Aurora（10 月 EPL 0-2 输过）；也可能 3-0（26%）"},
+  {"slot": "晋级", "team": "FUT", "p": 0.498, "why": "第二阶段 3-0，dem0n Rating 1.27；EWC 亚军，今年秋天赢过 MOUZ、FURIA、Vitality", "risk": "第一轮先碰 MOUZ；输了掉进 0-1 组，第二轮对手偏弱但不能再输"},
+  {"slot": "晋级", "team": "Aurora", "p": 0.431, "why": "StarSeries 亚军；第一轮对 The One 市场 63%", "risk": "11 月 4 日后没打过正式比赛，IEM 北京小组出局"},
+  {"slot": "晋级", "team": "BB Team", "p": 0.435, "why": "Thunderpick 亚军、IEM 北京四强（淘汰 FURIA）；第一轮 50/50，但输了在 0-1 组排最高、第二轮碰最弱的对手，赢了碰 FURIA，两条路都像 3-1/3-2", "risk": "第一轮输给 Nemiga 后再输一场就到 1-2，2-3 的概率 21%"},
+  {"slot": "晋级", "team": "NAVI", "p": 0.418, "why": "IEM 北京四强（两次赢 Falcons）；第一轮碰低迷的 Legacy（市场 70%），第二轮大概率碰 MOUZ，最可能走 3-1/3-2", "risk": "第二阶段 3-2 才晋级，连续两天高强度；和 Falcons、Nemiga 只差 0-1 个百分点"},
+  {"slot": "0-3", "team": "Legacy", "p": 0.279, "why": "10 月以来 15 场比赛 3 胜 12 负（IEM 北京、BLAST Rivals 4 连败），赛前还换了人（ksloks 进队）；第一轮对 NAVI 市场只给 30%", "risk": "第一轮输了以后第二轮多半碰 100 Thieves 或 Astralis，可能拿到一场胜利"},
+  {"slot": "0-3", "team": "Astralis", "p": 0.265, "why": "第一轮碰 Spirit（市场 21%）；近三个月主要打 B、C 级赛事", "risk": "第二阶段 3-1、赢过 NAVI 和 The MongolZ，状态不差；BB Team 输掉第一轮时第二轮会碰 Legacy，两个 0-3 只能对一个"}
+ ],
+ "alternatives": "同等把握的替换：FURIA↔Spirit（3-0 槽位）、NAVI↔Falcons、Astralis↔100 Thieves；差别都在 1 个百分点以内"
+}

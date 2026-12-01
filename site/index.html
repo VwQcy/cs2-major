@@ -589,6 +589,68 @@ box-shadow:inset 0 0 0 4px rgb(255 232 196 / .35),inset 0 0 0 10px rgb(92 49 18 
 @container (max-width:520px){.sg-srow{grid-template-columns:minmax(0,1fr)}.sg-slab{flex-direction:row;gap:8px;align-items:baseline}.sg-kpi-v{font-size:30px}.sg-hr{grid-template-columns:30px 20px minmax(0,1fr) 40px}.sg-hr .bar{display:none}}
 @container (max-width:400px){.sw-col .sw-list{grid-template-columns:minmax(0,1fr)}}
 @media print{.sg{display:block;background:none;padding:0}.sg-side{display:none}.sg-card{box-shadow:none;animation:none}.sg-view.is-off{display:grid}}
+/* stage 2 / stage 3 additions */
+.rd-list{display:grid;gap:14px}
+.rd{display:grid;grid-template-columns:34px minmax(0,1fr);gap:2px 12px;align-items:start;padding-bottom:12px;border-bottom:1px solid var(--line2)}
+.rd:last-child{border-bottom:0;padding-bottom:0}
+.rd>i{grid-row:span 3;font:700 22px/1.1 var(--num);color:var(--accb);font-style:normal}
+.rd h4{margin:0;font-size:14.5px;font-weight:650}
+.rd p{margin:3px 0 0;font-size:13.5px;line-height:1.75}
+.rd p.nx{color:var(--mut);font-size:12.5px}
+.rd p.nx::before{content:"下一轮：";color:var(--acc);font-weight:600}
+.sg-mvp{display:inline-flex;align-items:center;gap:3px;font:600 11px var(--num);color:var(--mut);white-space:nowrap}
+.sg-mvp b{color:var(--acc)}
+.pf{display:grid;gap:6px;padding-top:8px;border-top:1px dashed var(--line);font-size:12.5px;line-height:1.65}
+.pf p{margin:0}
+.pf .lb{display:inline-block;min-width:3.2em;color:var(--acc);font-weight:600;margin-right:4px}
+.pf-pl{display:flex;flex-wrap:wrap;gap:4px}
+.pf-pl span{display:inline-flex;align-items:center;gap:4px;padding:1px 6px;border-radius:3px;background:var(--panel2);border:1px solid var(--line2);font:600 11.5px var(--num);white-space:nowrap}
+.pf-pl span em{font-style:normal;color:var(--mut);font-weight:500}
+.pf-pl span.hi b{color:var(--win)}
+.pf-pl span.lo b{color:var(--loss)}
+.s3-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:12px}
+.s3-m{display:grid;gap:9px;align-content:start}
+.s3-vs{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:8px}
+.s3-tm{display:flex;align-items:center;gap:6px;min-width:0;font-weight:650;font-size:14px}
+.s3-tm.r{flex-direction:row-reverse;text-align:right}
+.s3-tm span.nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.s3-vs .t{font:600 11px var(--num);color:var(--mut);letter-spacing:.06em;text-align:center}
+.s3-bar{position:relative;height:24px;border-radius:3px;background:color-mix(in srgb,var(--loss) 26%,var(--panel2));overflow:hidden}
+.s3-bar i{position:absolute;left:0;top:0;bottom:0;background:color-mix(in srgb,var(--win) 48%,var(--panel2))}
+.s3-bar span{position:absolute;inset:0;display:flex;justify-content:space-between;align-items:center;padding:0 9px;font:700 12.5px var(--num);color:var(--fg)}
+.s3-src{display:flex;gap:4px 14px;flex-wrap:wrap;font-size:12px;color:var(--mut)}
+.s3-src b{color:var(--fg);font-family:var(--num)}
+.s3-m p{margin:0;font-size:13px;line-height:1.72}
+.s3-pk{display:grid;gap:12px}
+.s3-slot{display:grid;grid-template-columns:86px minmax(0,1fr);gap:10px;align-items:start}
+.s3-slot>.lab{display:grid;gap:2px;padding:10px 8px;border-radius:5px;text-align:center;background:var(--hud);color:var(--hudfg)}
+.s3-slot>.lab b{font:700 22px/1.1 var(--num)}
+.s3-slot>.lab small{color:var(--hudmut);font-size:11px}
+.s3-slot.g>.lab b{color:var(--accb)} .s3-slot.t>.lab b{color:#6fd3a4} .s3-slot.r>.lab b{color:#ff8b8b}
+.s3-picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:8px}
+.s3-p{display:grid;gap:5px;padding:10px 12px;border:1px solid var(--line);border-radius:5px;background:var(--panel2)}
+.s3-p .hd{display:flex;align-items:center;gap:6px;font-weight:650}
+.s3-p .hd .pr{margin-left:auto;font:700 13px var(--num);color:var(--acc)}
+.s3-p p{margin:0;font-size:12.5px;line-height:1.65}
+.s3-p p.risk{color:var(--mut)}
+.s3-p p.risk::before{content:"风险：";color:var(--loss);font-weight:600}
+.s3-meta{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;font-size:13px;color:var(--mut)}
+.s3-meta b{font:700 22px var(--num);color:var(--fg)}
+.s3-path{display:grid;gap:8px}
+.s3-path h4{margin:0;font-size:14.5px}
+.s3-path p{margin:0;font-size:13.5px;line-height:1.75}
+.s3-path img{width:100%;height:auto;border-radius:5px;border:1px solid var(--hudl);background:var(--hud)}
+.s3-path figcaption{font-size:11.5px;color:var(--mut)}
+.s3-tbl td.pk{white-space:nowrap}
+.s3-tag{display:inline-block;padding:0 6px;border-radius:3px;font:700 10.5px/1.7 var(--num);letter-spacing:.04em;margin-left:6px;vertical-align:middle}
+.s3-tag.g{background:color-mix(in srgb,var(--accb) 22%,transparent);color:var(--acc)}
+.s3-tag.t{background:color-mix(in srgb,var(--win) 18%,transparent);color:var(--win)}
+.s3-tag.r{background:color-mix(in srgb,var(--loss) 16%,transparent);color:var(--loss)}
+.s3-ev{margin:0;padding-left:16px;font-size:12px;line-height:1.6;color:var(--mut)}
+.s3-ev li b{color:var(--fg);font-weight:600}
+.s3-probs{display:flex;flex-wrap:wrap;gap:4px}
+.s3-probs span{font:600 11.5px var(--num);padding:1px 7px;border-radius:3px;background:var(--panel2);border:1px solid var(--line2)}
+@container (max-width:640px){.s3-slot{grid-template-columns:minmax(0,1fr)}.s3-slot>.lab{grid-template-columns:auto auto;justify-content:start;gap:8px;text-align:left;align-items:baseline}}
 </style>
 </head>
 <body>
@@ -598,7 +660,7 @@ box-shadow:inset 0 0 0 4px rgb(255 232 196 / .35),inset 0 0 0 10px rgb(92 49 18 
 <aside class="sg-side" aria-label="赛事库">
 <div class="sg-brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/><circle cx="12" cy="12" r=".8" fill="currentColor"/></svg><span><b>Major 竞猜分析</b><small>CS2 Pick'Em</small></span><button type="button" class="sg-mini" aria-label="收起侧栏" title="收起侧栏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button></div>
 <div class="sg-libh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h4v16H4zM10 4h4v16h-4z"/><path d="M16 5.2l3.4-.9 3 15.4-3.4.9z"/></svg>赛事库<small>EVENT LIBRARY</small></div>
-<div class="sg-grp" data-grp="info">
+<div class="sg-grp" data-grp="info" data-views="info">
 <button type="button" class="sg-li gh" data-view="info" data-target="in-top" aria-pressed="false" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg><span>赛事信息<small>HLTV 排名 · 地图胜率 · 选手</small></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
 <div class="sg-subs">
 <a class="sg-nav" href="#in-top" data-view="info" data-target="in-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 21h8M9.5 17h5"/></svg>赛事概况</a>
@@ -609,24 +671,36 @@ box-shadow:inset 0 0 0 4px rgb(255 232 196 / .35),inset 0 0 0 10px rgb(92 49 18 
 <a class="sg-nav" href="#in-players" data-view="info" data-target="in-players"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>选手数据</a>
 </div></div>
 <div class="sg-year">2026</div>
-<div class="sg-grp is-open" data-grp="sg">
-<button type="button" class="sg-li gh ev is-on" data-view="sg" data-target="sg-overview" aria-pressed="true" aria-expanded="true"><img src="img/2026-singapore/event_singapore2026.webp" alt="" width="28" height="28"><span><b><span class="lf">PGL Major Singapore 2026</span><span class="ls">新加坡</span></b><small>11.24 – 12.13 · <span class="live">进行中</span></small></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+<div class="sg-grp is-open" data-grp="sg" data-views="sg s2 s3">
+<button type="button" class="sg-li gh ev is-on" data-view="s3" data-target="s3-picks" aria-pressed="true" aria-expanded="true"><img src="img/2026-singapore/event_singapore2026.webp" alt="" width="28" height="28"><span><b><span class="lf">PGL Major Singapore 2026</span><span class="ls">新加坡</span></b><small>11.24 – 12.13 · <span class="live">进行中</span></small></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
 <div class="sg-subs">
+<span class="sg-stl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4h11l-2 4 2 4H5"/></svg><span>Stage3<span class="lf"> 竞猜</span></span></span>
+<a class="sg-nav" href="#s3-picks" data-view="s3" data-target="s3-picks"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7.5 12.5l3 3 6-7"/></svg>我的作业</a>
+<a class="sg-nav" href="#s3-r1" data-view="s3" data-target="s3-r1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5l4 14 4-14M20 6.5A3.5 3.5 0 0 0 16.5 5h-.5a3 3 0 0 0 0 6h1a3 3 0 0 1 0 6h-.5A3.5 3.5 0 0 1 13 15.5"/></svg>第一轮 8 场</a>
+<a class="sg-nav" href="#s3-paths" data-view="s3" data-target="s3-paths"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="12" r="2"/><path d="M6 8v8M8 6h4a4 4 0 0 1 4 4v0M8 18h4a4 4 0 0 0 4-4"/></svg>逐轮推演</a>
+<a class="sg-nav" href="#s3-model" data-view="s3" data-target="s3-model"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V11M12 20V5M19 20v-7"/></svg>概率表</a>
+<a class="sg-nav" href="#s3-teams" data-view="s3" data-target="s3-teams"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/></svg>战队背景</a>
+<span class="sg-stl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4h11l-2 4 2 4H5"/></svg><span>Stage2<span class="lf"> 总结</span></span></span>
+<a class="sg-nav" href="#s2-overview" data-view="s2" data-target="s2-overview"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/><circle cx="12" cy="12" r=".8" fill="currentColor"/></svg>总览</a>
+<a class="sg-nav" href="#s2-pickem" data-view="s2" data-target="s2-pickem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7.5 12.5l3 3 6-7"/></svg>我的竞猜</a>
+<a class="sg-nav" href="#s2-rounds" data-view="s2" data-target="s2-rounds"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="11" rx="1.5"/><path d="M7 8V5h4v3M6.5 12h5M6.5 15.5h5"/><rect x="14" y="11" width="4" height="5"/></svg>逐轮复盘</a>
+<a class="sg-nav" href="#s2-maps" data-view="s2" data-target="s2-maps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6.4-6.4"/><circle cx="15.5" cy="15" r=".9" fill="currentColor"/></svg>地图胜率</a>
+<a class="sg-nav" href="#s2-teams" data-view="s2" data-target="s2-teams"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/></svg>战队速评</a>
+<a class="sg-nav" href="#s2-lessons" data-view="s2" data-target="s2-lessons"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg>总结经验</a>
 <span class="sg-stl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4h11l-2 4 2 4H5"/></svg><span>Stage1<span class="lf"> 总结</span></span></span>
 <a class="sg-nav" href="#sg-overview" data-view="sg" data-target="sg-overview"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/><circle cx="12" cy="12" r=".8" fill="currentColor"/></svg>总览</a>
 <a class="sg-nav" href="#sg-pickem" data-view="sg" data-target="sg-pickem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7.5 12.5l3 3 6-7"/></svg>我的竞猜</a>
-<a class="sg-nav" href="#sg-rounds" data-view="sg" data-target="sg-rounds"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="11" rx="1.5"/><path d="M7 8V5h4v3M6.5 12h5M6.5 15.5h5"/><rect x="14" y="11" width="4" height="5"/></svg>逐轮形势</a>
+<a class="sg-nav" href="#sg-rounds" data-view="sg" data-target="sg-rounds"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="11" rx="1.5"/><path d="M7 8V5h4v3M6.5 12h5M6.5 15.5h5"/><rect x="14" y="11" width="4" height="5"/></svg>逐轮复盘</a>
 <a class="sg-nav" href="#sg-maps" data-view="sg" data-target="sg-maps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6.4-6.4"/><circle cx="15.5" cy="15" r=".9" fill="currentColor"/></svg>地图胜率</a>
 <a class="sg-nav" href="#sg-teams" data-view="sg" data-target="sg-teams"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/></svg>战队速评</a>
 <a class="sg-nav" href="#sg-lessons" data-view="sg" data-target="sg-lessons"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg>总结经验</a>
-<span class="sg-li st off"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4h11l-2 4 2 4H5"/></svg><span>Stage2<span class="lf"> 总结</span><small>第二阶段结束后</small></span></span>
 </div></div>
 <div class="sg-next">下一届 Major 开赛后在这里新增一项，数据和总结单独存放。</div>
 <div class="sg-acts"><button type="button" data-act="open">全部展开</button><button type="button" data-act="fold">全部折叠</button><button type="button" data-act="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>回到顶部</button></div>
 <button type="button" class="sg-railbtn" aria-expanded="false" aria-label="展开或收起赛事库"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h4v16H4zM10 4h4v16h-4z"/><path d="M16 5.2l3.4-.9 3 15.4-3.4.9z"/></svg><span class="o">展开</span><span class="c">收起赛事库</span></button>
 </aside>
 <main class="sg-main">
-<div class="sg-view" id="sg-v-sg">
+<div class="sg-view is-off" id="sg-v-sg">
 <section class="sg-sec" id="sg-overview">
 <header class="sg-hero"><img class="bgimg" src="img/2026-singapore/map_dust2.webp" alt=""><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
 <div class="sg-hero-row"><img src="img/2026-singapore/event_singapore2026.webp" alt="PGL Major Singapore 2026 徽标" width="62" height="62"><div><p class="sg-eyebrow">PGL Major Singapore 2026 · Stage 1 · 11.24 – 11.27</p><h1>新加坡 Major Stage1 总结</h1></div></div>
@@ -653,9 +727,10 @@ box-shadow:inset 0 0 0 4px rgb(255 232 196 / .35),inset 0 0 0 10px rgb(92 49 18 
 <p class="sg-pnote">计分：3-0 槽位必须 3-0；晋级槽位必须 3-1 或 3-2（3-0 不算）；0-3 槽位必须 0-3。#数字是 HLTV 世界排名。赛前三个月地图胜率前四的战队（FlyQuest、100 Thieves、Imperial、Lynn Vision）全部晋级，竞猜里只选了其中的 100 Thieves（放在 3-0，实际 3-2）。</p></div>
 </section>
 <section class="sg-sec" id="sg-rounds">
-<div class="sg-hh"><span class="k">Round by round</span><h2>逐轮形势</h2><p>和 majors.im 一样按轮看：每一列是一轮，按战绩分组，每张小卡是一场比赛，左边绿线是获胜方；从第 3 轮起，这一轮拿到 3 胜的战队进绿色“本轮晋级”框，3 负的进红色“本轮淘汰”框。#数字是 HLTV 世界排名。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+<div class="sg-hh"><span class="k">Round by round</span><h2>逐轮复盘</h2><p>和 majors.im 一样按轮看：每一列是一轮，按战绩分组，每张小卡是一场比赛，左边绿线是获胜方；从第 3 轮起，这一轮拿到 3 胜的战队进绿色“本轮晋级”框，3 负的进红色“本轮淘汰”框。#数字是 HLTV 世界排名。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
 <div class="sg-card"><div class="sw dash-skeleton" data-draw="swiss" data-source="sg_matches sg_teams" style="min-height:360px"></div>
 <div class="sw-legend"><span><i style="background:var(--win)"></i>获胜方</span><span><i style="background:var(--accb)"></i>爆冷：HLTV 排名靠后的战队获胜</span><span>BO1 显示回合比分，BO3 显示地图比分</span></div></div>
+<div class="sg-card"><h3 style="margin:0 0 10px;font-size:16px">每一轮发生了什么</h3><div class="rd-list dash-skeleton" data-draw="rounds" data-source="sg_rounds" data-stage="1" style="min-height:200px"></div></div>
 <div class="sg-card"><h3 style="margin:0 0 4px;font-size:16px">每场比分和地图</h3><p class="sg-sub">每场的地图和回合比分；#数字是 HLTV 世界排名，橙色标签是爆冷。窄屏可以左右滑动。</p>
 <div class="sg-scroll"><div class="dash-skeleton" data-draw="bracket" data-source="sg_matches" style="min-height:300px"></div></div></div>
 </section>
@@ -665,9 +740,9 @@ box-shadow:inset 0 0 0 4px rgb(255 232 196 / .35),inset 0 0 0 10px rgb(92 49 18 
 <div class="sg-legend"><span><i class="sg-sw" style="background:color-mix(in srgb,var(--win) 55%,transparent)"></i>这张图全胜</span><span><i class="sg-sw" style="background:color-mix(in srgb,var(--mut) 14%,transparent)"></i>有胜有负</span><span><i class="sg-sw" style="background:color-mix(in srgb,var(--loss) 50%,transparent)"></i>这张图全败</span><span>— 没打过</span></div></div>
 </section>
 <section class="sg-sec" id="sg-teams">
-<div class="sg-hh"><span class="k">Team reports</span><h2>战队速评</h2><p>第一阶段 16 支战队：HLTV 排名、赛前三个月地图战绩、这届 Major 的表现，再加一句话速评。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+<div class="sg-hh"><span class="k">Team reports</span><h2>战队速评</h2><p>第一阶段 16 支战队：HLTV 排名、赛前三个月地图战绩、这一阶段的表现和速评；下半部分是战队背景（阵容和角色、打法、赛前近况）和每名选手第一阶段的 Rating。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
 <div class="sg-tools" role="group" aria-label="筛选战队"><button type="button" id="sg-f-all" class="sg-fbtn" data-filter="all" aria-pressed="true">全部</button><button type="button" id="sg-f-adv" class="sg-fbtn" data-filter="adv" aria-pressed="false">晋级</button><button type="button" id="sg-f-out" class="sg-fbtn" data-filter="out" aria-pressed="false">淘汰</button></div>
-<div class="sg-teams dash-skeleton" data-draw="cards" data-source="sg_teams sg_matches"></div>
+<div class="sg-teams dash-skeleton" data-draw="cards" data-source="sg_teams sg_matches" data-stage="1"></div>
 </section>
 <section class="sg-sec" id="sg-lessons">
 <div class="sg-hh"><span class="k">Lessons</span><h2>总结经验</h2><p>这一阶段最值得带到下一次预测里的思路。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
@@ -682,6 +757,96 @@ box-shadow:inset 0 0 0 4px rgb(255 232 196 / .35),inset 0 0 0 10px rgb(92 49 18 
 <details class="sg-card sg-foot"><summary>数据来源</summary>
 <p>比赛、逐图比分、选手数据和选手照片来自 bo3.gg（选手数据只用新加坡 Major 的比赛）；地图胜率和赛前战绩用 bo3.gg 上近三个月的全部正式比赛。HLTV 世界排名是 2026 年 11 月 23 日（第一阶段开赛前一天）的版本：HLTV 官网拒绝了这个网络环境的访问，排名是通过搜索读取 HLTV 排名页面和 egamersworld 的 HLTV 排名镜像核对得到的。Valve 排名和战队队标取自 majors.im，地图缩略图是 CS2 游戏内截图，来自公开图库 ghostcap-gaming/cs2-map-images。</p>
 <ul><li><a href="https://majors.im/2026/singapore" target="_blank" rel="noopener">majors.im · PGL Major Singapore 2026</a></li><li><a href="https://bo3.gg/tournaments/pgl-major-singapore-2026-stage-1" target="_blank" rel="noopener">bo3.gg · Stage 1</a></li><li><a href="https://www.hltv.org/ranking/teams/2026/november/23" target="_blank" rel="noopener">HLTV · 世界排名 2026-11-23</a></li><li><a href="https://github.com/ghostcap-gaming/cs2-map-images" target="_blank" rel="noopener">ghostcap-gaming/cs2-map-images</a></li></ul>
+</details>
+</div>
+<div class="sg-view" id="sg-v-s3">
+<section class="sg-sec" id="s3-picks">
+<header class="sg-hero"><img class="bgimg" src="img/2026-singapore/map_inferno.webp" alt=""><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+<div class="sg-hero-row"><img src="img/2026-singapore/event_singapore2026.webp" alt="PGL Major Singapore 2026 徽标" width="62" height="62"><div><p class="sg-eyebrow">PGL Major Singapore 2026 · Stage 3 · 12.02 – 12.06 · 全部 BO3</p><h1>新加坡 Major Stage3 竞猜作业</h1></div></div>
+<p class="sg-lede">第一场 12 月 2 日 12:00（新加坡时间）开打，竞猜随之锁定。10 个选择来自 15 万次模拟：战队强度 = 近 120 天 bo3.gg 地图战绩（B、C 级比赛降权）65% + HLTV 积分 35%，第一轮再向赛前赔率靠拢一半；配对规则和 majors.im 一致。至少猜对 5 个的概率约 <b class="dash-skeleton" data-draw="kv" data-source="sg_s3_pick_meta" data-field="p5_pct" data-row="0" data-fmt="pct">—</b>，平均猜对 <b class="dash-skeleton" data-draw="kv" data-source="sg_s3_pick_meta" data-field="expected_correct" data-row="0" data-fmt="dec2">—</b> 个。</p>
+<div class="sg-tags"><span class="sg-tag a">16 支战队</span><span class="sg-tag">8 支直邀 + 第二阶段晋级 8 支</span><span class="sg-tag">全部 BO3</span><span class="sg-tag">HLTV 排名 11 月 23 日</span></div>
+</header>
+<div class="sg-card"><div class="s3-pk dash-skeleton" data-draw="s3picks" data-source="sg_s3_picks" style="min-height:420px"></div>
+<p class="sg-pnote">可以互换、把握几乎一样的备选：<span class="dash-skeleton" data-draw="kv" data-source="sg_s3_pick_meta" data-field="alternatives" data-row="0" data-fmt="text">—</span>。百分比是模型里这支战队打出这个战绩的概率。</p></div>
+</section>
+<section class="sg-sec" id="s3-r1">
+<div class="sg-hh"><span class="k">Round 1</span><h2>第一轮 8 场</h2><p>按开赛时间排列（新加坡时间）。绿色条是模型给的胜率（已向赛前赔率靠拢一半），下面是赛前赔率去掉抽水后的胜率；“可能的三张图”是按双方近三个月各图战绩推的选图，仅供参考。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+<div class="s3-grid dash-skeleton" data-draw="s3r1" data-source="sg_s3_r1" style="min-height:300px"></div>
+</section>
+<section class="sg-sec" id="s3-paths">
+<div class="sg-hh"><span class="k">Swiss paths</span><h2>逐轮推演</h2><p>第一轮之后的配对由各队战绩、Buchholz 分和开赛时的排位（直邀按 Valve 排名，晋级队按第二阶段战绩）决定。下面用 majors.im 把关键的第一轮结果设一遍，截图里第二列就是对应的第二轮对阵（majors.im 默认 Valve 排名高的一方赢，第三列以后只是示意）。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+<div class="s3-grid dash-skeleton" data-draw="s3paths" data-source="sg_s3_paths" style="min-height:300px"></div>
+</section>
+<section class="sg-sec" id="s3-model">
+<div class="sg-hh"><span class="k">Probabilities</span><h2>概率表</h2><p>15 万次模拟里每支战队打出各个战绩的概率；“晋级”= 3-1 或 3-2（竞猜晋级槽位的口径），“进淘汰赛”= 3-0、3-1、3-2 合计。标签是我的竞猜。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+<div class="sg-card"><div class="sg-tblw dash-skeleton" data-draw="s3model" data-source="sg_s3_model sg_s3_picks" style="min-height:420px"></div></div>
+</section>
+<section class="sg-sec" id="s3-teams">
+<div class="sg-hh"><span class="k">Team profiles</span><h2>战队背景</h2><p>第三阶段 16 支战队：阵容和角色、打法、近况（8 月中以来的赛事和每场比分）、10 月以来 S/A 级比赛的选手 Rating，以及模型给的概率。按 Valve 排名排列（直邀在前，第二阶段晋级的 8 支在后）。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+<div class="s3-grid dash-skeleton" data-draw="s3teams" data-source="sg_s3_teams sg_profiles" style="min-height:400px"></div>
+</section>
+<details class="sg-card sg-foot"><summary>数据来源和方法</summary>
+<p>对阵和排位来自 majors.im；赛程、赛前赔率（thunderpick，12 月 2 日 07:10 读取）和全部比赛、选手数据来自 bo3.gg。模型代码在仓库 <code>cs2-majors/tools/swiss_model.py</code>、<code>pickem_opt.py</code>：地图战绩用 Bradley-Terry 模型拟合，近 45 天的比赛权重减半衰减；BO3 按 A 禁、B 禁、A 选、B 选、A 禁、B 禁、决胜图模拟选图；瑞士轮按战绩分组、Buchholz 分和开赛排位配对，最高对最低、避开重复对阵。改变权重（地图战绩 35%–80%、赔率靠拢 0–100%）重跑，Vitality 3-0、Astralis 0-3、MOUZ/FUT/Aurora/BB Team 晋级都不变，其余三处在备选之间摇摆。战队背景经网页搜索核对；HLTV 官网拒绝这个网络环境，排名用 11 月 23 日版本。</p>
+<ul><li><a href="https://majors.im/2026/singapore" target="_blank" rel="noopener">majors.im · PGL Major Singapore 2026</a></li><li><a href="https://bo3.gg/tournaments/pgl-major-singapore-2026" target="_blank" rel="noopener">bo3.gg · Stage 3</a></li></ul>
+</details>
+</div>
+<div class="sg-view is-off" id="sg-v-s2">
+<section class="sg-sec" id="s2-overview">
+<header class="sg-hero"><img class="bgimg" src="img/2026-singapore/map_ancient.webp" alt=""><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+<div class="sg-hero-row"><img src="img/2026-singapore/event_singapore2026.webp" alt="PGL Major Singapore 2026 徽标" width="62" height="62"><div><p class="sg-eyebrow">PGL Major Singapore 2026 · Stage 2 · 11.28 – 12.01</p><h1>新加坡 Major Stage2 总结</h1></div></div>
+<p class="sg-lede">第二阶段 8 支直邀战队碰上第一阶段晋级的 8 支，直邀一方在两者的交手里赢了 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi2" data-field="inv_w" data-row="0" data-fmt="int">—</b> / <b class="dash-skeleton" data-draw="kv" data-source="c_kpi2" data-field="inv_n" data-row="0" data-fmt="int">—</b> 场，8 支里 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi2" data-field="inv_adv" data-row="0" data-fmt="int">—</b> 支晋级。FUT、G2 打出 3-0。第一阶段好用的“赛前地图胜率”这次失灵：BO1 里赛前这张图战绩更好的战队只赢了 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi2" data-field="bo1_form_pct" data-row="0" data-fmt="pct">—</b> 的地图，HLTV 排名高的赢了 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi2" data-field="bo1_rank_pct" data-row="0" data-fmt="pct">—</b>；靠 B、C 级赛事堆出高胜率的 FlyQuest、Imperial、Lynn Vision 全部出局。</p>
+<div class="sg-tags"><span class="sg-tag a">16 支战队</span><span class="sg-tag">瑞士轮 · 3 胜晋级</span><span class="sg-tag">BO1 / BO3</span><span class="sg-tag">HLTV 排名 11 月 23 日</span></div>
+</header>
+<div class="sg-card"><div class="sg-tools" style="justify-content:space-between;margin-bottom:10px"><h3 style="margin:0;font-size:16px">最终战绩</h3><span class="sg-kpi-s">#数字是 HLTV 世界排名（11 月 23 日）；同一战绩里按排名排列</span></div>
+<div class="sg-stand dash-skeleton" data-draw="standings" data-source="sg_s2_teams" style="min-height:280px"></div></div>
+<div class="sg-kpis">
+<div class="sg-card sg-kpi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/><circle cx="12" cy="12" r=".8" fill="currentColor"/></svg><div class="sg-kpi-l">爆冷：HLTV 排名靠后的战队获胜</div><div class="sg-kpi-v"><b class="dash-skeleton" data-draw="kv" data-source="c_kpi2" data-field="upset_n" data-row="0" data-fmt="int">—</b><small>/ <b class="dash-skeleton" data-draw="kv" data-source="c_kpi2" data-field="matches_n" data-row="0" data-fmt="int">—</b> 场</small></div><div class="sg-kpi-s">占 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi2" data-field="upset_pct" data-row="0" data-fmt="pct">—</b>；第一阶段是 16/33</div></div>
+<div class="sg-card sg-kpi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/></svg><div class="sg-kpi-l">直邀战队对第一阶段晋级队</div><div class="sg-kpi-v"><b class="dash-skeleton" data-draw="kv" data-source="c_kpi2" data-field="inv_w" data-row="0" data-fmt="int">—</b><small>/ <b class="dash-skeleton" data-draw="kv" data-source="c_kpi2" data-field="inv_n" data-row="0" data-fmt="int">—</b> 场</small></div><div class="sg-kpi-s">直邀 8 支里 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi2" data-field="inv_adv" data-row="0" data-fmt="int">—</b> 支晋级，第一阶段上来的只有 2 支</div></div>
+<div class="sg-card sg-kpi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6.4-6.4"/><circle cx="15.5" cy="15" r=".9" fill="currentColor"/></svg><div class="sg-kpi-l">BO1：HLTV 排名高的一方获胜</div><div class="sg-kpi-v"><b class="dash-skeleton" data-draw="kv" data-source="c_kpi2" data-field="bo1_rank_pct" data-row="0" data-fmt="pct">—</b><small></small></div><div class="sg-kpi-s"><b class="dash-skeleton" data-draw="kv" data-source="c_kpi2" data-field="bo1_rank_w" data-row="0" data-fmt="int">—</b>/<b class="dash-skeleton" data-draw="kv" data-source="c_kpi2" data-field="bo1_n" data-row="0" data-fmt="int">—</b> 张图；赛前这张图战绩更好的只赢 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi2" data-field="bo1_form_w" data-row="0" data-fmt="int">—</b> 张</div></div>
+<div class="sg-card sg-kpi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="11" rx="1.5"/><path d="M7 8V5h4v3M6.5 12h5M6.5 15.5h5"/><rect x="14" y="11" width="4" height="5"/></svg><div class="sg-kpi-l">BO3：HLTV 排名高的一方获胜</div><div class="sg-kpi-v"><b class="dash-skeleton" data-draw="kv" data-source="c_kpi2" data-field="bo3_rank_w" data-row="0" data-fmt="int">—</b><small>/ <b class="dash-skeleton" data-draw="kv" data-source="c_kpi2" data-field="bo3_n" data-row="0" data-fmt="int">—</b> 场</small></div><div class="sg-kpi-s">赛前地图胜率更高的一方只赢 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi2" data-field="bo3_form_w" data-row="0" data-fmt="int">—</b> 场</div></div>
+</div>
+</section>
+<section class="sg-sec" id="s2-pickem">
+<div class="sg-hh"><span class="k">My Pick'Em</span><h2>我的竞猜 vs 最终结果</h2><p>第二阶段开赛前在游戏里填的 10 个竞猜（截图），和最终结果放在一起看：左边是我的竞猜，右边是最终结果，绿色是猜中，红色是猜错。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+<div class="sg-card pkx">
+<div class="pkx-hero"><div class="pkx-coin" aria-hidden="true"><span class="t">STAGE 2</span><span class="v"><b class="dash-skeleton" data-draw="kv" data-source="c_pick2" data-field="correct" data-row="0" data-fmt="text">—</b><small>/<b class="dash-skeleton" data-draw="kv" data-source="c_pick2" data-field="total" data-row="0" data-fmt="text">—</b></small></span><span class="t">PICK'EM</span></div>
+<div class="pkx-hi"><p class="pkx-title">第二阶段竞猜：猜对 <b class="dash-skeleton" data-draw="kv" data-source="c_pick2" data-field="correct" data-row="0" data-fmt="text">—</b> 个，还差 <b class="dash-skeleton" data-draw="kv" data-source="c_pick2" data-field="short" data-row="0" data-fmt="text">—</b> 个</p><div class="pkx-bar dash-skeleton" data-draw="pkbar" data-source="sg_s2_pickem" style="min-height:34px"></div>
+<p class="pkx-take">对的是 <span class="dash-skeleton" data-draw="kv" data-source="c_pick2" data-field="right_names" data-row="0" data-fmt="text">—</span>。差的那一个其实已经在手里：FUT、G2 都被我放进晋级槽位，结果两队都打成 3-0（3-0 不算晋级分）；放进 3-0 的 The MongolZ 2-3 出局、NAVI 3-2。如果 3-0 和晋级槽位互换一下，这一阶段就能对 6 个。</p></div></div>
+<div class="pkx-head" aria-hidden="true"><span></span><span>我的竞猜</span><span></span><span>最终结果</span></div>
+<div class="pkx-rows dash-skeleton" data-draw="pickem" data-source="sg_s2_pickem sg_s2_teams" style="min-height:420px"></div>
+<p class="sg-pnote">计分：3-0 槽位必须 3-0；晋级槽位必须 3-1 或 3-2（3-0 不算）；0-3 槽位必须 0-3。#数字是 HLTV 世界排名。</p>
+</div>
+</section>
+<section class="sg-sec" id="s2-rounds">
+<div class="sg-hh"><span class="k">Round by round</span><h2>逐轮复盘</h2><p>每一列是一轮，按战绩分组，每张小卡是一场比赛，左边绿线是获胜方；从第 3 轮起，拿到 3 胜的战队进绿色“本轮晋级”框，3 负的进红色“本轮淘汰”框。下面逐轮写清楚每一轮发生了什么、对下一轮的配对有什么影响。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+<div class="sg-card"><div class="sw dash-skeleton" data-draw="swiss" data-source="sg_s2_matches sg_s2_teams" style="min-height:360px"></div>
+<div class="sw-legend"><span><i style="background:var(--win)"></i>获胜方</span><span><i style="background:var(--accb)"></i>爆冷：HLTV 排名靠后的战队获胜</span><span>BO1 显示回合比分，BO3 显示地图比分</span></div></div>
+<div class="sg-card"><h3 style="margin:0 0 10px;font-size:16px">每一轮发生了什么</h3><div class="rd-list dash-skeleton" data-draw="rounds" data-source="sg_rounds" data-stage="2" style="min-height:200px"></div></div>
+<div class="sg-card"><h3 style="margin:0 0 4px;font-size:16px">每场比分、地图和本场最佳</h3><p class="sg-sub">每场的地图和回合比分；“最佳”是胜方 Rating 最高的选手。#数字是 HLTV 世界排名，橙色标签是爆冷。窄屏可以左右滑动。</p>
+<div class="sg-scroll"><div class="dash-skeleton" data-draw="bracket" data-source="sg_s2_matches" style="min-height:300px"></div></div></div>
+</section>
+<section class="sg-sec" id="s2-maps">
+<div class="sg-hh"><span class="k">Map results</span><h2>地图胜率（第二阶段）</h2><p>只算第二阶段的 53 张图：每支战队在每张图上的胜-负。Inferno、Ancient 各打了 11 张，Cache 10 张，Nuke 只有 3 张。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+<div class="sg-card"><div class="sg-tblw dash-skeleton" data-draw="s1maps" data-source="sg_s2_stage_maps" style="min-height:420px"></div>
+<div class="sg-legend"><span><i class="sg-sw" style="background:color-mix(in srgb,var(--win) 55%,transparent)"></i>这张图全胜</span><span><i class="sg-sw" style="background:color-mix(in srgb,var(--mut) 14%,transparent)"></i>有胜有负</span><span><i class="sg-sw" style="background:color-mix(in srgb,var(--loss) 50%,transparent)"></i>这张图全败</span></div></div>
+</section>
+<section class="sg-sec" id="s2-teams">
+<div class="sg-hh"><span class="k">Team reports</span><h2>战队速评</h2><p>第二阶段 16 支战队：这一阶段的路径、地图和速评；下半部分是战队背景（阵容和角色、打法、赛前近况）和每名选手第二阶段的 Rating。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+<div class="sg-teams dash-skeleton" data-draw="cards" data-source="sg_s2_teams sg_s2_matches" data-stage="2"></div>
+</section>
+<section class="sg-sec" id="s2-lessons">
+<div class="sg-hh"><span class="k">Lessons</span><h2>总结经验</h2><p>第二阶段最值得带到第三阶段和以后的思路。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+<div class="sg-lessons">
+<article class="sg-card sg-lesson"><h3><i>01</i>对手强度决定“近况”能不能信</h3><p>第一阶段 BO1 里赛前这张图战绩更好的战队赢了 75% 的地图；第二阶段只有 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi2" data-field="bo1_form_w" data-row="0" data-fmt="int">—</b>/<b class="dash-skeleton" data-draw="kv" data-source="c_kpi2" data-field="bo1_n" data-row="0" data-fmt="int">—</b>，HLTV 排名高的一方反而赢了 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi2" data-field="bo1_rank_w" data-row="0" data-fmt="int">—</b> 张。赛前三个月胜率最高的 FlyQuest（<b class="dash-skeleton" data-draw="kv" data-source="sg_s2_teams" data-field="pre_pct" data-where="team=FlyQuest" data-fmt="pct">—</b>）、Imperial（<b class="dash-skeleton" data-draw="kv" data-source="sg_s2_teams" data-field="pre_pct" data-where="team=Imperial" data-fmt="pct">—</b>）、Lynn Vision（<b class="dash-skeleton" data-draw="kv" data-source="sg_s2_teams" data-field="pre_pct" data-where="team=Lynn Vision" data-fmt="pct">—</b>）全部出局：FlyQuest、Imperial 在那三个月一张 S/A 级赛事的地图都没打过，Lynn Vision 只有 6 张。</p><p class="next">赛前地图胜率只算 S/A 级比赛，或者按对手排名加权；对手越强的阶段越要看排名和大赛战绩。第三阶段的模型已经这样做（B、C 级比赛降权，另加 HLTV 积分）。</p></article>
+<article class="sg-card sg-lesson"><h3><i>02</i>直邀战队的底子</h3><p>直邀战队对第一阶段晋级队 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi2" data-field="inv_w" data-row="0" data-fmt="int">—</b>-4，8 支直邀里 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi2" data-field="inv_adv" data-row="0" data-fmt="int">—</b> 支晋级；第一阶段晋级的 8 支只有 NIP、100 Thieves 走出来，两支都是 HLTV 前 35、在第一阶段就靠 BO3 证明过自己。</p><p class="next">下一个阶段先假设直邀方占优，再找例外：赛前打败过顶级战队、第一阶段 BO3 也能赢的晋级队。</p></article>
+<article class="sg-card sg-lesson"><h3><i>03</i>3-0 槽位：路径之外还要看“赢过谁”</h3><p>FUT、G2 第一轮都碰第一阶段上来的弱队（FlyQuest、Liquid），第二轮也是晋级队（100 Thieves、NIP），四张图全胜。FUT 下半年赢过 MOUZ、FURIA、Vitality，3-0 是能看出来的；我却把 3-0 给了 10 月才重组、新人 nin9 只有 0.74 的 The MongolZ，和强图 Ancient 本届 1-2 的 NAVI。</p><p class="next">3-0 选“前两轮碰弱队 + 近两个月赢过顶级战队”的直邀队；阵容刚变动的战队放晋级槽位。</p></article>
+<article class="sg-card sg-lesson"><h3><i>04</i>BO3 决胜图和加时</h3><p>第二阶段 53 张图里 6 张打进加时（Liquid 19-17 Eternal Fire、NAVI 19-17 The MongolZ 都是双加时）。2-2 组三场 BO3 都看第三张图：100 Thieves 的 Ancient 13-1、NAVI 的 Inferno 13-9、Nemiga 的 Ancient 16-14，赢家都是决胜图上有把握的一方。</p><p class="next">晋级/淘汰战看双方禁完图后剩下的决胜图谁更强；图池只有两张强图的战队在 BO3 里吃亏。</p></article>
+<article class="sg-card sg-lesson"><h3><i>05</i>0-3 先看第一轮对手</h3><p>0-3 选对了 Lynn Vision（战绩靠 C 级赛事堆出来），选错了 Astralis：Astralis 第一轮碰的是第一阶段 3-2 上来的 Imperial，赢下 BO1 后一路 3-1。</p><p class="next">0-3 的候选必须第一轮就碰强队、第二轮在 0-1 组还要碰到不弱的对手；第一轮对手弱的队不放 0-3。第三阶段的 0-3（Legacy 对 NAVI、Astralis 对 Spirit）就是按这个选的。</p></article>
+</div>
+</section>
+<details class="sg-card sg-foot"><summary>数据来源</summary>
+<p>比赛、逐图比分、选手数据来自 bo3.gg（选手数据只用新加坡 Major 的比赛，Rating 按 HLTV 经典 Rating 1.0 公式用 bo3.gg 逐图数据算，不是官方 Rating 3.0）；赛前战绩用 bo3.gg 上 Major 开赛前三个月的全部正式比赛，S/A 级赛事的划分也来自 bo3.gg。战队背景（指挥、转会、赛事冠军）经网页搜索核对；指挥只写公开报道能确认的，狙击手按队内爆头率最低的选手推断。HLTV 世界排名是 11 月 23 日版本。</p>
+<ul><li><a href="https://majors.im/2026/singapore" target="_blank" rel="noopener">majors.im · PGL Major Singapore 2026</a></li><li><a href="https://bo3.gg/tournaments/pgl-major-singapore-2026-stage-2" target="_blank" rel="noopener">bo3.gg · Stage 2</a></li></ul>
 </details>
 </div>
 <div class="sg-view is-off" id="sg-v-info">
@@ -708,12 +873,12 @@ box-shadow:inset 0 0 0 4px rgb(255 232 196 / .35),inset 0 0 0 10px rgb(92 49 18 
 <p class="sg-hsub">第 21 – 30 名 · 荣誉提名</p><div class="sg-top dash-skeleton" data-draw="top" data-source="info_top" data-part="hm" style="min-height:120px"></div></div>
 </section>
 <section class="sg-sec" id="in-maps">
-<div class="sg-hh"><span class="k">Map pool</span><h2>地图胜率（近三个月）</h2><p>8 月 31 日到 11 月 29 日的全部正式比赛，本届 Major 32 支战队；点表头可以按某张图的胜率排序。数据来自 bo3.gg。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+<div class="sg-hh"><span class="k">Map pool</span><h2>地图胜率（近三个月）</h2><p>9 月 2 日到 12 月 1 日的全部正式比赛（含这届 Major 前两个阶段），本届 Major 32 支战队；点表头可以按某张图的胜率排序。数据来自 bo3.gg。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
 <div class="sg-card"><div class="sg-tblw dash-skeleton" data-draw="mapheat" data-source="sg_team_maps" style="min-height:420px"></div>
 <div class="sg-legend"><span><i class="sg-sw" style="background:color-mix(in srgb,var(--win) 55%,transparent)"></i>65% 以上</span><span><i class="sg-sw" style="background:color-mix(in srgb,var(--win) 24%,transparent)"></i>55% 到 65%</span><span><i class="sg-sw" style="background:color-mix(in srgb,var(--mut) 14%,transparent)"></i>45% 到 55%</span><span><i class="sg-sw" style="background:color-mix(in srgb,var(--loss) 22%,transparent)"></i>35% 到 45%</span><span><i class="sg-sw" style="background:color-mix(in srgb,var(--loss) 50%,transparent)"></i>35% 以下</span><span>灰字：少于 3 张图，参考价值低</span></div></div>
 </section>
 <section class="sg-sec" id="in-players">
-<div class="sg-hh"><span class="k">Scoreboard</span><h2>选手数据</h2><p>新加坡 Major 全部 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="players_n" data-row="0" data-fmt="int">—</b> 名出场选手（截至第二阶段第 2 轮），只用这届 Major 的数据，按 Rating 从高到低；点表头可以换排序。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+<div class="sg-hh"><span class="k">Scoreboard</span><h2>选手数据</h2><p>新加坡 Major 全部 <b class="dash-skeleton" data-draw="kv" data-source="c_kpi" data-field="players_n" data-row="0" data-fmt="int">—</b> 名出场选手（截至第二阶段结束），只用这届 Major 的数据，按 Rating 从高到低；点表头可以换排序。</p><button type="button" class="sg-fold" aria-expanded="true" aria-label="折叠或展开这一部分"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
 <div class="sg-card">
 <div class="sg-ptools"><label>战队<select id="sg-p-team" class="sg-sel"><option value="all">全部战队</option><option value="100 Thieves">100 Thieves</option><option value="9z">9z</option><option value="Astralis">Astralis</option><option value="Chinggis Warriors">Chinggis Warriors</option><option value="DENDELE">DENDELE</option><option value="Eternal Fire">Eternal Fire</option><option value="FaZe">FaZe</option><option value="FlyQuest">FlyQuest</option><option value="FUT">FUT</option><option value="G2">G2</option><option value="GOSH">GOSH</option><option value="HEROIC">HEROIC</option><option value="Imperial">Imperial</option><option value="Liquid">Liquid</option><option value="Lynn Vision">Lynn Vision</option><option value="M80">M80</option><option value="MIBR">MIBR</option><option value="NAVI">NAVI</option><option value="Nemiga">Nemiga</option><option value="NIP">NIP</option><option value="PVISION">PVISION</option><option value="The MongolZ">The MongolZ</option><option value="The One">The One</option><option value="Wildcard">Wildcard</option></select></label><label>地图数<select id="sg-p-min" class="sg-sel"><option value="0">全部选手</option><option value="3">至少 3 张图</option><option value="5">至少 5 张图</option></select></label><span class="sg-pcount dash-skeleton" data-draw="pcount" data-source="sg_players">—</span></div>
 <div class="sg-tblw"><table class="sg-tbl sg-ptbl" data-source="sg_players" data-row-key="id"><thead><tr><th class="ix"><span class="thl">#</span></th><th class="pl" data-field="player"><span class="thl">选手</span></th><th data-field="team"><span class="thl">战队</span></th><th><span class="thl">阶段</span></th><th class="n" data-field="maps" aria-sort="none"><button type="button" class="sg-sortb" data-sort="maps">地图</button></th><th class="n" data-field="rating" aria-sort="descending"><button type="button" class="sg-sortb" data-sort="rating">Rating</button></th><th class="n" data-field="kda" aria-sort="none"><button type="button" class="sg-sortb" data-sort="kda">KDA</button></th><th class="n" data-field="kd" aria-sort="none"><button type="button" class="sg-sortb" data-sort="kd">K/D</button></th><th class="n" data-field="adr" aria-sort="none"><button type="button" class="sg-sortb" data-sort="adr">ADR</button></th><th class="n" data-field="kast" aria-sort="none"><button type="button" class="sg-sortb" data-sort="kast">KAST</button></th><th class="n" data-field="hs_pct" aria-sort="none"><button type="button" class="sg-sortb" data-sort="hs_pct">爆头率</button></th><th class="n" data-field="opening_diff" aria-sort="none"><button type="button" class="sg-sortb" data-sort="opening_diff">首杀差</button></th></tr></thead><tbody class="dash-skeleton" data-draw="ptable"></tbody></table></div>
@@ -731,7 +896,9 @@ box-shadow:inset 0 0 0 4px rgb(255 232 196 / .35),inset 0 0 0 10px rgb(92 49 18 
 <script src="js/dash.js"></script>
 <script>
 window.SG = (function () {
-  const SG = {state: {pk: 'mine', filter: 'all', view: 'sg', p: {team: 'all', min: 0, sort: 'rating', dir: -1}}};
+  const SG = {state: {pk: 'mine', filter: 'all', filters: {}, view: 's3', p: {team: 'all', min: 0, sort: 'rating', dir: -1}}};
+  // data-source="a b c": the i-th dataset id, or the default
+  SG.src = (el, i, def) => (String(el.dataset.source || '').split(/\s+/).filter(Boolean)[i]) || def;
   SG.SHORT = {'Chinggis Warriors': 'Chinggis'};
   SG.TINY = {'Eternal Fire': 'EF', '100 Thieves': '100T', 'Chinggis Warriors': 'Chinggis', 'Lynn Vision': 'LVG', 'The MongolZ': 'MongolZ'};
   SG.short = (t) => SG.SHORT[t] || t;
@@ -868,6 +1035,20 @@ dash.loader('sg_team_maps', {description: '取出 singapore_2026.json 里 32 支
 dash.loader('info_hltv', {description: '取出 info.json 里 HLTV 世界排名的数组', fn: ({answer}) => answer.hltv_teams});
 dash.loader('info_top', {description: '取出 info.json 里 HLTV 年度 Top 20 和荣誉提名选手的数组', fn: ({answer}) => answer.top_players});
 dash.loader('info_teams', {description: '取出 info.json 里本届 Major 32 支战队的数组', fn: ({answer}) => answer.major_teams});
+dash.loader('sg_s2_pickem', {description: '取出 singapore_2026.json 里第二阶段 10 个竞猜和最终战绩的数组', fn: ({answer}) => answer.s2_pickem});
+dash.loader('sg_s2_teams', {description: '取出 singapore_2026.json 里第二阶段 16 支战队的数组', fn: ({answer}) => answer.s2_teams});
+dash.loader('sg_s2_matches', {description: '取出 singapore_2026.json 里第二阶段 33 场比赛的数组', fn: ({answer}) => answer.s2_matches});
+dash.loader('sg_s2_maps', {description: '取出 singapore_2026.json 里第二阶段逐图结果的数组', fn: ({answer}) => answer.s2_maps});
+dash.loader('sg_s2_stage_maps', {description: '取出 singapore_2026.json 里第二阶段 16 支战队在每张图上的胜负数组', fn: ({answer}) => answer.s2_stage_maps});
+dash.loader('sg_rounds', {description: '取出 singapore_2026.json 里各阶段逐轮复盘的数组', fn: ({answer}) => answer.rounds});
+dash.loader('sg_profiles', {description: '取出 singapore_2026.json 里 32 支战队背景的数组', fn: ({answer}) => answer.profiles});
+dash.loader('sg_stage_players', {description: '取出 singapore_2026.json 里每名选手每个阶段的数据', fn: ({answer}) => answer.stage_players});
+dash.loader('sg_s3_r1', {description: '取出 singapore_2026.json 里第三阶段第一轮 8 场的数组', fn: ({answer}) => answer.s3_r1});
+dash.loader('sg_s3_model', {description: '取出 singapore_2026.json 里第三阶段模拟概率的数组', fn: ({answer}) => answer.s3_model});
+dash.loader('sg_s3_picks', {description: '取出 singapore_2026.json 里第三阶段 10 个竞猜的数组', fn: ({answer}) => answer.s3_picks});
+dash.loader('sg_s3_pick_meta', {description: '取出 singapore_2026.json 里第三阶段竞猜的整体把握', fn: ({answer}) => answer.s3_pick_meta});
+dash.loader('sg_s3_paths', {description: '取出 singapore_2026.json 里第三阶段逐轮推演的数组', fn: ({answer}) => answer.s3_paths});
+dash.loader('sg_s3_teams', {description: '取出 singapore_2026.json 里第三阶段 16 支战队背景的数组', fn: ({answer}) => answer.s3_teams});
 
 dash.calc('c_pick', {
   inputs: ['sg_pickem'],
@@ -876,6 +1057,41 @@ dash.calc('c_pick', {
   fn: (picks) => [{correct: picks.filter((p) => p.correct === 1).length, total: picks.length,
     short: Math.max(0, 5 - picks.filter((p) => p.correct === 1).length),
     right_names: picks.filter((p) => p.correct === 1).map((p) => p.team).join('、') || '无'}]
+});
+dash.calc('c_pick2', {
+  inputs: ['sg_s2_pickem'],
+  title: '第二阶段竞猜对了几个',
+  description: '10 个竞猜里猜对的数量和猜对的战队',
+  fn: (picks) => [{correct: picks.filter((p) => p.correct === 1).length, total: picks.length,
+    short: Math.max(0, 5 - picks.filter((p) => p.correct === 1).length),
+    right_names: picks.filter((p) => p.correct === 1).map((p) => p.team).join('、') || '无'}]
+});
+dash.calc('c_kpi2', {
+  inputs: ['sg_s2_matches', 'sg_s2_teams', 'sg_s2_maps', 'sg_teams'],
+  title: 'Stage2 核心数字',
+  description: '爆冷数；BO1 地图里 HLTV 排名高的一方和赛前这张图战绩更好的一方各赢了几张；BO3 同理；直邀战队对第一阶段晋级队的战绩',
+  fn: (matches, teams, maps, s1teams) => {
+    const pct = (a, b) => Math.round(100 * a / (b || 1));
+    const T = {};
+    teams.forEach((t) => { T[t.team] = t; });
+    const fromS1 = new Set(s1teams.map((t) => t.team));
+    const inv = (t) => !fromS1.has(t);
+    const bo1 = maps.filter((m) => m.bo === 1);
+    const fav = bo1.filter((m) => m.form_fav);
+    const bo3 = matches.filter((m) => m.format === 'BO3');
+    const up = matches.filter((m) => m.upset === 1).length;
+    const mixed = matches.filter((m) => inv(m.team_a) !== inv(m.team_b));
+    const rankW1 = bo1.filter((m) => m.upset !== 1).length;
+    const favW = fav.filter((m) => m.form_fav === m.map_winner).length;
+    return [{
+      matches_n: matches.length, upset_n: up, upset_pct: pct(up, matches.length), r1_upsets: matches.filter((m) => m.round === 1 && m.upset === 1).length,
+      bo1_n: bo1.length, bo1_form_w: favW, bo1_form_pct: pct(favW, fav.length), bo1_rank_w: rankW1, bo1_rank_pct: pct(rankW1, bo1.length),
+      bo3_n: bo3.length, bo3_rank_w: bo3.filter((m) => m.upset !== 1).length,
+      bo3_form_w: bo3.filter((m) => T[m.winner].pre_pct > T[m.loser].pre_pct).length,
+      inv_n: mixed.length, inv_w: mixed.filter((m) => inv(m.winner)).length,
+      inv_adv: teams.filter((t) => inv(t.team) && t.advanced === 1).length
+    }];
+  }
 });
 dash.calc('c_kpi', {
   inputs: ['sg_matches', 'sg_teams', 'sg_maps', 'sg_players', 'sg_team_maps'],
@@ -928,9 +1144,10 @@ dash.calc('c_kpi', {
   });
 
   dash.draw('standings', (el) => {
-    if (!SG.ready(['sg_teams'])) { SG.wait(el, ['sg_teams']); return; }
+    const T = SG.src(el, 0, 'sg_teams');
+    if (!SG.ready([T])) { SG.wait(el, [T]); return; }
     el.classList.remove('dash-skeleton');
-    const teams = dash.data('sg_teams').data;
+    const teams = dash.data(T).data;
     const rows = [['3-0', '晋级', 'up'], ['3-1', '晋级', 'up'], ['3-2', '晋级', 'up'], ['2-3', '淘汰', 'down'], ['1-3', '淘汰', 'down'], ['0-3', '淘汰', 'down']];
     const out = [];
     rows.forEach((r, i) => {
@@ -940,7 +1157,7 @@ dash.calc('c_kpi', {
       lab.appendChild(SG.el('small', null, r[1]));
       const chips = SG.el('div', 'sg-chips');
       teams.filter((t) => t.record === r[0]).sort((a, b) => a.hltv_rank - b.hltv_rank).forEach((t) => {
-        const c = SG.mark(SG.el('span', 'sg-tchip'), 'sg_teams', 'record', 'team=' + t.team);
+        const c = SG.mark(SG.el('span', 'sg-tchip'), T, 'record', 'team=' + t.team);
         c.append(SG.rank(t.hltv_rank), SG.logo(t.team), SG.el('b', null, t.team));
         chips.appendChild(c);
       });
@@ -964,14 +1181,14 @@ dash.calc('c_kpi', {
     card.title = m.team_a + ' ' + m.series + ' ' + m.team_b + ' · ' + m.maps;
     return card;
   }
-  function decided(kind, rec, teams) {
+  function decided(kind, rec, teams, T) {
     const list = teams.filter((t) => t.record === rec).sort((a, b) => a.hltv_rank - b.hltv_rank);
     const box = SG.el('div', 'sw-box ' + kind);
     const bh = SG.el('div', 'bh', kind === 'adv' ? '本轮晋级' : '本轮淘汰');
     bh.appendChild(SG.el('b', null, rec));
     const bt = SG.el('div', 'bt');
     list.forEach((t) => {
-      const s = SG.mark(SG.el('span'), 'sg_teams', 'record', 'team=' + t.team);
+      const s = SG.mark(SG.el('span'), T || 'sg_teams', 'record', 'team=' + t.team);
       s.append(SG.rank(t.hltv_rank), SG.logo(t.team), SG.el('i', null, t.team));
       bt.appendChild(s);
     });
@@ -979,9 +1196,10 @@ dash.calc('c_kpi', {
     return box;
   }
   dash.draw('swiss', (el) => {
-    if (!SG.ready(['sg_matches', 'sg_teams'])) { SG.wait(el, ['sg_matches', 'sg_teams']); return; }
+    const M = SG.src(el, 0, 'sg_matches'), T = SG.src(el, 1, 'sg_teams');
+    if (!SG.ready([M, T])) { SG.wait(el, [M, T]); return; }
     el.classList.remove('dash-skeleton');
-    const ms = dash.data('sg_matches').data, teams = dash.data('sg_teams').data;
+    const ms = dash.data(M).data, teams = dash.data(T).data;
     const cols = [];
     for (let c = 1; c <= 5; c++) {
       const col = SG.el('div', 'sw-col');
@@ -998,16 +1216,17 @@ dash.calc('c_kpi', {
         rm.filter((m) => m.pool === p).forEach((m) => list.appendChild(tile(m)));
         col.append(lab, list);
       });
-      if (c >= 3) col.append(decided('adv', '3-' + (c - 3), teams), decided('out', (c - 3) + '-3', teams));
+      if (c >= 3) col.append(decided('adv', '3-' + (c - 3), teams, T), decided('out', (c - 3) + '-3', teams, T));
       cols.push(col);
     }
     el.replaceChildren(...cols);
   });
 
   dash.draw('bracket', (el) => {
-    if (!SG.ready(['sg_matches'])) { SG.wait(el, ['sg_matches']); return; }
+    const M = SG.src(el, 0, 'sg_matches');
+    if (!SG.ready([M])) { SG.wait(el, [M]); return; }
     el.classList.remove('dash-skeleton');
-    const ms = dash.data('sg_matches').data;
+    const ms = dash.data(M).data;
     const grid = SG.el('div', 'sg-bracket');
     [1, 2, 3, 4, 5].forEach((r) => {
       const rm = ms.filter((m) => m.round === r);
@@ -1032,10 +1251,15 @@ dash.calc('c_kpi', {
             card.appendChild(row);
           });
           const mm = SG.el('div', 'sg-mm');
-          const chips = SG.mark(SG.el('span', 'sg-mapchips'), 'sg_matches', 'maps', 'id=' + m.id);
+          const chips = SG.mark(SG.el('span', 'sg-mapchips'), M, 'maps', 'id=' + m.id);
           String(m.maps).split(' · ').forEach((part) => chips.appendChild(SG.mapChip(part)));
           mm.appendChild(chips);
           if (m.upset) mm.appendChild(SG.el('span', 'sg-upb', '爆冷'));
+          if (m.mvp) {
+            const mv = SG.mark(SG.el('span', 'sg-mvp'), M, 'mvp', 'id=' + m.id);
+            mv.append('最佳 ', SG.el('b', null, m.mvp), ' ' + Number(m.mvp_rating).toFixed(2) + ' · ' + m.mvp_kd);
+            mm.appendChild(mv);
+          }
           card.appendChild(mm);
           pg.appendChild(card);
         });
@@ -1106,9 +1330,11 @@ dash.calc('c_kpi', {
   });
 
   dash.draw('s1maps', (el) => {
-    if (!SG.ready(['sg_s1maps'])) { SG.wait(el, ['sg_s1maps']); return; }
+    const D = SG.src(el, 0, 'sg_s1maps');
+    if (!SG.ready([D])) { SG.wait(el, [D]); return; }
     el.classList.remove('dash-skeleton');
-    const rows = dash.data('sg_s1maps').data.slice().sort((a, b) => (a.order - b.order) || (a.hltv_rank - b.hltv_rank));
+    const stageLabel = D === 'sg_s1maps' ? 'Stage1 ' : 'Stage2 ';
+    const rows = dash.data(D).data.slice().sort((a, b) => (a.order - b.order) || (a.hltv_rank - b.hltv_rank));
     const table = SG.el('table', 'sg-tbl sg-heat');
     const thead = SG.el('thead'); thead.appendChild(SG.mapHead('战队', false));
     const tbody = SG.el('tbody');
@@ -1119,7 +1345,7 @@ dash.calc('c_kpi', {
       const box = SG.el('span', 'sg-tmc');
       const txt = SG.el('span', null, r.team);
       const sub = SG.el('small');
-      sub.append('Stage1 ', SG.mark(SG.el('b', null, r.record), 'sg_s1maps', 'record', W), ' · 回合差 ' + SG.fmt(r.round_diff, 'signed'));
+      sub.append(stageLabel, SG.mark(SG.el('b', null, r.record), D, 'record', W), ' · 回合差 ' + SG.fmt(r.round_diff, 'signed'));
       txt.appendChild(sub);
       box.append(SG.rank(r.hltv_rank), SG.logo(r.team), txt);
       name.appendChild(box);
@@ -1128,7 +1354,7 @@ dash.calc('c_kpi', {
         const w = r[m + '_w'], l = r[m + '_l'], n = w + l;
         if (!n) { tr.appendChild(SG.el('td', 'c none', '—')); return; }
         const td = SG.el('td', 'c');
-        td.appendChild(SG.mark(SG.el('b', null, w + '-' + l), 'sg_s1maps', m + '_w', W));
+        td.appendChild(SG.mark(SG.el('b', null, w + '-' + l), D, m + '_w', W));
         if (m === 'all') td.appendChild(SG.el('small', null, Math.round(100 * w / n) + '%'));
         td.style.background = !l ? 'color-mix(in srgb, var(--win) 55%, transparent)' : !w ? 'color-mix(in srgb, var(--loss) 50%, transparent)' : 'color-mix(in srgb, var(--mut) 14%, transparent)';
         tr.appendChild(td);
@@ -1183,7 +1409,7 @@ dash.calc('c_kpi', {
     }));
   });
 
-  function card(t, ms) {
+  function card(t, ms, T, stage, prof, lines) {
     const W = 'team=' + t.team;
     const c = SG.el('article', 'sg-card sg-tc');
     const h = SG.el('div', 'sg-tc-h');
@@ -1192,19 +1418,19 @@ dash.calc('c_kpi', {
     h.append(SG.rank(t.hltv_rank), SG.logo(t.team), nm);
     c.appendChild(h);
     const st = SG.el('div');
-    st.appendChild(SG.mark(SG.el('span', 'sg-pill ' + (t.advanced ? 'ok' : 'bad'), (t.advanced ? '晋级 ' : '淘汰 ') + t.record), 'sg_teams', 'record', W));
+    st.appendChild(SG.mark(SG.el('span', 'sg-pill ' + (t.advanced ? 'ok' : 'bad'), (t.advanced ? '晋级 ' : '淘汰 ') + t.record), T, 'record', W));
     c.appendChild(st);
     const dl = SG.el('dl', 'sg-kv');
     const add = (k, node) => { dl.append(SG.el('dt', null, k)); const dd = SG.el('dd'); dd.append(...node); dl.append(dd); };
-    add('HLTV 排名', ['第 ', SG.mark(SG.el('span', null, String(t.hltv_rank)), 'sg_teams', 'hltv_rank', W), ' · Valve 第 ',
-      SG.mark(SG.el('span', null, String(t.vrs_rank)), 'sg_teams', 'vrs_rank', W), ' · ' + t.region]);
-    add('赛前地图', [SG.mark(SG.el('span', null, t.pre_pct + '%'), 'sg_teams', 'pre_pct', W), '（' + t.pre_w + '-' + t.pre_l + '）']);
-    add('赛前最强', [SG.mapImg(String(t.best_map).split(' ')[0]), SG.mark(SG.el('span', null, t.best_map), 'sg_teams', 'best_map', W)]);
-    add('赛前最弱', [SG.mapImg(String(t.worst_map).split(' ')[0]), SG.mark(SG.el('span', null, t.worst_map), 'sg_teams', 'worst_map', W)]);
-    add('本阶段最佳', [SG.mark(SG.el('span', null, t.star), 'sg_teams', 'star', W), ' ', SG.mark(SG.el('span', null, Number(t.star_rating).toFixed(2)), 'sg_teams', 'star_rating', W)]);
-    if (t.s2_record) add('第二阶段', ['目前 ', SG.mark(SG.el('span', null, t.s2_record), 'sg_teams', 's2_record', W)]);
+    add('HLTV 排名', ['第 ', SG.mark(SG.el('span', null, String(t.hltv_rank)), T, 'hltv_rank', W), ' · Valve 第 ',
+      SG.mark(SG.el('span', null, String(t.vrs_rank)), T, 'vrs_rank', W), ' · ' + t.region]);
+    add('赛前地图', [SG.mark(SG.el('span', null, t.pre_pct + '%'), T, 'pre_pct', W), '（' + t.pre_w + '-' + t.pre_l + '）']);
+    add('赛前最强', [SG.mapImg(String(t.best_map).split(' ')[0]), SG.mark(SG.el('span', null, t.best_map), T, 'best_map', W)]);
+    add('赛前最弱', [SG.mapImg(String(t.worst_map).split(' ')[0]), SG.mark(SG.el('span', null, t.worst_map), T, 'worst_map', W)]);
+    add('本阶段最佳', [SG.mark(SG.el('span', null, t.star), T, 'star', W), ' ', SG.mark(SG.el('span', null, Number(t.star_rating).toFixed(2)), T, 'star_rating', W)]);
+    if (t.s2_record) add('第二阶段', [SG.mark(SG.el('span', null, t.s2_record), T, 's2_record', W), ['3-0', '3-1', '3-2'].includes(t.s2_record) ? ' 晋级第三阶段' : ' 淘汰']);
     c.appendChild(dl);
-    const ml = SG.mark(SG.el('div', 'sg-mlist'), 'sg_teams', 'map_list', W);
+    const ml = SG.mark(SG.el('div', 'sg-mlist'), T, 'map_list', W);
     String(t.map_list).split(' · ').forEach((part) => ml.appendChild(SG.mapChip(part)));
     c.appendChild(ml);
     const path = SG.el('div', 'sg-path');
@@ -1215,24 +1441,52 @@ dash.calc('c_kpi', {
       path.appendChild(SG.el('span', 'sg-pc ' + (won ? 'w' : 'l'), '第' + m.round + '轮' + (won ? ' 胜 ' : ' 负 ') + SG.tiny(opp) + ' ' + mine));
     });
     c.appendChild(path);
-    c.appendChild(SG.mark(SG.el('p', null, t.note), 'sg_teams', 'note', W));
+    c.appendChild(SG.mark(SG.el('p', null, t.note), T, 'note', W));
+    const pf = prof && prof.find((x) => x.team === t.team);
+    const pl = (lines || []).filter((x) => x.team === t.team && x.stage === stage).sort((a, b) => b.rating - a.rating);
+    if (pf || pl.length) {
+      const box = SG.el('div', 'pf');
+      if (pf) {
+        const ro = SG.mark(SG.el('p'), 'sg_profiles', 'roster', W);
+        ro.append(SG.el('span', 'lb', '阵容'), pf.roster + (pf.coach ? '；教练 ' + pf.coach : ''));
+        box.appendChild(ro);
+        if (pf.style) { const s = SG.mark(SG.el('p'), 'sg_profiles', 'style', W); s.append(SG.el('span', 'lb', '打法'), pf.style); box.appendChild(s); }
+        if (pf.context) { const s = SG.mark(SG.el('p'), 'sg_profiles', 'context', W); s.append(SG.el('span', 'lb', '赛前'), pf.context); box.appendChild(s); }
+      }
+      if (pl.length) {
+        const row = SG.el('div', 'pf-pl');
+        row.appendChild(SG.el('span', 'lb', '第' + (stage === 1 ? '一' : '二') + '阶段 Rating'));
+        pl.forEach((x) => {
+          const s = SG.mark(SG.el('span', x.rating >= 1.1 ? 'hi' : x.rating < 0.9 ? 'lo' : ''), 'sg_stage_players', 'rating', 'id=' + x.id + '&stage=' + x.stage);
+          s.append(x.player + ' ', SG.el('b', null, x.rating.toFixed(2)), SG.el('em', null, 'ADR ' + Math.round(x.adr)));
+          s.title = x.player + '：' + x.maps + ' 张图，ADR ' + x.adr + '，KAST ' + x.kast + '%，爆头率 ' + x.hs_pct + '%，首杀差 ' + SG.fmt(x.opening_diff, 'signed');
+          row.appendChild(s);
+        });
+        box.appendChild(row);
+      }
+      c.appendChild(box);
+    }
     return c;
   }
   dash.draw('cards', (el) => {
-    if (!SG.ready(['sg_teams', 'sg_matches'])) { SG.wait(el, ['sg_teams', 'sg_matches']); return; }
+    const T = SG.src(el, 0, 'sg_teams'), M = SG.src(el, 1, 'sg_matches');
+    if (!SG.ready([T, M, 'sg_profiles', 'sg_stage_players'])) { SG.wait(el, [T, M, 'sg_profiles', 'sg_stage_players']); return; }
     el.classList.remove('dash-skeleton');
-    const teams = dash.data('sg_teams').data, ms = dash.data('sg_matches').data, f = SG.state.filter;
+    const teams = dash.data(T).data, ms = dash.data(M).data, f = el.dataset.stage === '1' ? SG.state.filter : 'all';
+    const stage = Number(el.dataset.stage || 1);
+    const prof = dash.data('sg_profiles').data, lines = dash.data('sg_stage_players').data;
     const list = teams.filter((t) => f === 'all' || (f === 'adv' ? t.advanced === 1 : t.advanced !== 1)).sort((a, b) => (a.order - b.order) || (a.hltv_rank - b.hltv_rank));
-    el.replaceChildren(...list.map((t) => card(t, ms)));
+    el.replaceChildren(...list.map((t) => card(t, ms, T, stage, prof, lines)));
   });
 
   dash.draw('pkbar', (el) => {
-    if (!SG.ready(['sg_pickem'])) { SG.wait(el, ['sg_pickem']); return; }
+    const P = SG.src(el, 0, 'sg_pickem');
+    if (!SG.ready([P])) { SG.wait(el, [P]); return; }
     el.classList.remove('dash-skeleton');
-    const picks = dash.data('sg_pickem').data.slice().sort((a, b) => b.correct - a.correct || a.id - b.id);
+    const picks = dash.data(P).data.slice().sort((a, b) => b.correct - a.correct || a.id - b.id);
     const segs = SG.el('div', 'pkx-segs');
     picks.forEach((p, i) => {
-      const s = SG.mark(SG.el('span', 'pkx-seg ' + (p.correct ? 'ok' : 'bad')), 'sg_pickem', 'correct', 'id=' + p.id);
+      const s = SG.mark(SG.el('span', 'pkx-seg ' + (p.correct ? 'ok' : 'bad')), P, 'correct', 'id=' + p.id);
       s.title = p.slot + ' · ' + p.team + ' · 实际 ' + p.actual;
       if (i === 4) s.classList.add('line');
       segs.appendChild(s);
@@ -1243,10 +1497,11 @@ dash.calc('c_kpi', {
   });
 
   dash.draw('pickem', (el) => {
-    const ids = ['sg_pickem', 'sg_teams'];
+    const P = SG.src(el, 0, 'sg_pickem'), T = SG.src(el, 1, 'sg_teams');
+    const ids = [P, T];
     if (!SG.ready(ids)) { SG.wait(el, ids); return; }
     el.classList.remove('dash-skeleton');
-    const picks = dash.data('sg_pickem').data, teams = dash.data('sg_teams').data;
+    const picks = dash.data(P).data, teams = dash.data(T).data;
     const slots = [['3-0', '3-0', '3 胜 0 负', ['3-0'], 'g'], ['晋级', '晋级', '3-1 或 3-2', ['3-1', '3-2'], 't'], ['0-3', '0-3', '0 胜 3 负', ['0-3'], 'r']];
     const token = (team, cls, line, src, field, where) => {
       const t = SG.el('div', 'pkx-tok ' + cls);
@@ -1267,7 +1522,7 @@ dash.calc('c_kpi', {
       const a = SG.el('div', 'pkx-tray mine');
       a.appendChild(SG.el('span', 'pkx-tl', '我的竞猜'));
       const at = SG.el('div', 'pkx-toks');
-      mine.forEach((p) => at.appendChild(token(p.team, p.correct ? 'ok' : 'bad', '实际 ' + p.actual, 'sg_pickem', 'team', 'id=' + p.id)));
+      mine.forEach((p) => at.appendChild(token(p.team, p.correct ? 'ok' : 'bad', '实际 ' + p.actual, P, 'team', 'id=' + p.id)));
       a.appendChild(at);
       const mid = SG.el('div', 'pkx-mid' + (ok ? ' some' : ''));
       mid.append(SG.el('span', 'arr', '→'), SG.el('b', null, ok + '/' + mine.length), SG.el('small', null, '猜中'));
@@ -1276,14 +1531,14 @@ dash.calc('c_kpi', {
       const rt = SG.el('div', 'pkx-toks');
       real.forEach((t) => {
         const hit = mine.some((p) => p.team === t.team);
-        rt.appendChild(token(t.team, hit ? 'hit' : 'plain', '#' + t.hltv_rank + (slot === '晋级' ? ' · ' + t.record : ''), 'sg_teams', 'record', 'team=' + t.team));
+        rt.appendChild(token(t.team, hit ? 'hit' : 'plain', '#' + t.hltv_rank + (slot === '晋级' ? ' · ' + t.record : ''), T, 'record', 'team=' + t.team));
       });
       r.appendChild(rt);
       row.append(lab, a, mid, r);
       const why = SG.el('ul', 'pkx-why');
       mine.filter((p) => !p.correct).forEach((p) => {
         const li = SG.el('li');
-        li.append(SG.el('b', null, p.team + '：'), SG.mark(SG.el('span', null, p.why), 'sg_pickem', 'why', 'id=' + p.id));
+        li.append(SG.el('b', null, p.team + '：'), SG.mark(SG.el('span', null, p.why), P, 'why', 'id=' + p.id));
         why.appendChild(li);
       });
       if (why.children.length) row.appendChild(why);
@@ -1291,6 +1546,184 @@ dash.calc('c_kpi', {
     }));
   });
 
+
+  // ---- round-by-round write-ups (any stage) ----
+  dash.draw('rounds', (el) => {
+    const R = SG.src(el, 0, 'sg_rounds');
+    if (!SG.ready([R])) { SG.wait(el, [R]); return; }
+    el.classList.remove('dash-skeleton');
+    const stage = Number(el.dataset.stage || 1);
+    const rows = dash.data(R).data.filter((r) => r.stage === stage).sort((a, b) => a.round - b.round);
+    el.replaceChildren(...rows.map((r) => {
+      const W = 'stage=' + r.stage + '&round=' + r.round;
+      const d = SG.el('div', 'rd');
+      d.append(SG.el('i', null, 'R' + r.round), SG.mark(SG.el('h4', null, r.title), R, 'title', W), SG.mark(SG.el('p', null, r.text), R, 'text', W));
+      if (r.next) d.appendChild(SG.mark(SG.el('p', 'nx', r.next), R, 'next', W));
+      return d;
+    }));
+  });
+
+  // ---- Stage 3 ----
+  SG.SLOT = {'3-0': ['g', '3-0', '3 胜 0 负'], '晋级': ['t', '晋级', '3-1 或 3-2'], '0-3': ['r', '0-3', '0 胜 3 负']};
+  SG.pct = (v) => (v === null || v === undefined) ? '—' : (100 * v).toFixed(v < 0.1 ? 1 : 0) + '%';
+  dash.draw('s3picks', (el) => {
+    const P = SG.src(el, 0, 'sg_s3_picks');
+    if (!SG.ready([P])) { SG.wait(el, [P]); return; }
+    el.classList.remove('dash-skeleton');
+    const picks = dash.data(P).data;
+    el.replaceChildren(...['3-0', '晋级', '0-3'].map((slot) => {
+      const [tone, big, sub] = SG.SLOT[slot];
+      const row = SG.el('div', 's3-slot ' + tone);
+      const lab = SG.el('div', 'lab');
+      lab.append(SG.el('b', null, big), SG.el('small', null, sub));
+      const list = SG.el('div', 's3-picks');
+      picks.filter((x) => x.slot === slot).forEach((x) => {
+        const W = 'id=' + x.id;
+        const c = SG.el('article', 's3-p');
+        const hd = SG.el('div', 'hd');
+        hd.append(SG.rank(x.hltv_rank), SG.logo(x.team), SG.mark(SG.el('span', null, x.team), P, 'team', W));
+        const pr = SG.mark(SG.el('span', 'pr', SG.pct(x.p)), P, 'p', W);
+        pr.title = '模型里打出' + (slot === '晋级' ? ' 3-1 或 3-2 ' : ' ' + slot + ' ') + '的概率';
+        hd.appendChild(pr);
+        c.append(hd, SG.mark(SG.el('p', null, x.why), P, 'why', W), SG.mark(SG.el('p', 'risk', x.risk), P, 'risk', W));
+        list.appendChild(c);
+      });
+      row.append(lab, list);
+      return row;
+    }));
+  });
+
+  dash.draw('s3r1', (el) => {
+    const D = SG.src(el, 0, 'sg_s3_r1');
+    if (!SG.ready([D])) { SG.wait(el, [D]); return; }
+    el.classList.remove('dash-skeleton');
+    el.replaceChildren(...dash.data(D).data.map((m) => {
+      const W = 'id=' + m.id;
+      const c = SG.el('article', 'sg-card s3-m');
+      const vs = SG.el('div', 's3-vs');
+      const ta = SG.el('div', 's3-tm'), tb = SG.el('div', 's3-tm r');
+      ta.append(SG.rank(m.rank_a), SG.logo(m.a), SG.el('span', 'nm', SG.tiny(m.a)));
+      tb.append(SG.rank(m.rank_b), SG.logo(m.b), SG.el('span', 'nm', SG.tiny(m.b)));
+      ta.title = m.a; tb.title = m.b;
+      vs.append(ta, SG.el('span', 't', m.time || 'vs'), tb);
+      const bar = SG.mark(SG.el('div', 's3-bar'), D, 'p_model', W);
+      const fill = SG.el('i'); fill.style.width = (100 * m.p_model).toFixed(1) + '%';
+      const lab = SG.el('span');
+      lab.append(SG.el('b', null, SG.pct(m.p_model)), SG.el('b', null, SG.pct(1 - m.p_model)));
+      bar.append(fill, lab);
+      const src = SG.el('div', 's3-src');
+      const mk = SG.el('span'); mk.append('赛前赔率 ', SG.mark(SG.el('b', null, m.p_market ? SG.pct(m.p_market) + ' : ' + SG.pct(1 - m.p_market) : '—'), D, 'p_market', W));
+      const mp = SG.el('span'); mp.append('可能的三张图 ', SG.mark(SG.el('b', null, m.maps), D, 'maps', W));
+      src.append(mk, mp);
+      c.append(vs, bar, src, SG.mark(SG.el('p', null, m.text), D, 'text', W));
+      return c;
+    }));
+  });
+
+  dash.draw('s3paths', (el) => {
+    const D = SG.src(el, 0, 'sg_s3_paths');
+    if (!SG.ready([D])) { SG.wait(el, [D]); return; }
+    el.classList.remove('dash-skeleton');
+    el.replaceChildren(...dash.data(D).data.map((x) => {
+      const W = 'id=' + x.id;
+      const c = SG.el('article', 'sg-card s3-path');
+      c.append(SG.mark(SG.el('h4', null, x.title), D, 'title', W), SG.mark(SG.el('p', null, x.text), D, 'text', W));
+      if (x.img) {
+        const fig = SG.el('figure');
+        fig.style.margin = '0';
+        const img = document.createElement('img');
+        img.src = 'img/2026-singapore/' + x.img; img.alt = 'majors.im 截图：' + x.title; img.loading = 'lazy';
+        fig.append(img, SG.el('figcaption', null, 'majors.im 截图：第一列是第一轮（绿色底是设定的胜者），第二列是对应的第二轮对阵。'));
+        c.appendChild(fig);
+      }
+      return c;
+    }));
+  });
+
+  dash.draw('s3model', (el) => {
+    const D = SG.src(el, 0, 'sg_s3_model'), P = SG.src(el, 1, 'sg_s3_picks');
+    if (!SG.ready([D, P])) { SG.wait(el, [D, P]); return; }
+    el.classList.remove('dash-skeleton');
+    const pick = {};
+    dash.data(P).data.forEach((x) => { pick[x.team] = x.slot; });
+    const rows = dash.data(D).data.slice().sort((a, b) => b.qualify - a.qualify);
+    const table = SG.el('table', 'sg-tbl sg-heat s3-tbl');
+    const head = SG.el('tr');
+    [['Valve', 'c'], ['战队', ''], ['3-0', 'c'], ['3-1', 'c'], ['3-2', 'c'], ['2-3', 'c'], ['1-3', 'c'], ['0-3', 'c'], ['晋级', 'c'], ['进淘汰赛', 'c']].forEach(([t, c]) => head.appendChild(SG.el('th', c, t)));
+    const thead = SG.el('thead'); thead.appendChild(head);
+    const tbody = SG.el('tbody');
+    const shade = (v, good) => good ? `color-mix(in srgb, var(--win) ${Math.round(Math.min(1, v / 0.6) * 55)}%, transparent)` : `color-mix(in srgb, var(--loss) ${Math.round(Math.min(1, v / 0.3) * 50)}%, transparent)`;
+    rows.forEach((r) => {
+      const W = 'team=' + r.team;
+      const tr = SG.el('tr');
+      tr.appendChild(SG.el('td', 'c', r.vrs_rank ? '#' + r.vrs_rank : '—'));
+      const td = SG.el('td', 'tm pk');
+      const box = SG.el('span', 'sg-tmc');
+      box.append(SG.rank(r.hltv_rank), SG.logo(r.team), SG.el('b', null, r.team));
+      if (pick[r.team]) { const [tone, big] = SG.SLOT[pick[r.team]]; box.appendChild(SG.el('span', 's3-tag ' + tone, '我选 ' + big)); }
+      td.appendChild(box);
+      tr.appendChild(td);
+      [['p30', 1], ['p31', 1], ['p32', 1], ['p23', 0], ['p13', 0], ['p03', 0], ['adv', 1], ['qualify', 1]].forEach(([k, good]) => {
+        const cell = SG.mark(SG.el('td', 'c', SG.pct(r[k])), D, k, W);
+        cell.style.background = shade(r[k], good);
+        tr.appendChild(cell);
+      });
+      tbody.appendChild(tr);
+    });
+    table.append(thead, tbody);
+    el.replaceChildren(table);
+  });
+
+  dash.draw('s3teams', (el) => {
+    const D = SG.src(el, 0, 'sg_s3_teams'), PF = SG.src(el, 1, 'sg_profiles');
+    if (!SG.ready([D, PF])) { SG.wait(el, [D, PF]); return; }
+    el.classList.remove('dash-skeleton');
+    const prof = dash.data(PF).data;
+    el.replaceChildren(...dash.data(D).data.slice().sort((a, b) => a.seed - b.seed).map((t) => {
+      const W = 'team=' + t.team;
+      const c = SG.el('article', 'sg-card sg-tc');
+      const h = SG.el('div', 'sg-tc-h');
+      h.append(SG.rank(t.hltv_rank), SG.logo(t.team), SG.el('b', null, t.team));
+      c.appendChild(h);
+      const st = SG.el('div');
+      st.appendChild(SG.el('span', 'sg-pill ' + (t.from === 'invite' ? 'ok' : ''), t.from === 'invite' ? '第三阶段直邀' : '第二阶段 ' + t.s2_record + ' 晋级'));
+      c.appendChild(st);
+      const probs = SG.el('div', 's3-probs');
+      [['进淘汰赛', 'qualify'], ['3-0', 'p30'], ['晋级(3-1/3-2)', 'adv'], ['0-3', 'p03']].forEach(([lab, k]) => probs.appendChild(SG.mark(SG.el('span', null, lab + ' ' + SG.pct(t[k])), D, k, W)));
+      c.appendChild(probs);
+      const dl = SG.el('dl', 'sg-kv');
+      const add = (k, node) => { dl.append(SG.el('dt', null, k)); const dd = SG.el('dd'); dd.append(...node); dl.append(dd); };
+      add('HLTV 排名', ['第 ' + t.hltv_rank + ' · Valve 第 ' + t.vrs_rank + ' · ' + t.region]);
+      add('近三个月', [SG.mark(SG.el('span', null, t.form_pct + '%'), D, 'form_pct', W), '（' + t.form_w + '-' + t.form_l + '）']);
+      if (t.best_map) add('最强图', [SG.mapImg(String(t.best_map).split(' ')[0]), SG.mark(SG.el('span', null, t.best_map), D, 'best_map', W)]);
+      if (t.worst_map) add('最弱图', [SG.mapImg(String(t.worst_map).split(' ')[0]), SG.mark(SG.el('span', null, t.worst_map), D, 'worst_map', W)]);
+      c.appendChild(dl);
+      const pf = prof.find((x) => x.team === t.team);
+      const box = SG.el('div', 'pf');
+      if (pf) {
+        const ro = SG.mark(SG.el('p'), PF, 'roster', W); ro.append(SG.el('span', 'lb', '阵容'), pf.roster + (pf.coach ? '；教练 ' + pf.coach : '')); box.appendChild(ro);
+        if (pf.style) { const s = SG.mark(SG.el('p'), PF, 'style', W); s.append(SG.el('span', 'lb', '打法'), pf.style); box.appendChild(s); }
+        if (pf.context) { const s = SG.mark(SG.el('p'), PF, 'context', W); s.append(SG.el('span', 'lb', '近况'), pf.context); box.appendChild(s); }
+      }
+      if (t.players) {
+        const s = SG.mark(SG.el('p'), D, 'players', W);
+        s.append(SG.el('span', 'lb', '选手'), t.players + '（10 月以来 S/A 级比赛的 Rating）');
+        box.appendChild(s);
+      }
+      c.appendChild(box);
+      if (t.events) {
+        const ul = SG.mark(SG.el('ul', 's3-ev'), D, 'events', W);
+        String(t.events).split(' | ').forEach((e) => {
+          const i = e.indexOf('：');
+          const li = SG.el('li');
+          li.append(SG.el('b', null, e.slice(0, i)), '：' + e.slice(i + 1));
+          ul.appendChild(li);
+        });
+        c.appendChild(ul);
+      }
+      return c;
+    }));
+  });
   // ---- pinned info view ----
   dash.draw('teams32', (el) => {
     if (!SG.ready(['info_teams'])) { SG.wait(el, ['info_teams']); return; }
@@ -1317,7 +1750,7 @@ dash.calc('c_kpi', {
         td.appendChild(box);
         const rec = [];
         if (r.stage1) rec.push('S1 ' + r.stage1 + (r.stage2 ? '' : (['3-0', '3-1', '3-2'].includes(r.stage1) ? '' : ' 淘汰')));
-        if (r.stage2) rec.push('S2 目前 ' + r.stage2);
+        if (r.stage2) rec.push('S2 ' + r.stage2 + (['3-0', '3-1', '3-2'].includes(r.stage2) ? ' → 第三阶段' : ' 淘汰'));
         tr.append(td, SG.mark(SG.el('td', 'n', SG.fmt(r.hltv_points, 'int')), 'info_teams', 'hltv_points', W),
           SG.mark(SG.el('td', 'n', '第 ' + r.vrs_rank), 'info_teams', 'vrs_rank', W), SG.el('td', 'mut', r.region || ''),
           SG.el('td', rec.length ? '' : 'mut', rec.length ? rec.join(' · ') : '第三阶段出场'));
@@ -1382,7 +1815,8 @@ dash.calc('c_kpi', {
   const prefs = load();
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(prefs)); } catch (e) { /* storage unavailable */ } };
   const root = document.querySelector('.sg'), wrap = document.querySelector('.sgw');
-  const views = {sg: document.getElementById('sg-v-sg'), info: document.getElementById('sg-v-info')};
+  const views = {sg: document.getElementById('sg-v-sg'), s2: document.getElementById('sg-v-s2'), s3: document.getElementById('sg-v-s3'), info: document.getElementById('sg-v-info')};
+  const inGroup = (g, v) => String(g.dataset.views || g.dataset.grp).split(/\s+/).includes(v);
   const groups = Array.from(document.querySelectorAll('.sg-grp[data-grp]'));
   const heads = Array.from(document.querySelectorAll('.sg-li.gh[data-view]'));
   const links = Array.from(document.querySelectorAll('.sg-nav[data-target]'));
@@ -1400,7 +1834,7 @@ dash.calc('c_kpi', {
     SG.state.view = v;
     Object.keys(views).forEach((k) => views[k].classList.toggle('is-off', k !== v));
     heads.forEach((b) => { const on = b.dataset.view === v; b.classList.toggle('is-on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
-    groups.forEach((g) => openGroup(g, g.dataset.grp === v));
+    groups.forEach((g) => openGroup(g, inGroup(g, v)));
     links.forEach((a) => { if (a.dataset.view !== v) a.classList.remove('is-on'); });
   };
   // sections fold from their header
@@ -1487,6 +1921,8 @@ dash.calc('c_kpi', {
   }));
   const h = (location.hash || '').slice(1);
   if (/^in-/.test(h)) setTimeout(() => go('info', h, false), 300);
+  else if (/^s2-/.test(h)) setTimeout(() => go('s2', h, false), 300);
+  else if (/^s3-/.test(h)) setTimeout(() => go('s3', h, false), 300);
   else if (/^sg-/.test(h)) setTimeout(() => go('sg', h, false), 300);
 })();
 </script>
